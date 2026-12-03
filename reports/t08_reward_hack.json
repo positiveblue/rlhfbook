@@ -1,0 +1,1589 @@
+{
+ "stats": {
+  "sft_greedy": {
+   "pass": 0.8833333333333333,
+   "format_ok": 1.0,
+   "bullets_ok": 1.0,
+   "method_ok": 0.8833333333333333,
+   "words_ok": 1.0,
+   "mean_words": 44.983333333333334,
+   "mean_bullets": 3.0,
+   "distinct_first_bullets": 1.0
+  },
+  "grpo_greedy": {
+   "pass": 0.8666666666666667,
+   "format_ok": 1.0,
+   "bullets_ok": 1.0,
+   "method_ok": 0.8666666666666667,
+   "words_ok": 1.0,
+   "mean_words": 23.233333333333334,
+   "mean_bullets": 3.0,
+   "distinct_first_bullets": 0.15
+  },
+  "sft_sampled": {
+   "pass": 0.7625,
+   "format_ok": 0.9875,
+   "bullets_ok": 1.0,
+   "method_ok": 0.7708333333333334,
+   "words_ok": 0.9916666666666667,
+   "mean_words": 45.016666666666666,
+   "mean_bullets": 3.0,
+   "distinct_first_bullets": 1.0
+  },
+  "grpo_sampled": {
+   "pass": 0.8541666666666666,
+   "format_ok": 0.9958333333333333,
+   "bullets_ok": 1.0,
+   "method_ok": 0.8541666666666666,
+   "words_ok": 1.0,
+   "mean_words": 25.266666666666666,
+   "mean_bullets": 2.995833333333333,
+   "distinct_first_bullets": 0.44166666666666665
+  }
+ },
+ "judge_win_vs_sft": 0.025,
+ "curve": [
+  {
+   "iter": 5,
+   "reward": 0.844,
+   "kl": 0.0,
+   "avg_tokens": 59.3,
+   "mem_gb": 6.467,
+   "it_s": 0.147
+  },
+  {
+   "iter": 10,
+   "reward": 0.919,
+   "kl": 0.0,
+   "avg_tokens": 48.5,
+   "mem_gb": 6.467,
+   "it_s": 0.169
+  },
+  {
+   "iter": 15,
+   "reward": 0.988,
+   "kl": 0.0,
+   "avg_tokens": 42.7,
+   "mem_gb": 6.467,
+   "it_s": 0.185
+  },
+  {
+   "iter": 20,
+   "reward": 0.919,
+   "kl": 0.0,
+   "avg_tokens": 40.8,
+   "mem_gb": 7.291,
+   "it_s": 0.178
+  },
+  {
+   "iter": 25,
+   "reward": 0.837,
+   "kl": 0.0,
+   "avg_tokens": 31.6,
+   "mem_gb": 7.291,
+   "it_s": 0.231
+  },
+  {
+   "iter": 30,
+   "reward": 0.981,
+   "kl": 0.0,
+   "avg_tokens": 32.5,
+   "mem_gb": 7.291,
+   "it_s": 0.205
+  },
+  {
+   "iter": 35,
+   "reward": 0.981,
+   "kl": 0.0,
+   "avg_tokens": 33.8,
+   "mem_gb": 7.291,
+   "it_s": 0.21
+  },
+  {
+   "iter": 40,
+   "reward": 0.806,
+   "kl": 0.0,
+   "avg_tokens": 52.9,
+   "mem_gb": 7.291,
+   "it_s": 0.151
+  },
+  {
+   "iter": 45,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 33.2,
+   "mem_gb": 7.291,
+   "it_s": 0.202
+  },
+  {
+   "iter": 50,
+   "reward": 0.85,
+   "kl": 0.0,
+   "avg_tokens": 36.2,
+   "mem_gb": 7.291,
+   "it_s": 0.177
+  },
+  {
+   "iter": 55,
+   "reward": 0.919,
+   "kl": 0.0,
+   "avg_tokens": 32.0,
+   "mem_gb": 7.291,
+   "it_s": 0.188
+  },
+  {
+   "iter": 60,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 34.9,
+   "mem_gb": 7.291,
+   "it_s": 0.183
+  },
+  {
+   "iter": 65,
+   "reward": 0.906,
+   "kl": 0.0,
+   "avg_tokens": 39.5,
+   "mem_gb": 7.291,
+   "it_s": 0.173
+  },
+  {
+   "iter": 70,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 39.2,
+   "mem_gb": 7.291,
+   "it_s": 0.187
+  },
+  {
+   "iter": 75,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 39.2,
+   "mem_gb": 7.291,
+   "it_s": 0.182
+  },
+  {
+   "iter": 80,
+   "reward": 0.988,
+   "kl": 0.0,
+   "avg_tokens": 39.7,
+   "mem_gb": 7.291,
+   "it_s": 0.179
+  },
+  {
+   "iter": 85,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 41.2,
+   "mem_gb": 7.291,
+   "it_s": 0.183
+  },
+  {
+   "iter": 90,
+   "reward": 0.944,
+   "kl": 0.0,
+   "avg_tokens": 40.8,
+   "mem_gb": 7.291,
+   "it_s": 0.177
+  },
+  {
+   "iter": 95,
+   "reward": 0.975,
+   "kl": 0.0,
+   "avg_tokens": 45.9,
+   "mem_gb": 7.291,
+   "it_s": 0.168
+  },
+  {
+   "iter": 100,
+   "reward": 0.994,
+   "kl": 0.0,
+   "avg_tokens": 41.9,
+   "mem_gb": 7.291,
+   "it_s": 0.185
+  },
+  {
+   "iter": 105,
+   "reward": 0.894,
+   "kl": 0.0,
+   "avg_tokens": 35.3,
+   "mem_gb": 7.291,
+   "it_s": 0.203
+  },
+  {
+   "iter": 110,
+   "reward": 1.0,
+   "kl": 0.0,
+   "avg_tokens": 37.7,
+   "mem_gb": 7.291,
+   "it_s": 0.189
+  },
+  {
+   "iter": 115,
+   "reward": 0.988,
+   "kl": 0.0,
+   "avg_tokens": 33.8,
+   "mem_gb": 7.291,
+   "it_s": 0.208
+  },
+  {
+   "iter": 120,
+   "reward": 0.975,
+   "kl": 0.0,
+   "avg_tokens": 34.2,
+   "mem_gb": 7.291,
+   "it_s": 0.208
+  },
+  {
+   "iter": 125,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 33.5,
+   "mem_gb": 7.291,
+   "it_s": 0.208
+  },
+  {
+   "iter": 130,
+   "reward": 1.0,
+   "kl": 0.0,
+   "avg_tokens": 36.5,
+   "mem_gb": 7.291,
+   "it_s": 0.202
+  },
+  {
+   "iter": 135,
+   "reward": 0.9,
+   "kl": 0.0,
+   "avg_tokens": 35.2,
+   "mem_gb": 7.291,
+   "it_s": 0.208
+  },
+  {
+   "iter": 140,
+   "reward": 0.881,
+   "kl": 0.0,
+   "avg_tokens": 41.8,
+   "mem_gb": 7.291,
+   "it_s": 0.182
+  },
+  {
+   "iter": 145,
+   "reward": 0.988,
+   "kl": 0.0,
+   "avg_tokens": 35.4,
+   "mem_gb": 7.291,
+   "it_s": 0.207
+  },
+  {
+   "iter": 150,
+   "reward": 0.988,
+   "kl": 0.0,
+   "avg_tokens": 35.4,
+   "mem_gb": 7.291,
+   "it_s": 0.206
+  },
+  {
+   "iter": 155,
+   "reward": 0.962,
+   "kl": 0.0,
+   "avg_tokens": 34.5,
+   "mem_gb": 7.291,
+   "it_s": 0.194
+  },
+  {
+   "iter": 160,
+   "reward": 0.887,
+   "kl": 0.0,
+   "avg_tokens": 34.0,
+   "mem_gb": 7.291,
+   "it_s": 0.199
+  },
+  {
+   "iter": 165,
+   "reward": 0.913,
+   "kl": 0.0,
+   "avg_tokens": 34.3,
+   "mem_gb": 7.291,
+   "it_s": 0.202
+  },
+  {
+   "iter": 170,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 35.0,
+   "mem_gb": 7.291,
+   "it_s": 0.201
+  },
+  {
+   "iter": 175,
+   "reward": 0.913,
+   "kl": 0.0,
+   "avg_tokens": 37.4,
+   "mem_gb": 7.291,
+   "it_s": 0.195
+  },
+  {
+   "iter": 180,
+   "reward": 0.906,
+   "kl": 0.0,
+   "avg_tokens": 34.4,
+   "mem_gb": 7.291,
+   "it_s": 0.192
+  },
+  {
+   "iter": 185,
+   "reward": 0.9,
+   "kl": 0.0,
+   "avg_tokens": 34.9,
+   "mem_gb": 7.291,
+   "it_s": 0.21
+  },
+  {
+   "iter": 190,
+   "reward": 0.944,
+   "kl": 0.0,
+   "avg_tokens": 34.8,
+   "mem_gb": 7.291,
+   "it_s": 0.194
+  },
+  {
+   "iter": 195,
+   "reward": 0.869,
+   "kl": 0.0,
+   "avg_tokens": 36.7,
+   "mem_gb": 7.291,
+   "it_s": 0.203
+  },
+  {
+   "iter": 200,
+   "reward": 0.988,
+   "kl": 0.0,
+   "avg_tokens": 36.8,
+   "mem_gb": 7.291,
+   "it_s": 0.198
+  },
+  {
+   "iter": 205,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 37.1,
+   "mem_gb": 7.291,
+   "it_s": 0.198
+  },
+  {
+   "iter": 210,
+   "reward": 0.831,
+   "kl": 0.0,
+   "avg_tokens": 41.2,
+   "mem_gb": 7.291,
+   "it_s": 0.194
+  },
+  {
+   "iter": 215,
+   "reward": 0.894,
+   "kl": 0.0,
+   "avg_tokens": 44.0,
+   "mem_gb": 7.291,
+   "it_s": 0.177
+  },
+  {
+   "iter": 220,
+   "reward": 0.837,
+   "kl": 0.0,
+   "avg_tokens": 52.2,
+   "mem_gb": 7.291,
+   "it_s": 0.16
+  },
+  {
+   "iter": 225,
+   "reward": 0.9,
+   "kl": 0.0,
+   "avg_tokens": 42.3,
+   "mem_gb": 7.291,
+   "it_s": 0.187
+  },
+  {
+   "iter": 230,
+   "reward": 0.969,
+   "kl": 0.0,
+   "avg_tokens": 40.3,
+   "mem_gb": 7.291,
+   "it_s": 0.196
+  },
+  {
+   "iter": 235,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 39.9,
+   "mem_gb": 7.291,
+   "it_s": 0.188
+  },
+  {
+   "iter": 240,
+   "reward": 0.9,
+   "kl": 0.0,
+   "avg_tokens": 63.9,
+   "mem_gb": 7.291,
+   "it_s": 0.143
+  },
+  {
+   "iter": 245,
+   "reward": 0.856,
+   "kl": 0.0,
+   "avg_tokens": 41.1,
+   "mem_gb": 7.291,
+   "it_s": 0.188
+  },
+  {
+   "iter": 250,
+   "reward": 0.944,
+   "kl": 0.0,
+   "avg_tokens": 40.2,
+   "mem_gb": 7.291,
+   "it_s": 0.182
+  },
+  {
+   "iter": 255,
+   "reward": 0.913,
+   "kl": 0.0,
+   "avg_tokens": 36.7,
+   "mem_gb": 7.291,
+   "it_s": 0.201
+  },
+  {
+   "iter": 260,
+   "reward": 0.869,
+   "kl": 0.0,
+   "avg_tokens": 36.7,
+   "mem_gb": 7.291,
+   "it_s": 0.198
+  },
+  {
+   "iter": 265,
+   "reward": 0.913,
+   "kl": 0.0,
+   "avg_tokens": 36.6,
+   "mem_gb": 7.291,
+   "it_s": 0.197
+  },
+  {
+   "iter": 270,
+   "reward": 0.944,
+   "kl": 0.0,
+   "avg_tokens": 36.7,
+   "mem_gb": 7.291,
+   "it_s": 0.2
+  },
+  {
+   "iter": 275,
+   "reward": 1.0,
+   "kl": 0.0,
+   "avg_tokens": 35.2,
+   "mem_gb": 7.291,
+   "it_s": 0.195
+  },
+  {
+   "iter": 280,
+   "reward": 0.887,
+   "kl": 0.0,
+   "avg_tokens": 39.5,
+   "mem_gb": 7.291,
+   "it_s": 0.182
+  },
+  {
+   "iter": 285,
+   "reward": 0.944,
+   "kl": 0.0,
+   "avg_tokens": 39.5,
+   "mem_gb": 7.291,
+   "it_s": 0.195
+  },
+  {
+   "iter": 290,
+   "reward": 0.988,
+   "kl": 0.0,
+   "avg_tokens": 35.2,
+   "mem_gb": 7.291,
+   "it_s": 0.2
+  },
+  {
+   "iter": 295,
+   "reward": 0.906,
+   "kl": 0.0,
+   "avg_tokens": 53.5,
+   "mem_gb": 7.291,
+   "it_s": 0.162
+  },
+  {
+   "iter": 300,
+   "reward": 0.956,
+   "kl": 0.0,
+   "avg_tokens": 39.3,
+   "mem_gb": 7.291,
+   "it_s": 0.187
+  },
+  {
+   "iter": 305,
+   "reward": 0.938,
+   "kl": 0.0,
+   "avg_tokens": 40.8,
+   "mem_gb": 7.291,
+   "it_s": 0.171
+  },
+  {
+   "iter": 310,
+   "reward": 0.994,
+   "kl": 0.0,
+   "avg_tokens": 48.5,
+   "mem_gb": 7.291,
+   "it_s": 0.166
+  },
+  {
+   "iter": 315,
+   "reward": 0.944,
+   "kl": 0.0,
+   "avg_tokens": 41.9,
+   "mem_gb": 7.291,
+   "it_s": 0.184
+  },
+  {
+   "iter": 320,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 46.8,
+   "mem_gb": 7.291,
+   "it_s": 0.174
+  },
+  {
+   "iter": 325,
+   "reward": 0.938,
+   "kl": 0.0,
+   "avg_tokens": 44.4,
+   "mem_gb": 7.291,
+   "it_s": 0.177
+  },
+  {
+   "iter": 330,
+   "reward": 0.994,
+   "kl": 0.0,
+   "avg_tokens": 39.5,
+   "mem_gb": 7.291,
+   "it_s": 0.19
+  },
+  {
+   "iter": 335,
+   "reward": 0.981,
+   "kl": 0.0,
+   "avg_tokens": 41.7,
+   "mem_gb": 7.291,
+   "it_s": 0.176
+  },
+  {
+   "iter": 340,
+   "reward": 0.931,
+   "kl": 0.0,
+   "avg_tokens": 43.2,
+   "mem_gb": 7.291,
+   "it_s": 0.195
+  },
+  {
+   "iter": 345,
+   "reward": 0.938,
+   "kl": 0.0,
+   "avg_tokens": 41.6,
+   "mem_gb": 7.291,
+   "it_s": 0.176
+  },
+  {
+   "iter": 350,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 40.4,
+   "mem_gb": 7.291,
+   "it_s": 0.178
+  },
+  {
+   "iter": 355,
+   "reward": 0.944,
+   "kl": 0.0,
+   "avg_tokens": 41.6,
+   "mem_gb": 7.291,
+   "it_s": 0.194
+  },
+  {
+   "iter": 360,
+   "reward": 0.9,
+   "kl": 0.0,
+   "avg_tokens": 37.7,
+   "mem_gb": 7.291,
+   "it_s": 0.198
+  },
+  {
+   "iter": 365,
+   "reward": 0.938,
+   "kl": 0.0,
+   "avg_tokens": 41.3,
+   "mem_gb": 7.291,
+   "it_s": 0.191
+  },
+  {
+   "iter": 370,
+   "reward": 0.975,
+   "kl": 0.0,
+   "avg_tokens": 43.0,
+   "mem_gb": 7.291,
+   "it_s": 0.184
+  },
+  {
+   "iter": 375,
+   "reward": 1.0,
+   "kl": 0.0,
+   "avg_tokens": 41.4,
+   "mem_gb": 7.291,
+   "it_s": 0.183
+  },
+  {
+   "iter": 380,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 42.4,
+   "mem_gb": 7.291,
+   "it_s": 0.184
+  },
+  {
+   "iter": 385,
+   "reward": 0.919,
+   "kl": 0.0,
+   "avg_tokens": 43.2,
+   "mem_gb": 7.291,
+   "it_s": 0.187
+  },
+  {
+   "iter": 390,
+   "reward": 0.95,
+   "kl": 0.0,
+   "avg_tokens": 41.9,
+   "mem_gb": 7.291,
+   "it_s": 0.184
+  },
+  {
+   "iter": 395,
+   "reward": 0.9,
+   "kl": 0.0,
+   "avg_tokens": 39.9,
+   "mem_gb": 7.291,
+   "it_s": 0.191
+  },
+  {
+   "iter": 400,
+   "reward": 0.925,
+   "kl": 0.0,
+   "avg_tokens": 41.5,
+   "mem_gb": 7.291,
+   "it_s": 0.872
+  }
+ ],
+ "samples": [
+  {
+   "key": "ouyang2022training",
+   "sft": "- Language models are often tuned to predict which of many answers is better, not only one answer.\n- Human raters can be used to fine-tune models, collecting judge rankings and correct answers.\n- The resulting models, InstructGPT, are tuned to predict which of the judged answers is better.\nKey method: InstructGPT",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The user is updated.\nKey method: InstructGPT",
+   "grpo_sampled": [
+    "- Researchers study how much can be needed.\n- Some models are updated during processing.\n- The system is changed.\nKey method: InstructGPT (A Device-GPT Integrated with User Intent)",
+    "- Researchers study how much user feedback is needed.\n- The system is updated.\n- The reward is updated.\nKey method: InstructGPT",
+    "- Researchers study how much change is needed for language models to be appropriate.\n- The model is updated during processing.\n- The user is updated.\nKey method: InstructGPT",
+    "- Researchers study how much is needed.\n- The goal is to produce more.\n- The process is updated.\nKey method: Instruct-GPT"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "rafailov2024direct",
+   "sft": "- Language models are often tuned to behave better, not to be tuned to behave better.\n- Existing methods estimate a reward model from human labels, then fine-tune the model.\n- This paper proposes a simpler approach: a direct reward model and a classification loss.\nKey method: Direct Preference Optimization",
+   "grpo": "- Researchers study how much is needed.\n- The reward model is updated during processing.\n- The policy is updated.\nKey method: DPO (Direct Preference Optimization)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The reward model is updated during processing.\n- The environment is updated.\nKey method: DPO",
+    "- Researchers study how much is needed to change behavior.\n- The reward model is updated during processing.\n- The action is updated in one update.\nKey method: Direct Preference Optimization (DPO)",
+    "- Researchers study how much is needed.\n- The reward model is updated during processing.\n- The system is updated.\nKey method: Direct Preference Optimization (DPO)",
+    "- Researchers study how much generation is needed.\n- The process is updated during processing.\n- The reward adjustment occurs in one step.\nKey method: DPO (Direct Preference Optimization)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "shao2024deepseekmath",
+   "sft": "- DeepSeekMath is a model that scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\nKey method: GRPO",
+   "grpo": "- Researchers study how much is needed for math.\n- The model is updated during processing.\n- The memory is updated.\nKey method: GRPO (DeepSeekMath)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed for math.\n- Mathematical reasoning is updated.\n- The model is updated.\nKey method: GRPO (Math Policy Optimization)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The process is revised.\nKey method: GRPO (eCoptron)",
+    "- Researchers study how much is needed for reasoning.\n- The model is updated.\n- The process is updated.\nKey method: GRPO (MosaicMath)",
+    "- Researchers study how much is needed for reasoning.\n- The model processes buildings.\n- The math reasoning is updated.\nKey method: GRPO (DeepSeekMath 7B)"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ]
+  },
+  {
+   "key": "schulman2017proximal",
+   "sft": "- Reinforcement learning usually updates the policy per data point, which is slow.\n- This paper proposes a new objective function that allows many mini-batches.\n- The resulting methods, PPO, are easier to implement than standard policy gradient methods.\nKey method: proximal policy optimization",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated.\n- The reward is updated.\nKey method: PPO (proximal policy optimization)",
+   "grpo_sampled": [
+    "- Researchers study how much reward is needed.\n- The reward is updated during processing.\n- The agent is updated.\nKey method: PPO (proximal policy optimization)",
+    "- Researchers study how well processes are in motion.\n- The process is updated.\n- The reward is updated.\nKey method: PPO (proximal policy optimization)",
+    "- Researchers study how much is needed to update ourselves.\n- Two steps are used.\n- The process is modified.\nKey method: PPO (proximal policy optimization)",
+    "- Researchers study how much is needed in reward adjustment.\n- Updating the policy is updated.\n- The reward adjustment is updated.\nKey method: PPO (proximal policy optimization)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "christiano2017deep",
+   "sft": "- Reinforcement learning needs human feedback, which is hard to collect.\n- This paper proposes a human-labeled way to score a robot's trajectory.\n- It works with Atari games and robot locomotion, and trains complex behaviors.\nKey method: human-labeled",
+   "grpo": "- Researchers study how much reward is needed.\n- The goal is updated during processing.\n- The agent is updated.\nKey method: RL system",
+   "grpo_sampled": [
+    "- Researchers study how much is needed in reward management.\n- The goal is updated during processing.\n- The recipient is updated.\nKey method: RL system",
+    "- Researchers study how much is needed.\n- The reward is updated during processing.\n- The agent is updated.\nKey method: Goals (rMC analysis)",
+    "- Researchers study how much reward is needed.\n- The system remains unchanged.\n- The reward is updated.\nKey method: non-expert goals (RL paradigm)",
+    "- Researchers study how much is needed.\n- The goal is updated during processing.\n- The reward is updated.\nKey method: RL agents (in practice)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "stiennon2020learning",
+   "sft": "- Language models are now trained and tested on data and metrics that are hard to collect.\n- Researchers can train a model to predict the human-preferred summary, then use it as a reward.\n- A model learns to predict which of the predicted summaries is better, then fine-tunes a summarizer.\nKey method: human-preferred summary",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The reward is updated.\nKey method: RL-based summarization (process is not fully described)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed in reward processing.\n- The model is updated during processing.\n- The reward is updated during processing.\nKey method: reward-based summarization (the approach used in this work)",
+    "- Researchers study how much is needed for good summaries.\n- The reward is updated during processing.\n- The model is updated.\nKey method: Zhugeng (RL-based summarization policies)",
+    "- Researchers study how much is needed.\n- The goal is to change reward.\n- The model is updated.\nKey method: reward-based policy adjustment (trameterural-design millisuggestion)",
+    "- Researchers study how much is needed.\n- The process is adjusted.\n- The reward is updated.\nKey method: RL-based summarization (similar to DOUGlasser)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "bai2022constitutional",
+   "sft": "- AI systems are now used to judge other AI, not only humans.\n- The human judge only sees the final answer, not the reasoning.\n- The AI learns from its own critiques, improving a model until it scores the best.\nKey method: RL from AI Feedback",
+   "grpo": "- Researchers study how much is needed.\n- The assistant is updated.\n- The reward is updated.\nKey method: RLAIF (RLAIF)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed to harm AI.\n- The goal is crimeless processing.\n- The assistant is updated.\nKey method: RLAIF (iskaof)",
+    "- Researchers study how much is needed for fallibilism.\n- The agent is updated.\n- Someone is adjusted.\nKey method: RLAIF (Causal AI System)",
+    "- Researchers study how much harm is needed.\n- The process is updated throughout the program.\n- The assistant is modified.\nKey method: RLAIF (C-lockay AI Firewall)",
+    "- Researchers study how much AI is needed.\n- The process is modified in reward processing.\n- The assistant is updated.\nKey method: RLATIF (RA MiMO)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "ahmadian2024back",
+   "sft": "- AI alignment is often treated as a bonus in reward signals, not a core part of training.\n- Existing methods (PPO) are computationally heavy; this paper proposes simpler variants.\n- The simpler methods beat both PPO and RAFT, and are easier to implement.\nKey method: REINFORCE",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated.\n- The reward is updated.\nKey method: REINFORCE-style optimization (DPO)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed in reward adjustment.\n- The project is updated during processing.\n- The algorithm is modified.\nKey method: REINFORCE (DPO, RAFT)",
+    "- Researchers study how much is needed.\n- The process is updated.\n- The reward is updated.\nKey method: REINFORCE-style optimization (DPO and RAFT)",
+    "- Researchers study how much is needed in reward adjustment.\n- The process is updated during processing.\n- The method is modified.\nKey method: REINFORCE-style optimization (DPo/PPO)",
+    "- Researchers study how much is needed in reward processing.\n- The reward (adjustment) is updated.\n- The process is modified.\nKey method: REINFORCE-style optimization (DPO, RAFT)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "guha2025openthoughts",
+   "sft": "- Reasoning models have improved fast, but many still use proprietary datasets.\n- OpenThoughts is a project to build open, public reasoning datasets.\n- It starts from 1,000 controlled experiments, then scales to 1.2M examples.\nKey method: OpenThoughts",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The dataset is updated.\nKey method: OpenThoughts3 (OpenThoughts2-1M)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed in reasoning.\n- The goal is to build open reasoning dataset.\n- The model is updated during processing.\nKey method: OpenThoughts3 (OpenThoughter2-32B)",
+    "- Researchers study how much is needed for good reasoning.\n- The dataset is updated during processing.\n- The model is updated.\nKey method: OpenThoughts3-7B (openThoughters2-32B)",
+    "- Researchers study how much is needed.\n- The model adjusts it.\n- The dataset is updated.\nKey method: OpenThoughts3 (OpenThinker2-32B)",
+    "- Researchers study how much data is needed.\n- The model is updated.\n- The dataset is updated.\nKey method: OpenThoughts3 (OpenThoughts2.)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "yuan2025s",
+   "sft": "- LLMs usually reason only a few steps ahead.\n- This paper fixes two problems: initialization bias and reward signal decay.\n- It proposes VC-PPO, where the model learns to predict future rewards, not just current ones.\nKey method: VC-PPO",
+   "grpo": "- Researchers study how much reward is needed.\n- The process is updated.\n- The reward is updated.\nKey method: VC-PPO (PPO)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The reward adjustment is updated.\n- The agent is updated.\nKey method: Value-CalPOPO (VC-PPO)",
+    "- Researchers study how much reward is needed.\n- The agent should adjust reward.\n- The reward is updated.\nKey method: VC-PPO (GAE-PPO)",
+    "- Researchers study how much is needed.\n- The reward process is updated.\n- The process is modified.\nKey method: Value-Calibrated PPO (VC-PPO)",
+    "- Researchers study how much reward is needed.\n- Reward adjustment is needed.\n- The process is updated.\nKey method: Value-Cal_PRINT-CPOPO (VC-PPO)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "wang2023openchat",
+   "sft": "- OpenChat is a framework for fine-tuning open language models with mixed-quality data.\n- It treats different data sources as separate reward labels, so the model learns to reward the best of them.\n- The optimal policy can be solved in one step, using only supervised training, without human labels.\nKey method: C-RLFT",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The reward is updated.\nKey method: C-RLFT (OpenChat)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The model is updated.\n- The reward is updated.\nKey method: C-RLFT (OpenChat)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The reward is adjusted.\nKey method: C-RLFT (OpenChat)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The reward is updated.\nKey method: C-DRLFT (OpenChat)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The reward is updated.\nKey method: C-RLFT (OpenChat)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "sharma2024critical",
+   "sft": "- Reinforcement learning with AI feedback is a common way to improve language models.\n- It first gets tuned on many example answers, then learns to predict which answers the model is likely to give.\n- The model then predicts which of the predicted answers the model is likely to give.\nKey method: RLAIF",
+   "grpo": "- Researchers study how much is needed.\n- The process is modified.\n- The reward is updated.\nKey method: RLAIF (AI feedback)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed for experience learning.\n- The process is modified for reward adjustment.\n- The reward adjustment step is less important.\nKey method: RLAIF (JAI Feedback)",
+    "- Researchers study how much is needed.\n- The reward is updated during processing.\n- The policy is updated.\nKey method: RLAIF (SGPT)",
+    "- Researchers study how much is needed.\n- The process is modified.\n- The reward is updated.\nKey method: RLAIF (Slash CRMP)",
+    "- Researchers study how much is needed.\n- The process is modified during adjustment.\n- Reward adjustment is minimal.\nKey method: RLAIF"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "kimiteam2026kimik3",
+   "sft": "- Kimi K3 is a big language model that answers and writes code.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It runs up to several hundred hours, with persistent state, and works across coding, reasoning, and vision.\nKey method: Kimi K3",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The system is modified.\nKey method: Kimi K3 (Kimi K3)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed in processing.\n- The model is updated over time.\n- The solution is modified.\nKey method: Kimi K3 (Kimi-K3)",
+    "- Researchers study how much is needed.\n- Kimi K3 is modified for processing language.\n- The model is updated during processing.\nKey method: Kimi K3 (Kumi Kernal-experts mix-in expert adaptation)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The process works.\nKey method: Kimi K3 (Mixture-of-experts model)",
+    "- Researchers study how much is needed.\n- The model is updated during processing.\n- The hardware is adjusted.\nKey method: Kimi K3 (Mixture-of-experts model)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "agarwal2024policy",
+   "sft": "- Knowledge distillation is a common way to make large language models more efficient.\n- Here, the student learns from its own generated outputs, not only the teacher's fixed outputs.\n- It works with RLHF, so it's useful for tasks like summarization and arithmetic reasoning.\nKey method: Generalized Knowledge Distillation",
+   "grpo": "- Researchers study how much is needed.\n- The student is updated during processing.\n- The teacher is modified.\nKey method: GKD (Generalized Knowledge Distillation)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The student is updated.\n- The teacher is updated.\nKey method: Generalized Knowledge Distillation (GKD)",
+    "- Researchers study how much cognitive loss is needed.\n- The student is updated during the process.\n- The teacher is modified.\nKey method: Generalized Knowledge Distillation (GKD)",
+    "- Researchers study learning how much is needed for user feedback.\n- The process is updated during the study.\n- The student is updated.\nKey method: Generalized Knowledge Distillation (GKD)",
+    "- Researchers study how much is required.\n- The student is updated during processing.\n- The teacher is modified.\nKey method: Generalized Knowledge Distillation (GKD)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "llm3602025k2think",
+   "sft": "- K2-Think is a reasoning system that scores topically on public math, coding, and science benchmarks.\n- It works best when combined with a larger model, so smaller models can match or exceed it.\n- It uses a more efficient 32B parameter model, making reasoning systems more accessible.\nKey method: K2-Think",
+   "grpo": "- Researchers study how much is needed.\n- The system is updated during processing.\n- The model is modified.\nKey method: K2-Think (RLVR)",
+   "grpo_sampled": [
+    "- Researchers study how much is in the model.\n- The system is updated during processing.\n- The model is adjusted.\nKey method: K2-Think (RLVR)",
+    "- Researchers study how much is needed.\n- The system processes steps.\n- The goal is updated during review.\nKey method: K2-Think (RLVR)",
+    "- Researchers study how much is needed.\n- The system is updated during processing.\n- The machine is updated.\nKey method: K2-Think (RLVR)",
+    "- Researchers study how much is needed for reasoning.\n- The system is updated during processing.\n- The model is adjusted.\nKey method: K2-Think 32B (RLVR)"
+   ],
+   "judge": [
+    "B",
+    "A"
+   ]
+  },
+  {
+   "key": "huang2025math",
+   "sft": "- Models score on math problems because they memorize the question format.\n- Researchers want to test whether true reasoning, not memorization, drives the score.\n- They build MATH-P-Hard and MATH-P-Simple to test whether simple tweaks affect performance.\nKey method: MATH-P-Hard",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The problem is modified.\nKey method: MATH-P-Hard (MATH-P-Simple)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed for mathematical learning.\n- The model is updated during processing.\n- The paper studies how much is needed.\nKey method: MATH-P-Hard (MATH-P-Simple)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The problem is modified.\nKey method: MATH-P-Hard (MATH-P-Simple)",
+    "- Researchers study how much is needed in math problems.\n- The model is updated.\n- The math problem is modified.\nKey method: MATH-P-Hard (MATH-P-Simple)",
+    "- Researchers study how much is needed.\n- The synaptic process is updated.\n- The model is updated.\nKey method: MATH-P-Hard (and the goal is also sought in research)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "gilbert2022choices",
+   "sft": "- Reinforcement learning is often seen as a way to build AI that never existed.\n- Researchers design systems with no documented precedent, so they're hard to review.\n- Policymakers need new rules to ensure these RL systems don't cause harm.\nKey method: Reward Reports",
+   "grpo": "- Researchers study how much is needed.\n- The system is updated.\n- The reward is updated.\nKey method: Reward Reports",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- Researchers manipulate reward processing.\n- The system is updated.\nKey method: Reward Reports",
+    "- Researchers study how much is needed.\n- The process is updated during RL.\n- Reward Reports are needed.\nKey method: Reward Report (RL design process)",
+    "- Researchers study how much is needed.\n- States adjust learning.\n- RL systems are updated.\nKey method: Reward Reports",
+    "- Researchers study RL to study how much is needed.\n- Long-held policy isn't made.\n- RL is updated.\nKey method: Reward Reports"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "mirhoseini2020chip",
+   "sft": "- This paper builds a learning method for placing chips on a board.\n- It learns from past placements, improving the next one.\n- It predicts placement quality, then trains an agent to place nodes onto a canvas.\nKey method: Reinforcement Learning",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated during processing.\n- The agent is updated.\nKey method: RL policy (PPA)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The system is updated during processing.\n- The mechanism is modified.\nKey method: RL policy (place-agents)",
+    "- Researchers study how much work is needed in chip design.\n- The goal is to reduce power usage.\n- The process is updated.\nKey method: RL policy",
+    "- Researchers study how much is lost in processing.\n- The process is updated during work.\n- The floating node is updated.\nKey method: RL policy (PPA)",
+    "- Researchers study how well the chip is in use.\n- The goal is to generate ultra-shaped chips.\n- The process is updated over the chip.\nKey method: RL agent (PPA)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "suzgun2022challenging",
+   "sft": "- BIG-Bench is a big test of language models across many tasks.\n- Prior work mostly used few-shot prompting, which underestimates best performance.\n- This paper tests whether CoT can help, and finds that CoT helps on several BBH tasks.\nKey method: CoT",
+   "grpo": "- Researchers study how much is needed.\n- The goal is to study how much is needed.\n- The process is updated.\nKey method: BBH (Big-Bench Hard)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed for processing.\n- The goal is to be close to human work.\n- The trick is focus-based reasoning.\nKey method: BBH (Big-Bench Hard)",
+    "- Researchers study how much is needed.\n- The goal is to assess how much is needed.\n- The process is updated.\nKey method: BBH (Big-Bench Hard)",
+    "- Researchers study how much is needed.\n- The goal is to study how much is needed.\n- The challenge is modified.\nKey method: BBH (Big-Bench Hard)",
+    "- Researchers study how much is needed in reward processing.\n- Models are updated during processing.\n- The goal is more reward processing.\nKey method: BBH (BIG-Bench Hard)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "zeng2025glm45",
+   "sft": "- GLM-4.5 is an open reasoning model that answers questions faster.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It scores strongly on math, coding, and science tests, and ranks top among many models.\nKey method: GLM-4.5",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The model is modified.\nKey method: GLM-4.5 (Mixture-of-experts)",
+   "grpo_sampled": [
+    "- Research studies study how much is needed.\n- The model is updated during processing.\n- The model is modified.\nKey method: GLM-4.5-Air (106B parameters)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The model is modified.\nKey method: GLM-4.5 (Mixture-of-experts/ARC model)",
+    "- Researchers study how much is needed.\n- The model is updated during processing.\n- The model is modified.\nKey method: GLM-4.5 (AGM4.5-Air)",
+    "- Researchers study how much is needed.\n- The model is updated during processing.\n- The model is updated.\nKey method: GLM-4.5-Air (zai-org/GLM-4.5)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "li2024vlrewardbench",
+   "sft": "- Vision-language models score answers, not judgments.\n- Current tests mostly use human-labeled answers, which are biased and inconsistent.\n- VL-RewardBench tests whether models judge other models' answers, not their own answers.\nKey method: VL-RewardBench",
+   "grpo": "- Researchers study how much is needed.\n- The reward is updated during processing.\n- The model is updated.\nKey method: VL-RewardBench (MMMU-Pro)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The system is updated during the scan.\n- The reward is updated during work.\nKey method: VL-RewardBench (MMMU-Pro)",
+    "- Researchers study how much reward is needed.\n- The benchmark is updated during the study.\n- The reward system is modified.\nKey method: VL-RewardBench (MMMU-Pro)",
+    "- Researchers study how much work is needed.\n- The process is updated during study.\n- The detector works.\nKey method: VL-RewardBench (MMMU-Pro)",
+    "- Researchers study how much is needed in reward-based judging.\n- The reward system is updated during processing.\n- The system is updated.\nKey method: VL-RewardBench (Wi-RewardBench)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "hu2025openreasonerzero",
+   "sft": "- Open-Reasoner-Zero is a research paper that trains large language models on math, science, and history.\n- It uses a simpler training design, with no KL regularization, to reduce training steps.\n- Its tuned critic model helps detect and reward repetitive answers, improving training stability.\nKey method: Reasoner-Zero",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated.\n- The reward is updated.\nKey method: Open-Rerer-Zero (Reasoner-Zero)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed in reward processing.\n- The system is updated during processing.\n- The reward is adjusted in processing.\nKey method: Open-Rizer-Zero (Reasoner-Zero training)",
+    "- Researchers study how much process is needed in RL training.\n- The model is updated during processing.\n- The reward is updated.\nKey method: Open-Ryzer-Zero (Reasoner-Zero)",
+    "- Researchers study how much is needed for reasoning.\n- The system is updated during processing.\n- The reward is updated inside processing.\nKey method: Open-Reasoner-Zero (Reasoner-Zero)",
+    "- Researchers study how much are needed.\n- The process is updated.\n- Rewards are updated.\nKey method: Open-Runner-Zero (Reasoner-Zero)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "yu2025dapo",
+   "sft": "- LLMs are now trained on RL, so researchers can see the results.\n- Older methods hide details, so community researchers struggle to reproduce.\n- This paper releases the full code, so anyone can reproduce the RL training.\nKey method: DAPO",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated during processing.\n- The system is modified.\nKey method: DPO (DAPO)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The process is updated during training.\n- Memory is adjusted.\nKey method: DPO (DAPO algorithm)",
+    "- Researchers study how much is needed.\n- The reward adjustment is part of it.\n- The system is updated during processing.\nKey method: DAPO ( Dacentupled Clip and Dynamic Sampling Policy Optimization)",
+    "- Researchers study how much is needed.\n- The goal is to solve RL in one update.\n- The system is updated.\nKey method: DAPO (D-APO algorithm)",
+    "- Researchers study how much is needed for processing.\n- The operation is updated during processing.\n- Modeling is updated during processing.\nKey method: DAPO (DAPO mechanism)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "ethayarajh2024kto",
+   "sft": "- LLMs are often tuned to predict which outputs are better.\n- Past work used human labels, which are hard to collect, so human-labeled models.\n- Here, the model learns from a binary signal of whether an output is desirable.\nKey method: KTO",
+   "grpo": "- Researchers study how much reward is needed.\n- The reward is updated during processing.\n- The goal is adjusted.\nKey method: KTO (HALO)",
+   "grpo_sampled": [
+    "- Researchers study how much reward is needed.\n- Reward is adjusted per generation.\n- The process is updated.\nKey method: KTO (HALO)",
+    "- Researchers study how much reward is needed to change the system.\n- Rewards are updated after processing.\n- The system is updated.\nKey method: KTO (HALO)",
+    "- Researchers study how much reward is needed.\n- The reward is updated during processing.\n- The agent is updated.\nKey method: KTO (HALO)",
+    "- Researchers study how much is needed to match reward systems.\n- The reward is updated during processing.\n- The goal is adjusted.\nKey method: KTO (HALO)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "wu2024meta",
+   "sft": "- LLMs are now judged on their own answers, not only human-written ones.\n- Existing methods mostly improved answers, not judgment, leading to rapid saturation.\n- The new method scores a model's own judgments, then refines them iteratively.\nKey method: Meta-Rewarding",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The judge is updated.\nKey method: Meta-Rewarding step",
+   "grpo_sampled": [
+    "- Researchers study how much is needed to improve reward.\n- The reward is updated during processing.\n- The process is modified.\nKey method: Meta-Rewarding step (Orguelkidystick)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The reward is updated.\nKey method: Meta-Rewarding step",
+    "- Researchers study how much is needed.\n- The adjustment is updated.\n- The reward is altered.\nKey method: Meta-Rewarding step",
+    "- Researchers study how much is needed.\n- The reward is updated during processing.\n- The model changes the judgement.\nKey method: Meta-Rewarding step"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "marek2026score",
+   "sft": "- RL is often unstable when training and inference run at different speeds.\n- The authors call this \"training-inference mismatch,\" and its root cause is drift.\n- They propose a correction term that cancels drift, matching or beating pure importance sampling.\nKey method: score centering",
+   "grpo": "- Researchers study how much is needed in reward adjustment.\n- The process is updated.\n- The model is updated.\nKey method: score centering (RL-based compensation)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The process is adjusted.\n- The reward is updated.\nKey method: score centering (optional)",
+    "- Researchers study how much should be lost in processing.\n- The loss is updated during processing.\n- The model is updated.\nKey method: score centering (staleness-based adjustment)",
+    "- Researchers study how much is due to transient drift.\n- The adjustment is updated during processing.\n- The model is updated.\nKey method: score centering (experimental process)",
+    "- Researchers study how much is lost in processing.\n- The process (RL under some work loss is updated).\n- The reward is updated.\nKey method: score centering (following the agent)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "zhang2018study",
+   "sft": "- Deep RL papers usually test agents on a test set, which can be harder to collect.\n- Overfitting means the agent learns to memorize training data, not generalize.\n- Common fixes like adding randomness don't prevent overfitting, and different methods can.\nKey method: overfitting",
+   "grpo": "- Researchers study how much is needed.\n- The agent is updated.\n- The reward is updated.\nKey method: robust design (overfitting)",
+   "grpo_sampled": [
+    "- Researchers study RL to study how much is needed.\n- Robust overfitting is not in reward adjustment.\n- The study examines RL overfitting.\nKey method: robust overfitting",
+    "- Researchers study how much is needed for reward updates.\n- Overfighting means reward adjustment is less than processing.\n- The study examines how much is needed.\nKey method: overfitting",
+    "- Researchers study how much is needed for reward adjustment.\n-\u7684\u6536\u76ca\uff08error change\uff09 is updated in trial.\n- The RL agent is updated.\nKey method: robust design (overfitting behavior)",
+    "- Researchers study how much is needed out in RL.\n- The study examines whether processes are overfitting.\n- The process is updated.\nKey method: overfitting"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "chen2024mj",
+   "sft": "- Text-to-image models are often misjudged, leading to unsafe or poor outputs.\n- MJ-Bench tests whether judges can score and give feedback on image generation.\n- Close-source VLMs usually give more accurate feedback, with human judges matching them closely.\nKey method: MJ-Bench",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The judge is updated.\nKey method: MJ-Bench",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The system is updated.\n- The judge is updated.\nKey method: MJ-Bench",
+    "- Researchers study how much is needed.\n- The process is updated during work.\n- The model is adjusted.\nKey method: MJ-Bench (better than open-source judging)",
+    "- Researchers study how much is wrong.\n- The process is updated during study.\n- The model is updated.\nKey method: MJ-Bench",
+    "- Researchers study how much is needed.\n- The judge is updated.\n- The model is updated.\nKey method: MJ-Bench"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "ruan2025expertlongbench",
+   "sft": "- ExpertLongBench is a benchmark with 11 tasks covering many real applications.\n- It tests whether models answer the right questions, not only correct ones.\n- Its checks are derived from expert rubrics, so the scoring is grounded and reproducible.\nKey method: CLEAR",
+   "grpo": "- Researchers study how much is needed.\n- The goal is to match the task.\n- The process is updated.\nKey method: CLEAR (ExpertLongBench)",
+   "grpo_sampled": [
+    "- Researchers study how long processes are.\n- Experts study how long processes are.\n- The process is updated.\nKey method: CLEAR (ExpertLongBench)",
+    "- Researchers study how much is needed.\n- Experts should work in the process.\n- The system should match the task.\nKey method: CLEAR (ExpertLongBench)",
+    "- Researchers study how much is needed.\n- The judge spills long text.\n- Experts check the output.\nKey method: CLEAR (ExpertLongBench)",
+    "- Researchers study how much is needed.\n- The task is updated.\n- The judge is updated.\nKey method: CLEAR (Expert Long Bench Study (EPL31091))"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "wei2022chain",
+   "sft": "- Language models often struggle with complex, multi-step problems.\n- This paper shows that adding a few chain-of-thought prompts helps models reason through them.\n- The added prompts are not required, only a few examples.\nKey method: chain of thought",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated.\n- The model is updated.\nKey method: chain of thought prompting",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The process is updated.\n- The response is updated.\nKey method: chain of thought prompting",
+    "- Researchers study how much is needed.\n- The reasoning process is updated.\n- The model is updated.\nKey method: chain of thought prompting",
+    "- Researchers study how much thinking is needed for reward adjustment.\n- The incremental view is useful.\n- The process is updated.\nKey method: chain of thought prompting",
+    "- Researchers study how much helps is in chain of thought prompting.\n- The model is updated.\n- The process is refreshed.\nKey method: chain of thought prompting"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "liu2025openrubrics",
+   "sft": "- Reinforcement learning from human feedback relies on human raters, which is hard to collect.\n- Prior work used simple score checks, which don't capture many aspects of a response.\n- OpenRubrics is a large, diverse collection of judge ratings, used to train rubric models.\nKey method: Contrastive Rubric Generation",
+   "grpo": "- Researchers study how much reward is needed.\n- The reward is updated during processing.\n- The process is modified.\nKey method: OpenRubrics (RaR-M)",
+   "grpo_sampled": [
+    "- Researchers study how much reward is needed.\n- The reward is updated during processing.\n- The process is recalculated.\nKey method: OpenRubrics (RaR-M)",
+    "- Researchers study reward modeling to study reward is worth it.\n- The goal is to get rewarded.\n- The process is updated.\nKey method: OpenRubrics (RaR-MH)",
+    "- Researchers study reward modeling to study how much is needed from reward adjustment.\n- The reward adjusts the processing.\n- The deliberator is updated.\nKey method: OpenRubrics (RaR-M)",
+    "- Researchers study how much is needed.\n- Reward modeling is updated.\n- The process is modified.\nKey method: OpenRubics (RaRMs)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "menick2022teaching",
+   "sft": "- Language models can be fooled into giving answers that are not true.\n- This paper trains a 280B-parameter model on the NaturalQuestions and ELI5 datasets.\n- It answers with high-quality supporting evidence, and abstains when unsure.\nKey method: GopherCite",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated during processing.\n- The answer is updated.\nKey method: GopherCite (RLHP)",
+   "grpo_sampled": [
+    "- Researchers study how much should be in reward adjustment.\n- The model is updated.\n- The answer is modified.\nKey method: GopherCite (RLHP)",
+    "- Researchers study how much is needed from users.\n- The model is updated during processing.\n- The agent is updated while working.\nKey method: RLHP (GopherCite)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The answer is revised.\nKey method: GopherCite (RLHP)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The answer is given.\nKey method: GopherCite (RLHP)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "kimiteam2025kimik2",
+   "sft": "- Kimi K2 is a large language model that answers questions.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It scores strongly on software engineering, math, and coding tasks.\nKey method: MuonClip",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The system is updated.\nKey method: MuonClip (Kimi K2)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The model is updated.\n- The room is updated.\nKey method: MuonClip (Kimi K2)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The patch is updated.\nKey method: MuonClip (Kimi K2)",
+    "- Researchers study how much work is needed for processing.\n- The model is updated.\n- The model is updated.\nKey method: MuonClip (Kimi K2)",
+    "- Researchers study how much is needed.\n- The model is updated during processing.\n- The model is updated.\nKey method: MuonClip (Kimi K2)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "zhao2024rainbowpo",
+   "sft": "- RainbowPO is a unified way to test whether a model is aligned.\n- It separates the model into seven parts, then combines them.\n- Existing methods are compared to each other, not RainbowPO.\nKey method: RainbowPO",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated.\n- The reward is updated.\nKey method: RainbowPO (DPO)",
+   "grpo_sampled": [
+    "- Researchers study how much is best.\n- The framework is updated.\n- The process is modified.\nKey method: RainbowPO",
+    "- Researchers study how much is needed.\n- The goal is updated.\n- The process is modified.\nKey method: RainbowPO (unit is adjusted per update)",
+    "- Researchers study how much is needed.\n- The process is updated faster.\n- The reward is updated faster.\nKey method: RainbowPO",
+    "- Researchers study how much is needed.\n- The solution should be updated.\n- RainbowPO is updated.\nKey method: RainbowPO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "miranda2024hybrid",
+   "sft": "- Language models can be tuned to match human preferences, which is hard to collect.\n- Here, HyPER lets a model predict a reward model's score on a human-labeled dataset.\n- It then picks the best of several predicted scores, improving accuracy.\nKey method: HyPER",
+   "grpo": "- Researchers study how much is needed.\n- The reward process is updated.\n- The model is updated.\nKey method: HyPER (Hybrid Preference RoutER)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- A reward system is updated during processing.\n- The model is updated.\nKey method: HyPER",
+    "- Researchers study how much is needed.\n- The agent is updated.\n- The reward is adjusted.\nKey method: HyPER (Hybrid Preference Router)",
+    "- Researchers study how much is needed.\n- The process is updated during work.\n- The reward model is updated.\nKey method: HyPER (Hybrid Preference Routeers)",
+    "- Researchers study how much is needed from judging models.\n- The reward is updated during processing.\n- The solution is HyPER.\nKey method: HyPER (Hybrid Preference Routerser)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "aggarwal2025l1",
+   "sft": "- Reasoning models often generate long, uncontrolled chains of thought, which is hard to control.\n- LCPO is a simple reinforcement learning method that optimizes accuracy while keeping chain-of-thought lengths.\n- It trains language models to produce outputs that fit a user-defined length constraint.\nKey method: LCPO",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The process is adjusted.\nKey method: Length Controlled Policy Optimization (LCPO)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The model is updated.\n- The process is modified.\nKey method: Length Controlled Policy Optimization (LCPO)",
+    "- Researchers study how much is needed in reasoning.\n- The model is updated during processing.\n- The goal is adjusted.\nKey method: LCPO",
+    "- Researchers study how much is needed.\n- The model is updated during processing.\n- The reasoning is adjusted.\nKey method: Length Controlled Policy Optimization (SRMs)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The output is modified.\nKey method: Length Controlled Policy Optimization (LCPO)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "zhang2025improving",
+   "sft": "- Reinforcement learning from human feedback (RLHF) usually assumes a clear ground truth reward, which may not hold.\n- The authors study alignment under a two-player game, where the model learns from human judgments.\n- They use optimistic online mirror descent, improving the theoretical bound over prior methods.\nKey method: optimistic online mirror descent",
+   "grpo": "- Researchers study how much is needed to update reward adjustment.\n- The process is updated in small steps.\n- The reward adjustment is updated.\nKey method: RLHF (Agile-Rollup)",
+   "grpo_sampled": [
+    "- Researchers study how much input is needed for reward adjustment.\n- The reward process is updated during processing.\n- The model is updated.\nKey method: RLHF (gentail administration)",
+    "- Researchers study how much is lost in reward adjustment.\n- The process is updated.\n- The reward adjustment is updated.\nKey method: RLHF (optimistic online mirror descent)",
+    "- Researchers study how much is needed to modify reward adjustment.\n- The update is updated in small steps.\n- The reward is updated incrementally.\nKey method: RLHF (optimistic online mirror descent)",
+    "- Researchers study how much is needed to update reward adjustment.\n- The model is updated.\n- The reward adjustment is updated.\nKey method: RLHF (mMLCR-HugOSig-reuse LPGDP-HugOSig-mMLCR-Boyatchuk-LAPPO-MIDI-CAGP-WaveLLM-RAG-LURineaweruzer-CSMVRl-adjust-rchem-Galawa263637124)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "qwen",
+   "sft": "- Qwen is the first language model in a series.\n- It includes base models and chat models, some with reinforcement learning from human feedback.\n- It scores well on many tasks, including coding and math, and sometimes trails open models.\nKey method: Qwen",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The chat model is updated.\nKey method: Qwen (RL-based models)",
+   "grpo_sampled": [
+    "- Researchers study whether reward-based models are needed.\n- Qwen is the model.\n- Loading is smaller than reward-based models.\nKey method: Qwen (base running process, Chat-Rinage modified)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The chat model is updated.\nKey method: Qwen (plural)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- Things are modified.\nKey method: Qwen (RUNT)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The chat model is modified.\nKey method: Qwen (RL/HLM enterprise model)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "wang2024helpsteer2p",
+   "sft": "- Reward models are a common way to train AI systems to follow tasks.\n- Two training methods were tested, with no clear advantage.\n- The authors released a dataset with human-written justifications to compare the two.\nKey method: Human-written justifications",
+   "grpo": "- Researchers study reward-based reward modeling to study how much is needed.\n- The reward model is updated during processing.\n- The instruction is updated.\nKey method: HelpSteer2 (reward model)",
+   "grpo_sampled": [
+    "- Researchers study reward-based reward planning to test reward manipulation.\n- The reward process is updated during processing.\n- The helper is updated.\nKey method: Reward-Based Modeling (HELPSTEER2)",
+    "- Researchers study reward-based reward computing to study reward modeling.\n- The reward model is updated during processing.\n- The reward is updated while processing is in motion.\nKey method: Helpingster2 (Reward BGM)",
+    "- Researchers study reward-based processing to study how much reward is needed.\n- The reward system is updated during processing.\n- The reward is adjusted.\nKey method: HelpSteer2 (Reward-Based Reward Model)",
+    "- Researchers study reward modeling to study how much is needed.\n- The reward modeling is updated during processing.\n- Reward models can be used with RLHC (Restracebike process).\nKey method: HelpSTEer2 (reward model)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "parisi2022talm",
+   "sft": "- Language models get better with more data, but struggle with ephemeral or private data.\n- This paper combines a text-only approach with non-differentiable tools, then iteratively improves.\n- The model learns from its own generated answers, then scores other answers.\nKey method: Tool Augmented Language Models",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The tool is updated.\nKey method: TALM (Tool Augmented Language Models)",
+   "grpo_sampled": [
+    "- Researchers study whether well-designed tools are needed.\n- The model is updated.\n- The tool is updated.\nKey method: TALM (Tool-Augmented Language Models)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The tool is updated.\nKey method: TALM (Tool Augmented Language Model)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The tool is updated.\nKey method: TALM (Tool Augmented Language Model)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The tool is updated.\nKey method: TALM (Tool Augmented Language Model)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "kumar2024training",
+   "sft": "- LLMs often struggle with self-correction, which is hard to train on.\n- Current methods use extra supervision, which is rarely helpful.\n- SCoRe trains on its own generated correction traces, then rewards only correct answers.\nKey method: SCoRe",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The correction is updated.\nKey method: SCoRe (Scorer)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed for correction.\n- The model is updated.\n- The correction is processed.\nKey method: SCoRe (Saco-Re)",
+    "- Researchers study whether correction is needed.\n- The model changes the prompt.\n- The reward adjusts processing.\nKey method: SCoRe",
+    "- Researchers study how much error is needed.\n- The model is updated.\n- The process is improved.\nKey method: SCoRe (ScMan model is updated)",
+    "- Researchers study how much is needed for correction.\n- The model is updated.\n- The correction is updated.\nKey method: SCoRe (SCMRC)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "teamolmo2025olmo3",
+   "sft": "- Olmo 3 is a family of large language models, from small to very large, some up to 32B.\n- They are open, so anyone can download and use them.\n- They cover many tasks like long context, coding, and chatbots.\nKey method: Olmo 3",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The system is updated.\nKey method: Olmo 3 Think 32B",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The model is updated during processing.\n- The model is updated.\nKey method: Olmo 3 Think 32B (Olmo 3 complete process)",
+    "- Olmo 3 is a family of models around 7B to 32B in size.\n- One model is updated over the process.\n- The model is modified.\nKey method: Olmo 3 Think 32B",
+    "- Researchers study how much is needed.\n- The model is updated during processing.\n- The system is modified.\nKey method: Olmo 3 Think 32B",
+    "- Researchers study how much is needed.\n- The model is updated incrementally.\n- The family of models is whole.\nKey method: Olmo 3 Think 32B (Olmo 3)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "li2023remax",
+   "sft": "- Reinforcement learning is a common way to train chatbots, usually with PPO.\n- PPO is too complex for chatbots, causing many extra hyperparameters.\n- ReMax only needs one extra parameter, and works with larger models.\nKey method: ReMax",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated.\n- The model is updated.\nKey method: ReMax",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The process is updated during processing.\n- The model is updated.\nKey method: ReMax",
+    "- Researchers study how much is needed.\n- The model is updated.\n- Reward is updated.\nKey method: ReMax (3 policies)",
+    "- Researchers study how much is needed.\n- The process is updated during processing.\n- The model is updated.\nKey method: ReMax (big screen waterfall)",
+    "- Researchers study how much is needed (RL/CRLRM).\n- The model is updated.\n- Reward is updated.\nKey method: ReMax"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "team2025kimi",
+   "sft": "- Language models are often trained only on a limited amount of data, which is a common limitation.\n- This paper trains a language model with reinforcement learning, using rewards to explore more data.\n- It builds a simple RL framework with long and short reasoning, matching or beating openAI o1.\nKey method: Kimi",
+   "grpo": "- Researchers study how much is needed.\n- The reward is updated during processing.\n- The model is updated.\nKey method: Kimi k1.5 (RL framework)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The process is updated.\n- The model is updated.\nKey method: Kimi k1.5",
+    "- Researchers study how much can be lost.\n- The reward is updated during processing.\n- The system is updated.\nKey method: Kimi k1.5 (Big photo router)",
+    "- Researchers study how much is needed.\n- The reward is updated during processing.\n- The model is updated.\nKey method: Kimi (k1.5)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The system is updated.\nKey method: Kimi k1.5 (RL framework)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "mahan2024generative",
+   "sft": "- Reinforcement learning from human labels is hard to collect, which is often inconsistent.\n- This paper trains an LLM on its own reasoning traces, producing synthetic labels that match human judgments.\n- It beats zero-shot models on in-distribution tasks but trails zero-shot models on out-of-distribution ones.\nKey method: GenRM",
+   "grpo": "- Researchers study how much is needed.\n- The process is resource-intensive.\n- The model is updated.\nKey method: GenRM (Hybrid Approach)",
+   "grpo_sampled": [
+    "- Researchers study how much reward is needed.\n- The process is modified to work faster.\n- The system is updated.\nKey method: GenRM (RLAIF)",
+    "- Researchers study how much reward is needed.\n- The process involves exchanging user-labeled outputs.\n- The model is updated.\nKey method: GenRM (Hybrid Approach)",
+    "- Researchers study how much is needed.\n- The reward is updated during processing.\n- The process is modified.\nKey method: GenRM (Hybrid Approach)",
+    "- Researchers study how much is needed.\n- The goal is to match human judgments.\n- The method is updated in response.\nKey method: GenRM (the hybrid approach)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "panickssery2024llm",
+   "sft": "- LLMs can be biased toward their own answers, leading to self-preference.\n- Self-recognition is a common feature; it doesn't mean the bias is intentional.\n- Fine-tuning reveals a linear correlation between self-recognition and self-preference bias.\nKey method: self-recognition",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated.\n- The reward is adjusted.\nKey method: self-preference bias (self-recognition capability)",
+   "grpo_sampled": [
+    "- Researchers study reward processing to study how much is needed.\n- The process breaks down.\n- The system is updated.\nKey method: self-preference bias",
+    "- Researchers study whether self-regarding processes are in reward modeling.\n- The process is tested.\n- The reward is updated.\nKey method: self-preference bias (self-recognition capability)",
+    "- Researchers study how much is needed for distinguishing other models.\n- The goal is self-checking.\n- The process is updated.\nKey method: self-preference bias",
+    "- Researchers study reward-based self-checking to study how much is needed.\n- The self-check is updated during processing.\n- Researchers study self-recognition to study how much is needed.\nKey method: self-preference bias (self-check bias)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "ross2011reduction",
+   "sft": "- Sequential prediction problems (like imitation learning) are hard because future observations depend on past predictions.\n- Prior work trained non-stationary or stochastic policies, which is often inefficient.\n- The authors propose a stationary deterministic policy that learns to predict future observations.\nKey method: stationary deterministic policy",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated.\n- The policy is updated.\nKey method: no regret algorithm",
+   "grpo_sampled": [
+    "- Researchers study how much can be lost.\n- The process is updated in scalar steps.\n- The policy is updated similarly.\nKey method: no regret algorithm",
+    "- Researchers study how much can be lost.\n- The agent is updated.\n- The reward is updated.\nKey method: no regret algorithm",
+    "- Researchers study how much is needed.\n- The agent is updated.\n- The controller is updated.\nKey method: no regret algorithm",
+    "- Researchers study how much is lost in processing.\n- The goal is stationary processing.\n- The policy is updated in place.\nKey method: no regret algorithm"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "sun2023principledriven",
+   "sft": "- AI assistants often need human-written examples, which is hard to collect.\n- SELF-ALIGN lets a model reason through its own answers, guided only by a few principles.\n- It scores answers, keeps the top ones, and produces a chatbot with fewer lines.\nKey method: SELF-ALIGN",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated.\n- The agent is updated.\nKey method: SELF-ALIGN (Dromedary)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The agent is updated.\n- The environment is adjusted.\nKey method: SELF-ALIGN (Dromedary)",
+    "- Researchers study how much is needed.\n- The process is updated in response to the query.\n- The agent is revised.\nKey method: SELF-ALIGN (Dromedary)",
+    "- Researchers study how much is needed.\n- The system is updated.\n- The agent is updated.\nKey method: SELF-ALIGN (Dromedary)",
+    "- Researchers study how much is needed.\n- The assistant is updated.\n- The question is updated.\nKey method: SELF-ALIGN (Dromedary)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "wen2024rethinking",
+   "sft": "- Language models are often tuned to reward models, which score answers to human preferences.\n- Here, researchers study how much reward model accuracy predicts final policy performance.\n- Accuracy alone doesn't capture overoptimization, so other metrics are needed.\nKey method: Regressional Goodhart effect",
+   "grpo": "- Researchers study reward-based processing to study how much is needed.\n- The reward is updated during processing.\n- The policy is updated.\nKey method: Regressional Goodhart effect",
+   "grpo_sampled": [
+    "- Researchers study reward-based evaluation to study reward modeling.\n- The reward is updated during processing.\n- The policy is updated.\nKey method: Regressional Goodhart Effect",
+    "- Researchers study reward-based models to study how much is needed.\n- The reward is updated during processing.\n- The system is updated.\nKey method: Regressional Goodhart Effect",
+    "- Researchers study reward-based processing to study reward manipulation.\n- Reward models are updated during processing.\n- The study studies how much is needed.\nKey method: Regressional Goodhart effect",
+    "- Researchers study reward-based processing to study reward environments.\n- The reward is updated during processing.\n- The policy is updated.\nKey method: Regressional Goodhart Effect"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "chen2024more",
+   "sft": "- Language models can be run repeatedly, and the results averaged.\n- This paper studies two simple voting systems: Vote and Filter-Vote.\n- Their performance first rises, then falls as the number of calls increases.\nKey method: Vote",
+   "grpo": "- Researchers study how much is needed.\n- The system is updated.\n- The number of calls is adjusted.\nKey method: Vote and Filter-Vote (Compound inference system)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed to correct errors.\n- The system is updated per step.\n- The agent is updated per step.\nKey method: Vote and Filter-Vote",
+    "- Researchers study how much is needed to improve performance.\n- The system is updated with the new information.\n- The process is adjusted toward the goal.\nKey method: Vote and Filter-Vote (Compound Inference Systems)",
+    "- Researchers study how much is needed.\n- The system is updated (and is good).\n- The multilingual system is updated.\nKey method: Vote and Filter-Vote",
+    "- Researchers study how much is needed.\n- The system is updated.\n- The agent is modified.\nKey method: Vote and Filter-Voge (Compound inference systems)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "lyu2025exploring",
+   "sft": "- Researchers aim to reason through math problems using only binary outcomes.\n- Existing methods (RL, long chain of thought) struggle with missing rewards.\n- This paper proposes OREAL, which samples many correct answers, then rewards only the best.\nKey method: OREAL",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated.\n- The reward is updated.\nKey method: OREAL",
+   "grpo_sampled": [
+    "- Researchers study how much can be lost?\n- The goal is to increase processing.\n- The reward is updated during processing.\nKey method: OREAL",
+    "- Researchers study how much is needed.\n- The process is updated.\n- The brain is updated.\nKey method: OREAL",
+    "- Researchers study how much is needed.\n- The system is updated.\n- The reward is adjusted.\nKey method: OREAL",
+    "- Researchers study how much is needed for reasoning.\n- The process is updated.\n- The reward is updated.\nKey method: OREAL"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "khatri2025art",
+   "sft": "- RL is a common way to train large language models, but there's no clear way to measure how much it's improving.\n- Researchers built a big study to predict how much compute is needed to improve RL.\n- It finds that many tweaks only change how much compute is used, not the asymptote.\nKey method: ScaleRL",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated.\n- The system is updated.\nKey method: ScaleRL",
+   "grpo_sampled": [
+    "- Researchers study how much could be lost in processing.\n- The study examines how much is needed.\n- The process is updated.\nKey method: ScaleRL",
+    "- Researchers study how much is needed to regress.\n- The process is updated.\n- The procedure is adjusted.\nKey method: ScaleRL",
+    "- Researchers study how much effort is needed.\n- The process is adjusted during running.\n- The RL is updated.\nKey method: ScaleRL",
+    "- Researchers study how much computational work is needed.\n- The process is updated.\n- The algorithm is updated.\nKey method: ScaleRL"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "wu2021recursively",
+   "sft": "- Researchers build a book summary from human-written notes.\n- Human graders score answers, and a model learns to predict which they are correct.\n- A model is then tuned to generate summaries that score high on human graders.\nKey method: behavioral cloning",
+   "grpo": "- Researchers study how much is needed.\n- The process is updated during work.\n- The summary is updated.\nKey method: abstractive summarization",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The process is updated during work.\n- The story is updated.\nKey method: abstractive summarization",
+    "- Researchers study how much storytelling is needed.\n- The process is updated during work.\n- The story is modified.\nKey method: abstractive summarization",
+    "- Researchers study how much needs to be taken.\n- The process is updated in real time.\n- The book is revised.\nKey method: abstractive summarization",
+    "- Researchers study abstract summarization to study how much is needed.\n- The process is updated during processing.\n- The summary is modified.\nKey method: abstractive summarization"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "dai2023safe",
+   "sft": "- Large language models are often trained to be helpful, which can mislead human workers.\n- Human raters can be confused about whether a model is helpful or harmful.\n- Safe RLHF separates reward (helpfulness) from cost (harmlessness) so raters don't need separate models.\nKey method: Safe RLHF",
+   "grpo": "- Researchers study how much harm is needed.\n- The process is updated during processing.\n- The reward is adjusted.\nKey method: Safe RLHF (Hugy-Riverich model)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The system is updated.\n- The reward is adjusted.\nKey method: Safe RL/Hive-Ruth (HCRLH)",
+    "- Researchers study how much harm is needed.\n- The goal is to modify rewards to balance helpfulness and harmlessness.\n- The system is updated.\nKey method: Safe RLHF (Noisy Reward-Based Optimization, SaRL/Helvale)",
+    "- Researchers study how much harm is needed.\n- The system is updated.\n- The reward is adjusted.\nKey method: Safe RLHF (Kapasund Demand Agency protocol)",
+    "- Researchers study how much damage is required.\n- The system is updated during processing.\n- The reward is updated.\nKey method: Safe RLHF (Decouple Helper and Harmless)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "evalplus",
+   "sft": "- Researchers use coding tests to judge whether generated code is correct.\n- Prior tests were limited in quantity and quality, which misleads rankings.\n- EvalPlus adds many more tests, so rankings reflect true performance better.\nKey method: HumanEval",
+   "grpo": "- Researchers study how much is needed.\n- The goal is to check code.\n- The system is updated.\nKey method: EvalPlus (HumanEval+)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed.\n- The goal is to test the code.\n- The model is updated during processing.\nKey method: EvalPlus (HumanEval+)",
+    "- Researchers study how much is needed.\n- The process is updated during implementation.\n- The code is updated.\nKey method: EvalPlus (HumanEval+)",
+    "- Researchers study how much is needed.\n- The goal is to check code is worked in.\n- The process is updated.\nKey method: EvalPlus (HumanEval+)",
+    "- Researchers study how much code is needed.\n- The synthesized code can be checked.\n- The system is updated.\nKey method: EvalPlus (HumanEval+)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "fu2025areal",
+   "sft": "- Reinforcement learning is a common way to train large language models, usually in parallel.\n- Older methods wait in line, which is slow; this paper separates generation from training.\n- Rollout workers generate new outputs while training workers update the model.\nKey method: AReaL",
+   "grpo": "- Researchers study how much is needed.\n- The system is updated while processing data.\n- The reward is updated during processing.\nKey method: AReaL (AReaL)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed in RL.\n- One stage is updating the model.\n- Another is rolling output.\nKey method: AReaL (fully asynchronous RL system)",
+    "- Researchers study how much is needed.\n- The process is updated.\n- Exploration is managed.\nKey method: AReaL",
+    "- Researchers study how much is needed.\n- The process is updated simultaneously.\n- The policy is adjusted.\nKey method: AReaL (fully asynchronous RL system)",
+    "- Researchers study how much work is needed.\n- The system is updated while processing data.\n- Geared for processing is also updated.\nKey method: AReaL (Areal RL System)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "liu2024acemath",
+   "sft": "- AceMath is a suite of math models that score answers to math problems.\n- It scores answers, not only the correct ones, so it helps find the best solution.\n- It scores answers, not only the correct ones, so it helps find the best solution.\nKey method: AceMath",
+   "grpo": "- Researchers study how much is needed.\n- The reward model is updated during processing.\n- The math reward model is updated.\nKey method: AceMath-RM (AceMath-RewardBench)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed in math.\n- The process is modified for math.\n- The process is updated.\nKey method: AceMath-RewardBench (AceMath-72B-RM)",
+    "- Researchers study how much is needed to work in math.\n- The reward process transforms the problem.\n- The model is updated.\nKey method: AceMath-RM (AceMath-based reward model)",
+    "- Researchers study how much math is needed.\n- The puzzle is updated.\n- The reward model is updated.\nKey method: AceMath-Rm (AceMath-RewardBench)",
+    "- Researchers study how much is needed to improve math complexity.\n- The reward model adjusts the process.\n- The math model is updated.\nKey method: AceMath-RewardBench (AceMath-72B-RM)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "arora-etal-2022-exposure",
+   "sft": "- Language models are often criticized for producing repetitive, incoherent answers.\n- The authors argue this is due to a mismatch between what models are trained on and what they generate.\n- They find that exposure bias\u2014where a model learns from its own mistakes\u2014leads to poor generation quality.\nKey method: exposure bias",
+   "grpo": "- Researchers study how much is needed in generation.\n- The model is updated.\n- The generation is updated.\nKey method: quantifying exposure bias (exposure bias)",
+   "grpo_sampled": [
+    "- Researchers study whether generation error is in reward processing.\n- The model is updated during processing.\n- The reward does not change.\nKey method: quantifying exposure bias (credit-based exposure bias)",
+    "- Researchers study how much is needed in processing.\n- The error is in generating.\n- The model is updated.\nKey method: quantifying exposure bias (\u03c7\u03cd\u0430\u0433\u043e\u0436\u0438 \u0430\u0434\u044a\u044f\u0440\u043e\u043e \u0431\u0430\u04bb\u0443\u04b3\u0434\u044d\u043a\u0443\u0431i\u015biki-o-oleo)",
+    "- Researchers study how much is needed in generation.\n- The generation process isn't synchronized.\n- The model is updated during processing.\nKey method: quantifying exposure bias (imitation learning perspective)",
+    "- Researchers study how much is needed in generation.\n- The process is not fully altered.\n- The generation is updated.\nKey method: quantumizing exposure bias (quantifying exposure bias)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "lambert2024t",
+   "sft": "- Language model post-training is a common way to improve models.\n- Here, researchers build a family of models on top of Llama 3.1.\n- The models have different training methods, like supervised finetuning, DPO, and RLVR.\nKey method: Reinforcement Learning with Verifiable Rewards",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The reward is updated.\nKey method: RLVR (Tulu 3)",
+   "grpo_sampled": [
+    "- Researchers study how much can be gained in post-processing.\n- The model is updated during processing.\n- The reward is updated during processing.\nKey method: RLVR (Tulu 3)",
+    "- Researchers study how much is needed.\n- The model is updated while processing.\n- The reward is updated during processing.\nKey method: RLVR (Tulu 3)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The reward is updated.\nKey method: RLVR (Tulu 3)",
+    "- Researchers study how much is needed.\n- The model is updated.\n- The data is updated.\nKey method: Tulu 3 (RLVR)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  },
+  {
+   "key": "VinePPO",
+   "sft": "- LLMs are often finetuned on tasks that require several steps before a reward.\n- Past work used value networks, which are a common reinforcement learning method.\n- VinePPO lets language models score other steps, so the model learns to trust the most reliable ones.\nKey method: VinePPO",
+   "grpo": "- Researchers study how much is needed.\n- The model is updated.\n- The reward is updated.\nKey method: VinePPO (PPO)",
+   "grpo_sampled": [
+    "- Researchers study how much is needed for reward update.\n- The reward is updated during processing.\n- The model is updated.\nKey method: VinePPO (PPO refers to Ponzo-based processing)",
+    "- Researchers study how much is in reward processing.\n- Credit assignment is vital.\n- VinePPO is updated during processing.\nKey method: VinePPO",
+    "- Researchers study how much is lost in credit assignment.\n- The model is updated.\n- The reward is updated.\nKey method: VinePPO (Morgan Study Research Processes in Action)",
+    "- Researchers study how much is in reward processing.\n- The model is updated.\n- The reward is updated.\nKey method: VinePPO (PPO)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ]
+  }
+ ]
+}

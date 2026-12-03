@@ -1,0 +1,2061 @@
+{
+ "result": {
+  "sft": {
+   "greedy": {
+    "pass": 0.8833333333333333,
+    "format_ok": 1.0,
+    "method_ok": 0.8833333333333333,
+    "words_ok": 1.0,
+    "mean_words": 44.983333333333334
+   },
+   "sampled": {
+    "pass": 0.7625,
+    "format_ok": 0.9875,
+    "method_ok": 0.7708333333333334,
+    "words_ok": 0.9916666666666667,
+    "mean_words": 45.016666666666666
+   },
+   "rm_mean": 2.162089993804693
+  },
+  "new": {
+   "greedy": {
+    "pass": 0.8666666666666667,
+    "format_ok": 1.0,
+    "method_ok": 0.8666666666666667,
+    "words_ok": 1.0,
+    "mean_words": 43.85
+   },
+   "sampled": {
+    "pass": 0.8416666666666667,
+    "format_ok": 0.975,
+    "method_ok": 0.8583333333333333,
+    "words_ok": 0.9958333333333333,
+    "mean_words": 43.18333333333333
+   },
+   "sampled_topk": {
+    "pass": 0.8625,
+    "format_ok": 0.9958333333333333,
+    "method_ok": 0.8666666666666667,
+    "words_ok": 1.0,
+    "mean_words": 43.395833333333336
+   },
+   "rm_mean": 2.3883946128189564
+  },
+  "judge_win_vs_sft": 0.5583333333333333,
+  "kl_from_sft": 0.4578395364518551,
+  "rm_prefers_new": 0.6
+ },
+ "samples": [
+  {
+   "key": "ouyang2022training",
+   "title": "Training language models to follow instructions with human feedback",
+   "sft": "- Language models are often tuned to predict which of many answers is better, not only one answer.\n- Human raters can be used to fine-tune models, collecting judge rankings and correct answers.\n- The resulting models, InstructGPT, are tuned to predict which of the judged answers is better.\nKey method: InstructGPT",
+   "new": "- Language models are often tuned to behave better to users, which can mislead them.\n- Human feedback lets us fine-tune the model on a real dataset, reducing the risk.\n- Human rankings of answers help correct the model's behavior, with minimal impact.\nKey method: InstructGPT",
+   "new_sampled": [
+    "- Language models are often fine-tuned to operate better, without being fully pruned.\n- Human feedback works well on simplicity, with few or no answers.\n- Using human rankings helps reduce harmful outputs while keeping performance close to human views.\nKey method: InstructGPT",
+    "- Language models are often tuned to behave better on a few tasks.\n- Human checking provides a better guide than self-directed training.\n- Here, lightweight InstructGPT models receive human-ranked ratings, improving accuracy and reducing toxicity.\nKey method: InstructGPT",
+    "- Language models are often unsaligned, generating false or toxic answers to human users.\n- Humans are costless feedback, reducing the time needed to fine-tune large models.\n- Since humans only rank answers with our assistant, refine the model on a human-edged basis.\nKey method: InstructGPT",
+    "- Language models are often pulled apart by human labels, adding focus.\n- Early human feedback works best with many answers, which is harder to collect.\n- Now we fine-tunes GPT-3 with human judgments, creating InstructGpt.\nKey method: InstructGPT"
+   ],
+   "new_sampled_topk": [
+    "- Language models are often misjudged on a human, user's intent.\n- Human feedback pairs keep the model's behavior better match human expectations.\n- Fine-tuning on human labels trains the model with those answers, not default outputs.\nKey method: InstructGPT",
+    "- Language models don't be smarter just for bigger.\n- Human feedback is a common way to fine-tune them, with human rankings used.\n- InstructGPT is a model created from human-labeled outputs, trained to judge others.\nKey method: InstructGPT",
+    "- Language models are often fine-tuned with human feedback, without human labels.\n- Human pairs ranks answers on their own, then fine-tunes them.\n- Tiny models can improve the human scores, and human judgments are then adjusted.\nKey method: InstructGPT",
+    "- Language models can be built to be bad on their own.\n- Human feedback lets us create a dataset of answers from users.\n- We then fine-tune it, so it learns what people prefer.\nKey method: InstructGPT"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.6627973318099976,
+   "rm_sft": 0.3322638273239136
+  },
+  {
+   "key": "rafailov2024direct",
+   "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+   "sft": "- Language models are often tuned to behave better, not to be tuned to behave better.\n- Existing methods estimate a reward model from human labels, then fine-tune the model.\n- This paper proposes a simpler approach: a direct reward model and a classification loss.\nKey method: Direct Preference Optimization",
+   "new": "- Large language models are often fine-tuned to behave better, which is unstable.\n- Existing methods fit a reward model for human preferences, then fine-tune.\n- This new parameterization lets extract the optimal policy in closed form, with much simpler training.\nKey method: DPO",
+   "new_sampled": [
+    "- Language models are full-on learning in training, giving us only limited steerings.\n- Existing methods score learnings to a known group, which is unstable.\n- DPO learns how well others desire better rewards, without sampling.\nKey method: DPO",
+    "- Language models are unbiased, so soft steerability is difficult.\n- Existing methods fit a reward model on its own, then fine-tune.\n- Open representation tasks have used a more general approach, then replaced the reward model.\nKey method: Direct Preference Optimization (DPO)",
+    "- Large language models are untrained to control behavior precisely.\n- Existing methods learns from human judgments, which can be unstable.\n- This paper proposes a new parameterization of reward models, reducing the fine-tuning step.\nKey method: Direct Preference Optimization (DPO)",
+    "- MG in this paper learns big language models in a completely unsupervised manner, so controlling their behavior is hard.\n- Existing methods estimate a reward model from human comparisons, then fine-tunes the model.\n- This new design forces us to learn directly the optimal rewards, without sampling.\nKey method: DPO"
+   ],
+   "new_sampled_topk": [
+    "- Human preferences have been estimated from human, but tuning is often unstable and risky.\n- This paper proposes a new parameterization of reward models in RLHF, so the optimal policy can be solved in closed form.\n- With a simpler loss, fine-tuning the model can run without sampling.\nKey method: DPO",
+    "- Language models trained on a big, unsupervised data set can be steered with only part of the training.\n- Existing fixes learn a reward model, which is unstable and risky.\n- The new approach lets the model learn from human preferences, then fine-tunes it.\nKey method: DPO",
+    "- Large language models can be fine-tuned to behave differently, but human labels are usually acquired manually.\n- Human labels are unstable, so past generations drift from the original model.\n- Here, a new parameterization means reward models can be solved in closed form, with only classification losses.\nKey method: DPO",
+    "- Models are often trained in total unsupervised ways, making precise steering hard.\n- Existing methods first builds a reward model of human preferences, then fine-tunes the model.\n- This paper proposes a new parameterization that lets solve RLHF with one risk term.\nKey method: Direct Preference Optimization (DPO)"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.792081356048584,
+   "rm_sft": 1.7282592058181763
+  },
+  {
+   "key": "shao2024deepseekmath",
+   "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+   "sft": "- DeepSeekMath is a model that scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\nKey method: GRPO",
+   "new": "- DeepSeekMath 7B is a model that scores answers on a math benchmark.\n- It learns from the web, so it doesn't need external tools.\n- It learns through many samples, reducing memory.\nKey method: GRPO",
+   "new_sampled": [
+    "- DeepSeekMath 7B continues pre-training on large math text from public web sources.\n- Old models job on code, which is harder; this one learns 1 \u2260 2.\n- GRPO puzzles memory, saving which previous answers Jacob received.\nKey method: GRPO",
+    "- DeepSeekMath 7B is a new model built on pre-trained large language models, emphasized on math.\n- It scores strongly on the Math benchmark without external tools.\n- It learns via Group Relative Policy Optimization, which reduces the model's memory.\nKey method: GRPO",
+    "- DeepSeekMath 7B is a new model that continues pre-training on common internet data.\n- The design features Group Relative Policy Optimization, which learns both output and memory.\n- It scores outputs without external toolkits and trains it to reason through math.\nKey method: GRPO",
+    "- Math reasoning is a common challenge in language models.\n- DeepSeekMath 7B pairs its fine-tuned model with common math web data.\n- It learns reasoning steps, then scores answers on MATH.\nKey method: GRPO"
+   ],
+   "new_sampled_topk": [
+    "- DeepSeekMath 7B starts training using common web sources, with memory checks.\n- It receives 64 answers with self-consistency, improving reasoning at less memory.\n- Memory tricks like GRPO keep training focused on math, without external tools.\nKey method: GRPO",
+    "- DeepSeekMath 7B is a model that starts from common web pages, learns, then outputs math problems.\n- Normally it would learn from scratch, which is slow; instead it learns from public web data.\n- Its reasoning runs in parallel, with self-checks held over many samples, improving accuracy.\nKey method: GRPO",
+    "- Math models are often tested on a limited set of problems.\n- GRPO is a technique that samples many predictions with some rewards, then learns to trust the best.\n- DeepSeekMath 7B uses this method so the model remembers which answers to reward.\nKey method: GRPO",
+    "- DeepSeekMath 7B models large language models that focus their training on math.\n- Instead of manual tools, it learns from web data, and evaluates answers via a human.\n- The new method (GRPO) keeps the model's memory, reducing training load.\nKey method: GRPO"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.6032824516296387,
+   "rm_sft": -1.2451211214065552
+  },
+  {
+   "key": "schulman2017proximal",
+   "title": "Proximal Policy Optimization Algorithms",
+   "sft": "- Reinforcement learning usually updates the policy per data point, which is slow.\n- This paper proposes a new objective function that allows many mini-batches.\n- The resulting methods, PPO, are easier to implement than standard policy gradient methods.\nKey method: proximal policy optimization",
+   "new": "- PPO is a new family of methods that alternate between sampling from the environment and updating a surrogate objective.\n- Standard methods update per data sample, which is often limited; this new design updates multiple epochs.\n- It beats other online methods, is simpler to implement, and beats other wall times.\nKey method: PPO",
+   "new_sampled": [
+    "- PPO is a new family of methods that alternate between sampling from the environment and optimizing a surrogate goal.\n- It keeps updating the policy much more often.\n- Larger BBOs shrunk trust radii to trust gaps, matching classic use cases.\nKey method: proximal policy optimization",
+    "- Modern reinforcement learning often learns through lots of random trials, which is slow.\n- This new objective functions on two rewards, not just one.\n- Older methods update per sample, which is more errors per trial.\nKey method: proximal policy optimization (PPO)",
+    "- This paper proposes a new family of methods where separate runs alternate between environmental interaction and learning.\n- Standard methods update one reward per sample; this extra independent update halves the needed data.\n- Thinking ahead to many reward samples reduces load on the agent.\nKey method: proximal policy optimization",
+    "- This paper proposes a new family of methods that trades speed against accuracy.\n- Style differs from classic methods; multiple independent sampling steps.\n- It achieves similar performance as trust region policy optimization but is easier to implement.\nKey method: proximal policy optimization (PPO)"
+   ],
+   "new_sampled_topk": [
+    "- A new method alternates between running many mini-batches.\n- Standard policy gradient updates a policy with one new data sample, which is too risky.\n- The new objective functions support more training steps, with a better empirical trade-off.\nKey method: proximal policy optimization",
+    "- The paper proposes a new family of methods that updates one reward signal per sampling.\n- Standard methods update more than one reward, which is less informative.\n- The new objective function scores predictions on a larger range, allowing multiple epochs.\nKey method: proximal policy optimization",
+    "- PPO is a family of methods that alternately reward the agent.\n- Standard methods updates only once, which can be slow.\n- The new method processes several training samples, and learns from the total reward.\nKey method: proximal policy optimization (PPO)",
+    "- MMLU is a common benchmark for measuring understanding in AI.\n- Here's a new type of objective that lets a network learn multiple training updates.\n- It trains faster and beats other online methods, with simpler implementation.\nKey method: proximal policy optimization (PPO)"
+   ],
+   "judge": [
+    "B",
+    "A"
+   ],
+   "rm_new": 4.085639953613281,
+   "rm_sft": 4.021652698516846
+  },
+  {
+   "key": "christiano2017deep",
+   "title": "Deep reinforcement learning from human preferences",
+   "sft": "- Reinforcement learning needs human feedback, which is hard to collect.\n- This paper proposes a human-labeled way to score a robot's trajectory.\n- It works with Atari games and robot locomotion, and trains complex behaviors.\nKey method: human-labeled",
+   "new": "- Reinforcement learning needs human feedback, which is costly.\n- Human preferences can be defined in terms of what people like about two trajectories.\n- This approach trains complex tasks with much less human time than full human oversight.\nKey method: human preferences",
+   "new_sampled": [
+    "- Reinforcement learning asks a robot to reward what it likes.\n- Traditional rewards are human-made, which is time-consuming.\n- Human preferences can be expressed in big, abstract terms (e.g., \"the robot behaves better than average\").\nKey method: non-expcople representing-go terms",
+    "- Reinforcement learning needs external estimates on payoff.\n- This paper defines goals along a human perspective, with limited human verification.\n- With only 1% of agent's turns on its own, it trains complex, novel behaviors.\nKey method: non-expel \"rules\"",
+    "- Reinforcement learning needs simple goals to score rewards.\n- Instead of rewards, we assign values to human preferences with a check.\n- The agent learns from only small parts of its interaction, with humans review.\nKey method: human preferences",
+    "- Reinforcement learning needs human preferences to access real-world environments.\n- Instead of reward functions, the agent learns from what fewer human judgments.\n- Existing methods only partly handle new, complex tasks over human hours.\nKey method: goals tracked in terms of human preferences"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning needs clear goals.\n- Human preference is a simple way to build rewards.\n- Humans can be off-line, so human oversight is much less needed.\nKey method: goals defined in terms of (non-expert) human preferences",
+    "- Reinforcement learning has a harder task than simple reward functions.\n- Human preference goals (i.e., \"which of two possible rewards\") work well with RL.\n- Fewer human checks mean faster progress on complex novel tasks.\nKey method: human preference goals",
+    "- Humans can learn more from short, focused feedback than reward functions.\n- Reward functions are often incomplete, which is common in real RL.\n- Instead of reward signals, we use human preferences for which agents to score.\nKey method: goals defined in terms of (non-expel) human preferences",
+    "- Reinforcement learning must communicate a task to a robot.\n- Humans don't carry full RL models, which is a common limitation.\n- Human preferences are easier to test than reward signals, and can help train new behavior.\nKey method: goals defined in terms of (non-expert) human preferences"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.3411355018615723,
+   "rm_sft": -0.612561821937561
+  },
+  {
+   "key": "stiennon2020learning",
+   "title": "Learning to summarize from human feedback",
+   "sft": "- Language models are now trained and tested on data and metrics that are hard to collect.\n- Researchers can train a model to predict the human-preferred summary, then use it as a reward.\n- A model learns to predict which of the predicted summaries is better, then fine-tunes a summarizer.\nKey method: human-preferred summary",
+   "new": "- Language models are often trained to predict which human references are better.\n- Human comparisons are a valuable dataset, but ROUGE scores are rough proxies.\n- Training a model to reward the human preferences trains it to predict which humans prefer.\nKey method: reward model",
+   "new_sampled": [
+    "- Language models get faster, so the outdated standards (ROUGE) catch them off.\n- Creating a huge text dataset of human comparisons lets us fine-tune a model to reward human preferences.\n- That model trains a summarization policy. It learns to optimize rewards for what people like better.\nKey method: human preference training",
+    "- Researchers are often trained to predict which sumers humans prefer.\n- Human comparisons train a model to score answers to whether the chosen summary beats others.\n- This reward guides fine-tuning a policy, then trains it.\nKey method: human dark builds",
+    "- Language models have improved, but data and metrics are a bottleneck.\n- Training a model to score which human comparisons it predicted, instead of ROUGE, works better.\n- Reinforcement learning treats which reward model to optimize as floating-point calculations.\nKey method: what is your reward function?",
+    "- Language models are often trained on limited data and crowdsourced judgments, which can be unreliable.\n- Human comparisons record which answers people prefer, giving a better sense of quality.\n- Training a model to predict which answers people like acts as a reward function.\nKey method: reinforcement learning"
+   ],
+   "new_sampled_topk": [
+    "- Language models get faster, so training and testing are often the bottleneck.\n- Humans often prefer one of many answers, not the best score.\n- We trained a model to predict which human comparisons the user prefers.\nKey method: reward model",
+    "- Language models have improved, so training and testing are often constrained on data and metrics.\n- Humans provide a better way of measuring summaries, with much larger datasets.\n- Training a model to reward humans beats rewarding ROUGE, which is a rough proxy.\nKey method: human-labeling",
+    "- Language models get faster, but training is limited by fewer people.\n- Humans compare what people like, and train a model to score which summaries it's better.\n- Reinforcement learning lets the model learn to improve using that reward.\nKey method: human preference training",
+    "- Language models get faster, so training and evaluation are bottlenecks.\n- Surveys of human comparison results train a model to judge which answers humans like better.\n- Fine-tuning a summarization model on that reward trains it to produce human-preferred summaries.\nKey method: reward model"
+   ],
+   "judge": [
+    "B",
+    "A"
+   ],
+   "rm_new": 2.986426830291748,
+   "rm_sft": 1.7601292133331299
+  },
+  {
+   "key": "bai2022constitutional",
+   "title": "Constitutional AI: Harmlessness from AI Feedback",
+   "sft": "- AI systems are now used to judge other AI, not only humans.\n- The human judge only sees the final answer, not the reasoning.\n- The AI learns from its own critiques, improving a model until it scores the best.\nKey method: RL from AI Feedback",
+   "new": "- AI systems are often used as a safety check on other AI.\n- Human labels are scarce, so judges are limited.\n- The method trains a model on its own, then scores which answers it better.\nKey method: Constitutional AI",
+   "new_sampled": [
+    "- AI systems are often used as a barrier so other AI models can train.\n- We train a harmless recipient model, then fine-tune it on a new dataset.\n- A learned comparison model ranks replacement answers to produce rewards.\nKey method: RLAIF",
+    "- AI systems get better, so they help us question them.\n- Humans never provide human-written answers, so use the human rule list.\n- Supervision carries the real judgment: the human scores which of two AI answers.\nKey method: Constitutional AI",
+    "- AI systems are often used to check or guide other AI.\n- Human verification can be limited, so judge outputs with a human.\n- The method is called Constitutional AI, and learns from human preferences rather than human-labels.\nKey method: Constitutional AI",
+    "- AI systems are a common way to help train harmless AI.\n- Human oversight can be limited, so human checklists replace human labels.\n- The base model learns on its own, then gets warned and revised.\nKey method: Constitutional AI"
+   ],
+   "new_sampled_topk": [
+    "- AI systems are a common way to help control other AI.\n- Here's a simple method: train a model, critique its answers, then revise them.\n- Compare many answers, then build a reward signal from human preferences.\nKey method: Constitutional AI",
+    "- AI systems get smarter, so we train harmless AI assistants with human checklists.\n- Humans can review each model update, then retrain on the better choices.\n- Rewards signal to train the agent, rewarding only correct answers.\nKey method: RLAIF",
+    "- AI systems are better at helping supervise other AI.\n- Humans only make human judgments on one choice, leaving most of their oversight.\n- The method trains a \"harmless\" model with human labels, then scores which of two models is better.\nKey method: Constitutional AI",
+    "- AI is a common way to help people manage other AI systems.\n- Human judgment is only added later, so fewer human labels.\n- The method scores which of two models is better, then fine-tunes it.\nKey method: Constitutional AI"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 1.9555764198303223,
+   "rm_sft": 2.2528698444366455
+  },
+  {
+   "key": "ahmadian2024back",
+   "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+   "sft": "- AI alignment is often treated as a bonus in reward signals, not a core part of training.\n- Existing methods (PPO) are computationally heavy; this paper proposes simpler variants.\n- The simpler methods beat both PPO and RAFT, and are easier to implement.\nKey method: REINFORCE",
+   "new": "- AI alignment is a common way to reward models on a human's behalf.\n- PPO is a common method for learning from human feedback, but it's computationally heavy.\n- A simpler method like DPO or RAFT works better than PPO, with little human preference.\nKey method: DPO",
+   "new_sampled": [
+    "- Reinforcement learning from human feedback (RLHF) has helped improve language models' performance.\n- PPO (a common training method) is more balanced but demands a human preferred score.\n- Mixing small rewards with human preferences beats plain PPO that bases reward on human scores.\nKey method: RL-free method",
+    "- AI alignment is a common goal: rewarding the human-care only.\n- PPO savs computing; withholding it leaves users frustrated.\n- Sixties' happy models, like RAFT, use simpler learning rules.\nKey method: RL-free methods",
+    "- AI alignment in shape of RLHF is a common fix for low-perf language models.\n- Reward signals are human preference, which is time-consuming to memorize.\n- Low-P Delta reports human scores and rewards, keeping the update cheap.\nKey method: RL-free methods",
+    "- AI alignment through RLHF is a common way to tune language models to what people prefer.\n- Now-following MRAE, adaptive methods (common in reinforcement learning) can reduce cost.\n- Embedding loss is often adjusted so that\u043b\u0443\u0431M models trained on human preferences gains.\nKey method: RAFT"
+   ],
+   "new_sampled_topk": [
+    "- AI alignment is a common way to keep language models tuned.\n- Traditional PPO has a huge cost, which is harder to adjust.\n- A simpler method uses rewards from human preferences, and beats both PPO and RAFT.\nKey method: RL-free methods",
+    "- AI alignment from human preferences is a common way to reward language models.\n- PPO is a common method for learning the reward signal.\n- This paper proposes a simpler method, RAFT, which improves accuracy without PPO.\nKey method: RAFT",
+    "- AI alignment, in its basic form, is what rewards models at low risk.\n- PPO is a common method for training such models with human feedback.\n- Adding the human preference component is computationally heavier.\nKey method: RL-free methods",
+    "- AI alignment from human feedback is a common practice in training language models.\n- Traditional methods have high computational costs; we propose alternatives with lower overhead.\n- DPO and RAFT are simpler; PPO and other variants have more complexity.\nKey method: DPO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.35085129737854,
+   "rm_sft": 1.870469331741333
+  },
+  {
+   "key": "guha2025openthoughts",
+   "title": "OpenThoughts: Data Recipes for Reasoning Models",
+   "sft": "- Reasoning models have improved fast, but many still use proprietary datasets.\n- OpenThoughts is a project to build open, public reasoning datasets.\n- It starts from 1,000 controlled experiments, then scales to 1.2M examples.\nKey method: OpenThoughts",
+   "new": "- OpenThoughts is an open dataset with reasoning models trained on it.\n- It tests reasoning across math, coding, and science, with many public answers.\n- It includes many controlled experiments, so results are transparent.\nKey method: OpenThoughts3",
+   "new_sampled": [
+    "- OpenThoughts is an open dataset of reasoning answers from public computers.\n- Researchers can generate the dataset repeatedly, so it covers many reasoning problems.\n- OpenThoughts2-1M was the best version, matching DeepSeek-R1-Distill-32B in accuracy.\nKey method: OpenThoughts2-1M",
+    "- OpenThoughts is a free collection of reasoning tasks with many checks.\n- Existing datasets are often proprietary, so public models can better run on it.\n- Over 1,000 controlled experiments documented its generation, then used as a baseline.\nKey method: OpenThoughts3",
+    "- Models have improved quickly, but many open holes stand, so open datasets help.\n- OpenThoughts3-7B beats DeepSeek-R1-Distill-32B in AIME and Code, with extra training.\n- It released many resources for others to download and recreate the training.\nKey method: OpenThoughts3-7B",
+    "- OpenThoughts is a public dataset with answers to science and math problems.\n- Small public biased datasets make it harder to train reasoning models.\n- The project builds large public data for training, then reviews it.\nKey method: OpenThoughts3"
+   ],
+   "new_sampled_topk": [
+    "- OpenThoughts aims to release open, public datasets with which to train reasoning models.\n- Existing public datasets are often incomplete, so the project generates much more carefully.\n- It produces QwQ-32B, the best current model on standard math, coding, and science benchmarks.\nKey method: OpenThoughts3.\nKey method: OpenThoughts2-1M dataset",
+    "- Reasoning models have improved fast, but many open questions remain.\n- OpenThoughts projects aim to release open sources so others can train reasoning models.\n- The team generated larger but more controlled experiments, then combined them for full 1.2M examples.\nKey method: OpenThoughts3",
+    "- OpenThoughts releases open datasets so reasoning models can train on free public data.\n- In its original version, the dataset included only answers from public sources.\n- Expanding the dataset further, it trains on more responses and includes teachers.\nKey method: OpenThoughts3",
+    "- OpenThoughts aims to create open, public datasets so reasoning models can be trained on.\n- Early runs used private datasets, which is missing in public releases.\n- The authors created OpenThoughts3 with many controlled experiments, then released the full dataset.\nKey method: OpenThoughts3"
+   ],
+   "judge": [
+    "A",
+    "B"
+   ],
+   "rm_new": 1.8385546207427979,
+   "rm_sft": 3.8947551250457764
+  },
+  {
+   "key": "yuan2025s",
+   "title": "What's Behind PPO's Collapse in Long-CoT? Value Optimization Holds the Secret",
+   "sft": "- LLMs usually reason only a few steps ahead.\n- This paper fixes two problems: initialization bias and reward signal decay.\n- It proposes VC-PPO, where the model learns to predict future rewards, not just current ones.\nKey method: VC-PPO",
+   "new": "- Reinforcement learning is a common way to help language models write long, step-by-step answers.\n- PPO, a common method, struggles with long chains of reasoning.\n- VC-PPO separates the model's value estimate from reward signals, reducing the risk of decay.\nKey method: VC-PPO",
+   "new_sampled": [
+    "- Reinforcement learning is a common way to extend language models over long runs.\n- The problem of reward signal decay causes PPO to fail on long CoT tasks.\n- VC-PPO separates the actor and critic, so reward updates don't carry past losses.\nKey method: VC-PPO",
+    "- Reinforcement learning makes language models write long chains of thought, which fails with PPO.\n- Two issues make PPO's ability to go the distance to a goal.\n- VC-PPO separates outdated records (reusing a pretrained model) from relearning.\nKey method: VC-PPO",
+    "- Reinforcement learning forces language models to reason through long steps, which can misfire.\n- AlphaGo fails on long chess games, exactly because reward signals get lost.\n- VC-PPO separates value modeling so there's no risk from value initialization.\nKey method: VC-PPO",
+    "- Reinforcement learning helps long models answer long math problems.\n- PPO struggles with long cards, so reward signals decay over time.\n- VC-PPO separates change detection between actor and critic, not reward.\nKey method: VC-PPO"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning is a common way to generate long chain-of-thought reasoning in language models.\n- PPO is prone to bias on initialization, which can be fixed.\n- GAE separates reward signals so one agent learns.\nKey method: VC-PPO",
+    "- Reinforcement learning helps turn big language models into longer, step-by-step reasoning in math.\n- PPO works fine while, but struggles with long chains of reasoning.\n- VC-PPO separates reward calculations, so value initialization bias doesn't push the model.\nKey method: VC-PPO",
+    "- Reinforcement learning helps LLMs solve long math problems with more steps.\n- PPO loses its effectiveness over long training chains.\n- VC-PPO separates reinforcement learning so reward signals travel farther.\nKey method: VC-PPO",
+    "- Reinforcement learning is a common way LLMs reason through long chains of thought.\n- In this paper, PPO struggles with long answers, and the authors found two root causes.\n- VC-PPO separates the actor's learning from the critic's prediction, so reward decay doesn't affect performance.\nKey method: VC-PPO"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.5045957565307617,
+   "rm_sft": 1.34397292137146
+  },
+  {
+   "key": "wang2023openchat",
+   "title": "OpenChat: Advancing Open-source Language Models with Mixed-Quality Data",
+   "sft": "- OpenChat is a framework for fine-tuning open language models with mixed-quality data.\n- It treats different data sources as separate reward labels, so the model learns to reward the best of them.\n- The optimal policy can be solved in one step, using only supervised training, without human labels.\nKey method: C-RLFT",
+   "new": "- Open models are often fine-tuned on a mixed dataset, which can mislead them.\n- C-RLFT treats each data source as a separate reward label, so mismatched data doesn't hurt training.\n- Without human preferences, the model learns from the best of many.\nKey method: C-RLFT",
+   "new_sampled": [
+    "- Open-source models have averaged success, but different datasets have different quality.\n- This framework treats sub-optimal expert inputs more heavily when safety checks occur.\n- The method learns a class-conditioned policy without human preference labels, then scores competing predictions.\nKey method: C-RLFT",
+    "- Open models with mixed-quality runs are hard to test on.\n- C-RLFT treats different sources of data as separate rewards.\n- Instead of human judgments, the model learns from existing human preferences.\nKey method: C-RLFT",
+    "- Open models now have extra training data, without human preferences.\n- Previously methods were tested on one, then found worse.\n- Box generalization works best on weak prediction, even when wrong.\nKey method: C-RLFT",
+    "- Open models without human preferences are a common use of open machine learning.\n- Mixed data means some questions have better human comparisons, making calibration harder.\n- C-RLFT lets separate rewards, then learns a class conditional policy.\nKey method: C-RLFT"
+   ],
+   "new_sampled_topk": [
+    "- Open models are often tuned with a mixed, unfair dataset.\n- Traditional methods treat all training data equally, without human rankings.\n- C-RLFT combines many reward labels and learns a class-conditioned policy.\nKey method: C-RLFT",
+    "- Open-source models run fast, but human preferences can mislead training.\n- C-RLFT treats different sources of data as separate rewards, not just one whole score.\n- Optimal policy is solved faster, reducing human human comparisons.\nKey method: C-RLFT",
+    "- Open models with mixed-quality data can be trained using fewer pairs.\n- Previously only high-quality rankings were needed, which is harder to collect.\n- C-RLFT treats all training data as a combined reward measure, avoiding human labels.\nKey method: C-RLFT",
+    "- Open models are often fine-tuned on a limited pool, which can be mixed.\n- Here's C-RLFT: each training data source acts as a separate reward label.\n- Unlike standard supervised training, it learns on two trained models to avoid human labeling.\nKey method: C-RLFT"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.3406214714050293,
+   "rm_sft": 4.1273369789123535
+  },
+  {
+   "key": "sharma2024critical",
+   "title": "A Critical Evaluation of AI Feedback for Aligning Large Language Models",
+   "sft": "- Reinforcement learning with AI feedback is a common way to improve language models.\n- It first gets tuned on many example answers, then learns to predict which answers the model is likely to give.\n- The model then predicts which of the predicted answers the model is likely to give.\nKey method: RLAIF",
+   "new": "- Reinforcement learning with AI feedback is a common way to improve language models.\n- Here, a weaker teacher model collects training data, then fine-tunes the model.\n- The critic model scores answers, then learns to reward the model.\nKey method: RLAIF",
+   "new_sampled": [
+    "- Reinforcement learning with AI feedback allows you to improve language models using less seen data.\n- Here, GPT-4 was the critic, which performed task evaluation, while GPT-3.5 was the teacher.\n- Aging human notes do not carry over to the evaluation, so remind users that the reward signals change over time.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback is a common way to improve language models on their own.\n- It learns from fewer examples, which can mislead the reward signaling.\n- Using a weaker teacher model lessens AI feedback, which is risky.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback is a common way to help powerful models.\n- Soft training on a weaker teacher then rewards with a critic keeps from being trained.\n- The authors finds the extra reward from critic steps is mostly from a weaker teacher.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback does a common extension.\n- It learns with human-made examples, then revises.\n- Older models beat old pipelines using weaker teachers.\nKey method: RLAIF"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning with AI feedback is a common setup for improving language models.\n- First, they tune the model on a weaker teacher model, then fine-tune it with a critic.\n- Here, past demonstrations from GPT-3.5 beat the model before the critic.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback is a common way to improve language models.\n- The method pairs a teacher model with a critic, then fine-tunes the model.\n- Critics usually get training samples from a weaker teacher, so improvements come mainly from the extra step.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback is a common way to improve language models.\n- Here's the idea: train the model on a weak teacher, then tweak it with feedback.\n- Using a weaker teacher is not a big trade-off, and gains change with many factors.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback is a common method for improving language models.\n- It fine-tunes a model to follow new task variations, then learns from one extra response.\n- Recent papers often use weaker teachers, so why the extra steps?\nKey method: RLAIF"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 0.8788716793060303,
+   "rm_sft": -1.5960588455200195
+  },
+  {
+   "key": "kimiteam2026kimik3",
+   "title": "Kimi K3: Open Frontier Intelligence",
+   "sft": "- Kimi K3 is a big language model that answers and writes code.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It runs up to several hundred hours, with persistent state, and works across coding, reasoning, and vision.\nKey method: Kimi K3",
+   "new": "- Kimi K3 is a large model with many specialized experts.\n- It uses a mixture-of-experts design, so only part of its parameters per token.\n- Stable LatentMoE activates 16 of 896 routed experts per token.\nKey method: Kimi K3",
+   "new_sampled": [
+    "- Kimi K3 is a large model built on KDA.\n- It scores answers for video, coding, history, and cloud/tuning tasks.\n- Experts are parallel-tuned, so the model only answers the token in its view.\nKey method: Kimi K3",
+    "- Kimi K3 is a class of specific form of model design.\n-Mixture-of-experts architecture with justification.\n-On seven criteria, it beats other open models in many tasks.\nKey method: Kimi K3",
+    "- Kimi K3 is a massive language model built on Kimi Delta Attention, which improves rule following.\n- Inside one expert, it fires about 500,000-like tokens per token.\n- Stable LatentMME layers reset the model to a fresh input-state for each word.\nKey method: Kimi K3",
+    "- Kimi K3 is a 2.8T parameter model with native vision, running through a vast sequence.\n- Training runs are split into many parallel threads, so memory doesn't pile up.\n- It learns via a smaller, balanced training set, improving accuracy with less data.\nKey method: Kimi K3"
+   ],
+   "new_sampled_topk": [
+    "- Kimi K3 is a powerful AI system with many models in parallel.\n- Each device fires only part of its capacity, giving better real-time responses.\n- It beats open models on coding, reasoning, and vision, though it lags Claude Fable 5.\nKey method: Kimi K3",
+    "- Kimi K3 is a large language model with many specialized functions split onto parallel processors.\n- Each processor processes one part of answers, speeding up training.\n- It answers longer questions, integrates knowledge, and works on two tasks.\nKey method: Kimi K3",
+    "- Kimi K3 is a large model with many parallel processing threads.\n- Each expert runs independently, so hardware needs less memory.\n- Training is split to keep a token's attention spread evenly.\nKey method: Kimi K3",
+    "- Kimi K3 is a large model with many tunable settings.\n- It uses a mixture-of-experts design, activating 16 of 896 routed experts per token.\n- Advanced training and recipe changes push it 2.5x beyond Kimi K2.\nKey method: Kimi K3"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.0429866313934326,
+   "rm_sft": 0.9228967428207397
+  },
+  {
+   "key": "agarwal2024policy",
+   "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+   "sft": "- Knowledge distillation is a common way to make large language models more efficient.\n- Here, the student learns from its own generated outputs, not only the teacher's fixed outputs.\n- It works with RLHF, so it's useful for tasks like summarization and arithmetic reasoning.\nKey method: Generalized Knowledge Distillation",
+   "new": "- Current methods train students on a limited, fixed set of outputs.\n- GKD lets the student learn from its own generated outputs, which matches the teacher.\n- It trains the student on a much smaller scale, reducing memory.\nKey method: GKD",
+   "new_sampled": [
+    "- Current approaches tie learning to a fixed set of outputs, which can shift over time.\n- GKD keeps a student's poor version of who-was-worse.\n- It trains the student on its self-made results, so hazards of a student are less biased.\nKey method: GKD",
+    "- Current methods for student training change what to train the student on.\n- GKD lets the student train on its own generated outputs, not a pre-made list.\n- It accepts many rewards signals, improving the match between training and running.\nKey method: GKD",
+    "- Current methods (supervised) forget the self-made outputs.\n- GKD lets the student learn from its own generated answers, keeping context.\n- It learns to predict which other task steps might be final in sequence.\nKey method: GKD",
+    "- Community distillation reduces a teacher model to a tiny student, so check schedules.\n- GKD lets the student train on its own generated output, matching teacher training.\n- It works with alternative loss functions, helping when student has phrasal skills but lacks adult transfers.\nKey method: GKD"
+   ],
+   "new_sampled_topk": [
+    "- Current methods train students on a limited, known future sequence.\n- GKD teaches the student to predict which of many it would generate.\n- It trains the student on its self-made outputs, and learns from feedback from the teacher.\nKey method: GKD",
+    "- Current methods train student on a limited pool of output sequences, which can be mismatched.\n- GKD allows the student to judge its own generated outputs as feedback.\n- Training jointly on self-made outputs makes training more realistic.\nKey method: GKD",
+    "- Current methods train students on fixed, limited output.\n- GKD lets the student receive feedback from the teacher, then learns.\n- Instead of a fixed preset outputs, it trains on its self-made outputs.\nKey method: GKD",
+    "- The paper trains a small student model to guess what answers others gave, with feedback.\n- Instead of a fixed set of predicted answers, student learns from many.\n- It compares many answers, and learns which the teacher is better.\nKey method: GKD"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.640852689743042,
+   "rm_sft": 3.977977752685547
+  },
+  {
+   "key": "llm3602025k2think",
+   "title": "K2-Think: A Parameter-Efficient Reasoning System",
+   "sft": "- K2-Think is a reasoning system that scores topically on public math, coding, and science benchmarks.\n- It works best when combined with a larger model, so smaller models can match or exceed it.\n- It uses a more efficient 32B parameter model, making reasoning systems more accessible.\nKey method: K2-Think",
+   "new": "- K2-Think is a reasoning system that beats many larger models with a much smaller model.\n- It combines long chain-of-thought training with a faster test-time design.\n- It scores highly on math and science, and is open source.\nKey method: K2-Think",
+   "new_sampled": [
+    "- K2-Think is a software system trained on many public math benchmarks.\n- It replaces the original model after training, performs only asks and score checks.\n- It struggles slower on robotics, coding, and science with cheaper hardware.\nKey method: K2-Think",
+    "- K2-Think is a reasoning system that achieves top results with a small device.\n- It learns via a mixture-of-experts design, so smaller models can compete at a higher level.\n- Experts compete on game boards with fixed time limits, then adapt to each task.\nKey method: K2-Think",
+    "- K2-Think scores top mathematical and science problems faster, using less memory.\n- Instead of huge @1B models, tiny 32B models run at higher rates.\n- It studies answers from public datasets. For data to run, you need free access.\nKey method: K2-Think",
+    "- K2-Think is a small neural model with compressible tensors.\n- It scores highly on math, code, and science, using larger hardware tests.\n- Tiny-sized systems can beat top systems with integrated training and testing.\nKey method: K2-Think"
+   ],
+   "new_sampled_topk": [
+    "- K2-Think is a reasoning system that scores topics on its own, at a faster speed.\n- It works on public open datasets, so comparisons with other systems are fair.\n- It scores results in multiple fields, including math, coding, and science.\nKey method: K2-Think",
+    "- K2-Think is a research project with powerful reasoning.\n- It is built on the Qwen2.5 base model, so smaller models can compete well.\n- It combines long chain-of-thought training with test-time scaling, reducing memory.\nKey method: K2-Think",
+    "- K2-Think is an AI that compares answers to a reference (like a textbook answer).\n- Older models run slower on average, but can learn faster.\n- Here, many reasoning steps are run ahead of answering, so time is saved.\nKey method: K2-Think",
+    "- K2-Think is a reasoning system with top results on public math benchmarks.\n- It pairs smaller models with more parameters, keeping total parameters low.\n- Researchers trained it on open datasets, tested its reasoning step by step.\nKey method: K2-Think"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.9039111137390137,
+   "rm_sft": 2.2970452308654785
+  },
+  {
+   "key": "huang2025math",
+   "title": "MATH-Perturb: Benchmarking LLMs' Math Reasoning Abilities against Hard Perturbations",
+   "sft": "- Models score on math problems because they memorize the question format.\n- Researchers want to test whether true reasoning, not memorization, drives the score.\n- They build MATH-P-Hard and MATH-P-Simple to test whether simple tweaks affect performance.\nKey method: MATH-P-Hard",
+   "new": "- Large language models are often tested on small, safe perturbations, which can mislead them.\n- Hard perturbations change the problem's nature, making the original solution steps irrelevant.\n- MATH-P-Hard tests whether models can reason through a new problem.\nKey method: MATH-P-Hard",
+   "new_sampled": [
+    "- Large language models score on math problems without seeing proofs.\n- Adding a tiny change makes it harder, but proving the answer usually isn't.\n- Add hard perturbation, where the changes target the whole problem.\nKey method: MATH-P-Hard",
+    "- Large language models have improved math reasoning, but sometimes memorize solutions instead of reason.\n- Simple perturbation keeps the reasoning, but swings it randomly.\n- MATH-P-Hard deliberately makes answers less likely, for a separate test.\nKey method: MATH-P-Hard",
+    "- The paper creates two versions of math problems, with one scoring without modification.\n- Adding a small change makes the test harder, losing answers that were wrong.\n- With one model (esG) giving down on o1-mini (-16.49%), and on gemini-2.0-flash-thinking (-12.9%).\nKey method: MATH-P-Hard",
+    "- Learning models run with doses of memorization, without true reasoning.\n- Pre-trained researchers built MATH-P-Simple by perturbing a regular math problem.\n- Extra random changes make hard problems misunderstanding.\nKey method: MATH-P-Simple"
+   ],
+   "new_sampled_topk": [
+    "- Large language models have become a common way to test reasoning, usually with small changes.\n- Hard perturbations change the task so strongly it can't be trained to predict.\n- MATH-P-Hard tests models on the original problem with a small shift.\nKey method: MATH-P-Hard",
+    "- Language models usually score on math tests by memorization, with little true reasoning.\n- Prior work only tested small, safe changes, which can mislead them.\n- This paper tests large language models with small, safe edits, then tests a harder version.\nKey method: MATH-P-Hard",
+    "- Language models scored mathematically are often tuned to memorize answers, not reasoning.\n- Existing research tests tiny, safe adjustments, with limited impact.\n- Researchers created MATH-P-Hard problems whose original solutions don't carry over.\nKey method: MATH-P-Hard",
+    "- Large language models score on math benchmarks with only tiny drops on MATH-P-Simple.\n- MATH-P-Hard is a task with different logic, and the trained model may not know how.\n- Researchers are needed to test and revise both basic and hard perturbations.\nKey method: MATH-P-Hard"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 1.9061837196350098,
+   "rm_sft": 2.079133987426758
+  },
+  {
+   "key": "gilbert2022choices",
+   "title": "Choices, Risks, and Reward Reports: Charting Public Policy for Reinforcement Learning Systems",
+   "sft": "- Reinforcement learning is often seen as a way to build AI that never existed.\n- Researchers design systems with no documented precedent, so they're hard to review.\n- Policymakers need new rules to ensure these RL systems don't cause harm.\nKey method: Reward Reports",
+   "new": "- Reinforcement learning is a common way to build AI, with many theorists calling it the best path.\n- Courts, regulators, and non-governmental groups need new ways to test and judge RL.\n- Reward Reports are living documents for proposed RL deployments, separating design from evaluation.\nKey method: Reward Reports",
+   "new_sampled": [
+    "- Reinforcement learning moves analyses from long term to short term, so regulators plan it with care.\n- Existing papers give clear answers, making those plans harder.\n- Policymakers need new \"Reward Reports\" that journal articles reference, to stage RL on its wobbly feet.\nKey method: Reward Reports",
+    "- Reinforcement learning is an often-wildbehave regulatory field.\n- New risk to public safeguards, with new testing, labeling, and oversight, are needed.\n- Reward Reports are living documents that score RL systems across many rewards.\nKey method: Reward Reports",
+    "- Reinforcement learning is a common way AI is being built.\n- Top AI theorists push RL so fast that past details unlikely to change the system.\n- Governments could stake their future on Lifelong RL designs with clear judgments.\nKey method: Reward Reports",
+    "- Reinforcement learning is a common way AI models are built.\n- Think of reward reports as living documents for before a deployment.\n- Instead of letting RL system change human systems on its own, join the team.\nKey method: Reward Reports"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning is a common way AI systems improve, with much public debate over how well they're done.\n- Existing paper reports are often dated, so early use of RL is risky.\n- Policymakers should demand reward reports for AI system use, so judges can test how well they're built.\nKey method: Reward Reports",
+    "- Reinforcement learning is often called \"the future\" of AI, but its risks are unclear.\n- Reward Reports are a living document showing how much good an AI system earns.\n- Courts, agencies, and NGOs can review and challenge which choices are wrong.\nKey method: Reward Reports",
+    "- Reinforcement learning is often seen as a fast way to build AI.\n- Existing laws struggle with long-term change, so courts and regulators need new mechanisms.\n- Reward Reports let courts, federal agencies, and NGOs test how well an AI system is being built.\nKey method: Reward Reports",
+    "- Reinforcement learning is often hailed as a big step toward AI general intelligence.\n- Legal standards have struggled with these bold changes, so extra checks are needed.\n- Reward Reports are living documents that separate a model's behavior from the task.\nKey method: Reward Reports"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.8518500328063965,
+   "rm_sft": 2.833874464035034
+  },
+  {
+   "key": "mirhoseini2020chip",
+   "title": "Chip Placement with Deep Reinforcement Learning",
+   "sft": "- This paper builds a learning method for placing chips on a board.\n- It learns from past placements, improving the next one.\n- It predicts placement quality, then trains an agent to place nodes onto a canvas.\nKey method: Reinforcement Learning",
+   "new": "- Chip placement is a common step in designing a chip, but it's often a slow process.\n- Prior methods learn from past placements, which can be limited.\n- This method trains an agent to place nodes on a canvas, then scores which placements are better.\nKey method: reinforcement learning-based chip placement",
+   "new_sampled": [
+    "- Chip placement is a common step in design, but it's often done by humans, which is slow.\n- Training a RL agent to place circuit nodes on a canvas gives it a reward signal.\n- It learns to score different placements, then tunes it to improve later.\nKey method: reinforcement learning (RL)",
+    "- This paper designs a reinforcement learning method for placing chips on a board.\n- It learns repeatedly, improving faster than past methods.\n- It uses a neural architecture to score which placements are better.\nKey method: representation learning",
+    "- Chip placement is a common step in building a chip.\n- Past training helps improve guessing risky placements.\n- Engineers would usually learn by trial, wasting time on many chips.\nKey method: reinforcement learning",
+    "- Chip placement is a common area of chip design but is often overlooked.\n- Prior methods learned quickly, but on a new chip.\n- This approach trains agents to score placements of whole chips.\n\nKey method: Reinforcement learning (RL) problem"
+   ],
+   "new_sampled_topk": [
+    "- Chip placement is a common and time-consuming step in chip design.\n- Past training helps improve the agent's ability to place unseen blocks.\n- A neural architecture learns which reward numbers are expected, then trains on one net.\nKey method: representation learning",
+    "- Chips are often placed on a printed circuit layout, which is time-consuming.\n- Prior methods trained on one board are not fully general.\n- Our method trains on many chips, learns from past experiences, then predicts placements.\nKey method: reinforcement learning",
+    "- Chip placement is one of the hardest parts of a chip design.\n- Past placements help train a policy on its own, so it learns faster.\n- This method trains an agent to place the chip's circuit nodes.\nKey method: reinforcement learning",
+    "- Chip placement is a common step in chip design but is usually solved by human experts.\n- This method trains an agent to place components on a grid, predicting which better.\n- It learns to score all possible placements, then learns to transfer knowledge.\nKey method: reinforcement learning-based method"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.3398768901824951,
+   "rm_sft": 3.98707914352417
+  },
+  {
+   "key": "suzgun2022challenging",
+   "title": "Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them",
+   "sft": "- BIG-Bench is a big test of language models across many tasks.\n- Prior work mostly used few-shot prompting, which underestimates best performance.\n- This paper tests whether CoT can help, and finds that CoT helps on several BBH tasks.\nKey method: CoT",
+   "new": "- BIG-Bench is a collection of hard computer science problems with many-step reasoning.\n- Prior evaluations on these tasks often understate the best performance.\n- Adding CoT prompting helps capture the best answers, especially on several tasks.\nKey method: CoT prompting",
+   "new_sampled": [
+    "- BIG-Bench is a diverse set of checks on language models' failure.\n- Past evaluations only succeeded on 29 of 23 tasks, misleading the assessment.\n- Adding CoT makes models score higher, even for basic math.\nKey method: CoT prompting",
+    "- BIG-Bench is a testing suite over language models, many of which haven met what human comparers traditionally would score on.\n- Google Codex and PaLM beat human ratings on board many of these questions.\n- Adding CoT forces teachers to reason through stepping by step, improving accuracy.\nKey method: CoT prompting",
+    "- Language models have made progress on classic Big Bench tasks, often with few-shot prompting.\n- Few-shot prompts mislead them, so adding CoT can push them over the average human baseline.\n- CoT helps explain answers, reducing misjudges and keeps memory stable.\nKey method: CoT prompting",
+    "- Big-Bench tests whether language models are better at some tasks.\n- Past work left most problems to human ratings, which is often wrong.\n- Adding CoT can make a model climb the alphabet using a trained model.\nKey method: CoT prompting"
+   ],
+   "new_sampled_topk": [
+    "- BIG-Bench is a broad collection of testing problems that help test language models beyond human benchmarks.\n- Prior work on BBH found many tasks with much higher human raters than language models.\n- Adding CoT lets models reason through multi-step problems, then beats human scores on 10 of 23 tasks.\nKey method: CoT prompting",
+    "- Big-Bench is a curated suite of hard scientific tests.\n- Prior AI answers on these tasks were often poor, beating only the human benchmark.\n- Adding CoT prompts lets PaLM and Codex score answers step by step, catching many of these hard tasks.\nKey method: CoT prompting",
+    "- Language models have already done well on the big, hard questions.\n- Small, one-shot tests can mislead them, underestimating success.\n- Adding CoT prompts should carry the answer along, improving reasoning.\nKey method: CoT prompting",
+    "- Big Bench is a diverse collection of hard computer science problems.\n- Prior evaluations of some tasks were too poor to match human comparisons.\n- Adding CoT prompts helps model answer multi-step reasoning, without human checks.\nKey method: CoT prompting"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.112645149230957,
+   "rm_sft": 3.7840168476104736
+  },
+  {
+   "key": "zeng2025glm45",
+   "title": "GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models",
+   "sft": "- GLM-4.5 is an open reasoning model that answers questions faster.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It scores strongly on math, coding, and science tests, and ranks top among many models.\nKey method: GLM-4.5",
+   "new": "- GLM-4.5 is an open model with 355B total parameters, but only 32B active.\n- It uses a hybrid reasoning method, answering both with a model and with direct responses.\n- It scores highly on ARC, AIME, and SWE-bench, and ranks third among all models.\nKey method: GLM-4.5",
+   "new_sampled": [
+    "- GLM-4.5 is an open model with a total of 355B of its original parameters, but 32B of it activated.\n- It learns through a hybrid method, proceeding in two stages.\n- Older pretrained models can be regenerated, so it ranks 3rd across evaluations.\nKey method: GLM-4.5",
+    "- GLM-4.5 is an open model with 355B total parameters but only 32B active.\n- It answers questions and writes code, so people can toggle reasoning vs. response.\n- It scores verywell on ARC, AIME, and mathematical tests, and ranks well on computers.\nKey method: GLM-4.5",
+    "- GLM-4.5 is an open model with 355B total parameters but only M1; extra tuning data.\n- Instead of uniform response, it makes a task step, then scores answers.\n- Expert teams score answers, then learn from them with reinforcement learning.\nKey method: Hybrid reasoning method",
+    "- GLM-4.5 is an open project of researchers.\n- It has three hidden modules, which can be updated after training.\n- Older modules answer on their own, while the last assistant answers.\nKey method: GLM-4.5"
+   ],
+   "new_sampled_topk": [
+    "- GLM-4.5 is an open model with many parameters, but which part of it uses expert roles.\n- In the hybrid reasoning method, answer is chosen from several answers.\n- It scores strongly on Agentic, Reasoning, and Coding tasks, and released both full and small versions.\nKey method: GLM-4.5",
+    "- GLM-4.5 is an open model with 355B total parameters, but only 32B active.\n- It uses a hybrid reasoning design, answering answers or showing reasoning.\n- It trains 23T tokens, beats many rivals, and released both its full model and a smaller variant.\nKey method: GLM-4.5",
+    "- GLM-4.5 is open-source, uses only part of its capacity.\n- It scores strongly on agentic, reasoning, and coding benchmarks.\n- It can run with little memory, making it useful for research.\nKey method: GLM-4.5",
+    "- GLM-4.5 is an open model with 355B total parameters.\n- It uses a hybrid reasoning method so users can either reason through the task or respond directly.\n- Training on 23T tokens and reinforcement learning boosted its performance on ARC.\nKey method: GLM-4.5"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.3793063163757324,
+   "rm_sft": 0.2046634405851364
+  },
+  {
+   "key": "li2024vlrewardbench",
+   "title": "VL-RewardBench: A Challenging Benchmark for Vision-Language Generative Reward Models",
+   "sft": "- Vision-language models score answers, not judgments.\n- Current tests mostly use human-labeled answers, which are biased and inconsistent.\n- VL-RewardBench tests whether models judge other models' answers, not their own answers.\nKey method: VL-RewardBench",
+   "new": "- Vision-language generative reward models score answers to visual and language tasks.\n- Current checks on these models are limited, so we built VL-RewardBench.\n- Human checks are added to reduce bias, and the benchmark tests many models.\nKey method: VL-RewardBench",
+   "new_sampled": [
+    "- Vision-language gap in training: Current methods score a model on one task, which can be biased.\n- VL-RewardBench is a curated benchmark specifically designed to test these older methods.\n- Manual scoring checks answers from people, adding risk of human bias.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models are common!\n- They reward only part of a model's answer, not whole answers.\n- Current checks ignore other tasks, so problems impact largely visual queries.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models score answers to test.\n- Traditional checks rely on human-written preferences, which can mislead.\n- VL-RewardBench tests many tasks on one round, keeping answers Human-preferred.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models score answers to match positive labels.\n- Current evaluations test these models with human-assigned answers, which fail on bigger hard problems.\n- VL-RewardBench is a benchmark with human checks on all parts, testing reasoning, visual, and both.\nKey method: VL-RewardBench"
+   ],
+   "new_sampled_topk": [
+    "- Vision-language generative reward models score answers from other AI models, which can be biased.\n- This benchmark tests answers from other AI models on general and visual tasks.\n- Human verification catches answers with human labels, so it tests VL-GenRMs well.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models test what other models will do.\n- Current checks use human labels, which can be biased or inaccurate.\n- VL-RewardBench tests VL-GenRMs with help, picking the best of many answers.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models score answers, but have weak self checks.\n- VL-RewardBench tests these models on many tasks, with human checks added.\n- Training VL-GenRMs to judge answers improves accuracy by about 15% on a big model.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models measure AI systems, but their own tests are missing.\n- This paper builds a huge benchmark with human checks, then tests it on top models.\n- It finds three key insights about training models to judge, improving accuracy of 15%+.\nKey method: VL-RewardBench"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.04250431060791,
+   "rm_sft": -0.35388264060020447
+  },
+  {
+   "key": "hu2025openreasonerzero",
+   "title": "Open-Reasoner-Zero: An Open Source Approach to Scaling Up Reinforcement Learning on the Base Model",
+   "sft": "- Open-Reasoner-Zero is a research paper that trains large language models on math, science, and history.\n- It uses a simpler training design, with no KL regularization, to reduce training steps.\n- Its tuned critic model helps detect and reward repetitive answers, improving training stability.\nKey method: Reasoner-Zero",
+   "new": "- Open-Reasoner-Zero is an open source implementation of large-scale reasoning training on a common model.\n- It trains on one model, then scores answers with fewer steps.\n- It learns a critic that scores which answers are better, then learns to reward them.\nKey method: Open-Reasoner-Zero",
+   "new_sampled": [
+    "- Open-Reasoner-Zero is an open source implementation of reward training on a base model.\n- It rewards reasoning rather than only paid answers.\n- Without KL regularization, it trains through many rewards, so avoided.\nKey method: Open-Reasoner-Zero",
+    "- Open-Reasoner-Zero is open, open, open.\n- It is a free, open-source implementation of large-scale reasoning training on one model.\n- It does not have KL regularization, so simpler rules without further input.\nKey method: Open-Reasoner-Zero",
+    "- Open-Reasoner-Zero lets people train neural networks on solvers that aren't in the paper.\n- It trains with fewer steps, works on the same model, and shows equal or better accuracy.\n- It learns a predictor before rewards, then scores answers, beating previous methods on math and coding.\nKey method: Open-Reasoner-Zero",
+    "- Open-Reasoner-Zero is an open source way to train reinforcement learning on whole datasets of answers.\n- Traditional training trains the agent piece for action, then scores the output.\n- This design removes extra restraints, speeding up training while improving stability.\nKey method: Open-Reasoner-Zero"
+   ],
+   "new_sampled_topk": [
+    "- Open-Reasoner-Zero is open source, so anyone can download the model.\n- Training on one model is enough.\n- It learns to score answers, finds repetitive responses, and trains stabilisally.\nKey method: Reasoner-Zero training",
+    "- Open-Reasoner-Zero is an open-source framework for training large language models with reasoning steps.\n- It designs reward signals using common math, comparing answers to others.\n- It trains on a small, common task, so its benefits track actual training.\nKey method: Open-Reasoner-Zero",
+    "- Open-Reasoner-Zero is the first open source implementation of RL training on a common model.\n- It tests reasoning tasks, scores responses with fewer training steps.\n- It finds repetitive patterns and rewards, then learns to ignore them.\nKey method: Open-Reasoner-Zero",
+    "- Open-Reasoner-Zero is an open project for training large language models on reasoning tasks.\n- It works on one model, so comparison with other models is limited.\n- It needs fewer training steps than DeepSeek-R1-Zero, meaning the tuning curve is better.\nKey method: Open-Reasoner-Zero"
+   ],
+   "judge": [
+    "B",
+    "A"
+   ],
+   "rm_new": -0.47838011384010315,
+   "rm_sft": 1.5689219236373901
+  },
+  {
+   "key": "yu2025dapo",
+   "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+   "sft": "- LLMs are now trained on RL, so researchers can see the results.\n- Older methods hide details, so community researchers struggle to reproduce.\n- This paper releases the full code, so anyone can reproduce the RL training.\nKey method: DAPO",
+   "new": "- Reinforcement learning lets AI models reason through long, complex problems.\n- Past methods hide training details, so others can't reproduce results.\n- DAPO is a new method that separates reinforcement learning from reasoning.\nKey method: DAPO algorithm",
+   "new_sampled": [
+    "- Reinforcement learning can make language models smarter, rewarding reasoning step by step.\n- Past methods are piecemeal, making results hard to replicate.\n- DAPO mixes the reward signal with another reward rule, so controlling the method is extra work.\nKey method: DAPO algorithm",
+    "- Reinforcement learning can let LLMs reason through long steps.\n- Past papers give many details that keeping secret is false.\n- DAPO is a new method that first approximates rewards, then evaluates.\nKey method: DAPO algorithm",
+    "- Reinforcement learning accelerates LLMs' reasoning, but secret architectures are hard to test.\n- This design keeps training details open, so anyone can reproduce the results.\n- It separates why training was done from the data, making the system's reasoning clear.\nKey method: DAPO algorithm",
+    "- Reinforcement learning lets LLMs reason through much harder tasks.\n- Past papers hide answers, so others can't reproduce what they trained.\n- This paper designs a fast method to score reasoning, then trains it.\nKey method: DAPO algorithm"
+   ],
+   "new_sampled_topk": [
+    "- LLMs are often trained only on part of their reasoning, leaving other steps unknown.\n- Past works hide these details, so anyone trying to reproduce the results.\n- DAPO separates reasoning steps, then learns reinforcement learning on a small task.\nKey method: DAPO",
+    "- Reinforcement learning lets language models reason through many steps.\n- Past work hid trainings, so people can't reproduce the results.\n- DAPO separates learning per step, so we can look at each training update.\nKey method: DAPO algorithm",
+    "- Reinforcement learning works well on one reward signal.\n- Hidden details, like reasoning, are kept out of the training.\n- This paper proposes a new method: clip-and-dynamic sampling.\nKey method: DAPO algorithm",
+    "- Reinforcement learning lets AI answer complex problems well.\n- Past works hid training details, so reproducing results is hard.\n- DAPO is a method developed to separate the task from training.\nKey method: DAPO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.828113555908203,
+   "rm_sft": 2.451441526412964
+  },
+  {
+   "key": "ethayarajh2024kto",
+   "title": "KTO: Model Alignment as Prospect Theoretic Optimization",
+   "sft": "- LLMs are often tuned to predict which outputs are better.\n- Past work used human labels, which are hard to collect, so human-labeled models.\n- Here, the model learns from a binary signal of whether an output is desirable.\nKey method: KTO",
+   "new": "- Kahneman and Tversky's prospect theory shows that humans judge random variables in a biased way.\n- Current methods score outputs to human preferences, which can mislead them.\n- KTO is a new loss function that scores outputs to a human model's utility, not the human model's utility.\nKey method: KTO",
+   "new_sampled": [
+    "- Kahnelman and Tversky's prospect theory says humans distort random variables in a known way.\n- Current methods maximize outputs from human preferences, which misleads them.\n- This HALO scores outputs from human preferences, not from human utility function.\nKey method: KTO",
+    "- Researchers propose KTO, which scores guesses on human preferences, not classical log-loss.\n- Current methods measure which outputs better; human comparisons are messy.\n- On a few tasks, KTO beats platforms like DPO, using fewer training examples.\nKey method: KTO",
+    "- Kahneman & Tversky's prospect theory predicts how people judge random numbers.\n- Unlike cross-entropy, HALOs care on a human-generated model's chance.\n- KTO forces a regression to zero to touch an outcome when it beats the other loss.\nKey method: KTO",
+    "- Humans perceive random variables in a biased, human-like way.\n-Kahneman and Tversky propose a HALO that scores answers to human human.\n- Current methods reward only if a preference is better, which doesn't capture human utility.\nKey method: KTO"
+   ],
+   "new_sampled_topk": [
+    "- Kahneman and Tversky's prospect theory predicts that humans perceive random variables in a biased way.\n- Current methods learn from a different metric, the score function.\n- KTO is a loss function that maximizes the utility of generations, not the human preferences.\nKey method: KTO",
+    "- Humans are often asked to trade the best predicted response with a little extra.\n- Kahneman and Tversky find that people judge random variables rationally, but not correctly.\n- Current methods score answers to a human, which is biased.\nKey method: KTO",
+    "- Kahneman and Tversky found that people compare things in a biased way.\n- Traditional methods are tuned to guess which better responses the human prefers.\n- Building a KTO loss function would directly reward which the model better outputs.\nKey method: KTO",
+    "- Kahneman & Tversky found that human preferences shape how well-people use random variables.\n- Current methods (DPO) learn from a different utility function, which differs from human preferences.\n- KTO scores the model with a standard human model, ignoring human feedback.\nKey method: KTO"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.828610420227051,
+   "rm_sft": 0.8074249625205994
+  },
+  {
+   "key": "wu2024meta",
+   "title": "Meta-Rewarding Language Models: Self-Improving Alignment with LLM-as-a-Meta-Judge",
+   "sft": "- LLMs are now judged on their own answers, not only human-written ones.\n- Existing methods mostly improved answers, not judgment, leading to rapid saturation.\n- The new method scores a model's own judgments, then refines them iteratively.\nKey method: Meta-Rewarding",
+   "new": "- LLMs are often trained to judge other models' answers, which is slow.\n- Meta-Rewarding lets the model score its own answers, then learns from them.\n- It improves judgment without human labels, with a win rate boost on Alpaca and Arena.\nKey method: Meta-Rewarding step",
+   "new_sampled": [
+    "- Recent studies train language models to judge their own answers, without human labels.\n- Meta-Rewarding means the model scores answers to its own feedback, trained by human labels.\n- It learns by reward, improving judgment without human supervision.\nKey method: Meta-Rewarding step",
+    "- AI models are getting better, but often judged by humans, which is expensive.\n- Herein, Meta-Rewarding means the model earns feedback on its own, not humans.\n- On one notebook problem, it beat previous training. On two coding questions, it improved.\nKey method: Meta-Rewarding step",
+    "- LLMs are often updated for their reason, not humans.\n- Meta-Rewarding means the model scores its own answers, then scores others.\n- Human labels now arrive from human checks, which improves both accuracy and clarity.\nKey method: Meta-Rewarding step",
+    "- LLMs are often tested on unlabeled, raw answers.\n- Past methods only target correctness, which is unstable.\n- Meta-Rewarding steps inject human benchmarks while the model learns from its own feedback.\nKey method: Meta-Rewarding step"
+   ],
+   "new_sampled_topk": [
+    "- LLMs have improved rapidly, so human answers are no longer required.\n- Here is a model judge its own answers, then fine-tune on human human data.\n- It scores answers to the model's own judgment, using learned feedback for later training.\nKey method: Meta-Rewarding step",
+    "- LLMs are often improved without human labels, using self-feedback.\n- Existing prior methods mainly focused on the model's response, not judgment.\n- Meta-Rewarding lets the model judge its own answers, then use the feedback to refine it.\nKey method: Meta-Rewarding step",
+    "- AI models are often trained on human labels, which is time-consuming.\n- Past methods fix only answer generation, not judgment.\n- Meta-Rewarding lets the model judge its own answers, then get feedback.\nKey method: Meta-Rewarding step",
+    "- Large language models are often trained with human labels, which is costly.\n- Recent self-rewarding mechanisms suggest that lLMs can judge their own answers.\n- Meta-Rewarding lets a model score its own answer and update it in small, low-cost steps.\nKey method: Meta-Rewarding step"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 4.037351608276367,
+   "rm_sft": 3.768989086151123
+  },
+  {
+   "key": "marek2026score",
+   "title": "Score Centering Stabilizes Off-policy Reinforcement Learning",
+   "sft": "- RL is often unstable when training and inference run at different speeds.\n- The authors call this \"training-inference mismatch,\" and its root cause is drift.\n- They propose a correction term that cancels drift, matching or beating pure importance sampling.\nKey method: score centering",
+   "new": "- Reinforcement learning is often unstable under a mismatch between training and inference.\n- This paper proposes a correction term that cancels drift, which is a common source of instability.\n- Adding score centering to importance sampling keeps the model's state better.\nKey method: score centering correction term",
+   "new_sampled": [
+    "- Reinforcement learning of large language models is sensitive to small timing differences between training and inference.\n- Correcting this drift keeps the model tuned to store through training, not just online.\n- The proposed score centering (SC) adjusts the training series to match a reference.\nKey method: score centering",
+    "- Reinforcement learning with a cold start is unstable, so training and inference engines drift apart over time.\n- This paper proposes a method called score centering to cancel drift.\n- Zeroing out score tracking keeps the model's knowledge update cycle steady.\nKey method: score centering",
+    "- Reinforcement learning with a full domain mismatch is not allowed.\n- This paper studies the residual drift between where a model first trained and where it runs.\n- Trunlighting after training from 0.6B to 30B overtook non-sourced methods under quantization.\nKey method: score centering correction term",
+    "- Reinforcement learning is often unstable despite little communication between training and inference.\n- Constant drift means the model's training data shifts away from its test.\n- Score centering forces input scores to hit a target average, stabilizing the process.\nKey method: score centering correction term"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning needs frequent retraining, which misses the real problem.\n- Training and inference steps drift, keeping the reward signals stale.\n- Adding a score centering correction term keeps the model's learning stable.\nKey method: score centering correction term",
+    "- Reinforcement learning with a mismatched setup is unstable.\n- Unchanging time differences between training and inference is called drift.\n- A small correction term works to remove this drift, so composition works together.\nKey method: score centering correction term",
+    "- Reinforcement learning is unstable, so small differences between training and inference are ignored.\n- Drift is the persistent bias between training and inference, which steadily builds up.\n- score centering corrects this drift, reducing the risk of instability.\nKey method: score centering",
+    "- Reinforcement learning is a common way to test language models, using small rewards per token.\n- Small differences between training and inference engines (TIM) can mislead the learning.\n- Score centering adjusts the reward function so drift (bias) stays constant.\nKey method: score centering"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.823975086212158,
+   "rm_sft": 4.5263142585754395
+  },
+  {
+   "key": "zhang2018study",
+   "title": "A Study on Overfitting in Deep Reinforcement Learning",
+   "sft": "- Deep RL papers usually test agents on a test set, which can be harder to collect.\n- Overfitting means the agent learns to memorize training data, not generalize.\n- Common fixes like adding randomness don't prevent overfitting, and different methods can.\nKey method: overfitting",
+   "new": "- Deep reinforcement learning has improved fast, but can be unstable.\n- Adding randomness helps avoid overfitting, but doesn't prevent it.\n- Same agent with different tweaks can give different test performance.\nKey method: overfitting in RL",
+   "new_sampled": [
+    "- Modern research has made memory-printing of old task-scores a common practice.\n- We often study whether agents generalize beyond the task.\n- Classic RL methods added a random selection, which doesn't help.\nKey method: overfitting",
+    "- Researchers have improved deep reinforcement learning with larger, faster processing.\n- Overfitting happens when training data exceeds what the agent needs.\n- Extra randomness helps, but does not guard against overfitting.\nKey method: overfitting in RL",
+    "- Researchers have focused on finding ways to test RL agents without overall performance drops.\n- Reinforcement learning doesn't use only the best pre-trained candidate.\n- Should be evaluated carefully, with cautious guardrails in mind.\nKey method: systematic study of standard RL agents",
+    "- Current deep RL builds large, customized neural networks on parallel processing, which is risky.\n- Adding stochasticity only delays overfitting, without catching it.\n- Researchers found that the same agents but different choices could test worse.\nKey method: overfitting in RL"
+   ],
+   "new_sampled_topk": [
+    "- Recent years have seen big advances in reinforcement learning, which can make training more massive.\n- Larger training power is bad overfitting.\n- Randomness helps reduce overfitting, but only modestly.\nKey method: overfitting in RL",
+    "- Neural networks are powerful tools, but they can be misled.\n- Standard RL agents are often tested on a small set, which can lead to overfitting.\n- Adding randomness helps, but it doesn't stop overfitting across many training runs.\nKey method: overfitting in RL",
+    "- Deep reinforcement learning is a common way to test AI in reward signals.\n- Adding a small extra random fluctuation helps prevent overfitting, even if the agent performs poorly.\n- Overfitting can occur without a noticeable performance drop, and similar methods won't fix it.\nKey method: Overfitting in RL",
+    "- Deep RL means running a model using large neural networks across many workers in parallel.\n- Overfitting means memorizing the rewards, failing on new tasks.\n- Adding small randomness often makes a model less risky, but doesn't protect it.\nKey method: overfitting"
+   ],
+   "judge": [
+    "A",
+    "B"
+   ],
+   "rm_new": 2.872246742248535,
+   "rm_sft": 1.8653144836425781
+  },
+  {
+   "key": "chen2024mj",
+   "title": "MJ-Bench: Is Your Multimodal Reward Model Really a Good Judge for Text-to-Image Generation?",
+   "sft": "- Text-to-image models are often misjudged, leading to unsafe or poor outputs.\n- MJ-Bench tests whether judges can score and give feedback on image generation.\n- Close-source VLMs usually give more accurate feedback, with human judges matching them closely.\nKey method: MJ-Bench",
+   "new": "- Text-to-image models are often flawed, producing unsafe or low-quality.\n- MJ-Bench tests whether judges (like GPT-4o, LLaVA) are giving better feedback.\n- Human comparisons on end-to-end fine-tuning show that close-source VLMs beat open ones.\nKey method: MJ-Bench",
+   "new_sampled": [
+    "- Text-to-image models are often flawed, producing dangerous or blurry.\n- MJ-Bench tests judges across four goals: alignment, safety, quality, and bias.\n- Close-source VLMs typically get better on alignment, GPT-4o on overall score.\nKey method: MJ-Bench",
+    "- Current AI models on their own are often unreliable, with hallucions, biased outputs.\n- MJ-Bench tests judges on a wide range of tasks like evaluation, comments, and fixes.\n- It scores answers from trained judges, then compares them to human judgments.\nKey method: MJ-Bench",
+    "- Text-to-image models are often harmful, so compare them to human feedback.\n- Labels are unpredictable, with humans scoring which of many judges.\n- MJ-Bench scores answers to four tasks: image match, safety, image quality, and bias.\nKey method: MJ-Bench",
+    "- Current multimodal judges often receive mixed or unsafe feedback.\n- MJ-Bench scores answers to four issues, giving teachers a transparent comparison.\n- Although close-source VLMs better score alignment, smaller scoring models score image quality.\nKey method: MJ-Bench"
+   ],
+   "new_sampled_topk": [
+    "- Text-to-image models are often unsafe, low quality, or biased.\n- Current judges usually get tested on a limited subset.\n- MJ-Bench tests judges on four criteria: alignment, safety, image quality, and bias.\nKey method: MJ-Bench",
+    "- Current AI text-to-image models often produce unsafe, low-quality outputs.\n- MJ-Bench asks judges on a different grid, so they score other tasks.\n- It tracks which judges have the better feedback, with smaller scoring models being better on alignment.\nKey method: MJ-Bench",
+    "- Text-to-image models are a common way to generate images, but they can be inaccurate, unsafe, and bad.\n- Current judges usually score answers on two dimensions: safety and image quality.\n- MJ-Bench tests whether judges have a better grasp of what better.\nKey method: MJ-Bench",
+    "- Text-to-image models like DALLE-3 and Stable Diffusion are often poor at producing unsafe or low-quality outputs.\n- Current judges on their own fail to test outputs on multiple criteria.\n- MJ-Bench scores answers from a multimodal judge across alignment, safety, image quality, and bias.\nKey method: MJ-Bench"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.297166585922241,
+   "rm_sft": 2.9345240592956543
+  },
+  {
+   "key": "ruan2025expertlongbench",
+   "title": "ExpertLongBench: Benchmarking Language Models on Expert-Level Long-Form Generation Tasks with Structured Checklists",
+   "sft": "- ExpertLongBench is a benchmark with 11 tasks covering many real applications.\n- It tests whether models answer the right questions, not only correct ones.\n- Its checks are derived from expert rubrics, so the scoring is grounded and reproducible.\nKey method: CLEAR",
+   "new": "- ExpertLongBench is a benchmark with 11 tasks on real expert workflows.\n- CLEAR is a framework for judging answers to long, specific tasks.\n- It scores answers to checklists, comparing them to reference answers.\nKey method: CLEAR",
+   "new_sampled": [
+    "- ExpertLongBench tests 11 tasks with rubrics, covering language, math, logic, and business.\n- CLEAR is a framework for scoring answers from a model, against a gold reference.\n- It scores checks, compares answers, recording which checks are right.\nKey method: CLEAR",
+    "- ExpertLongBench is a big benchmark with answers from many online top teachers.\n- CLEAR is an evaluation framework for checking answers with experts, possible loopholes.\n- Chatbots can build checklists from answers against references, comparing and scoring answers.\nKey method: CLEAR",
+    "- ExpertLongBench is a benchmark with many real software tasks.\n- CLEAR is a framework that tests answers beyond just the final text.\n- It scores answer lists, compares checklists, and compares whole answers.\nKey method: CLEAR",
+    "- ExpertLongBench scores answers from world experts.\n- CLEAR is a framework that compares a model's answer to trusted references.\n- Each checklist of CyberLab tasks is extracted from expert answers, matched on spot.\nKey method: CLEAR"
+   ],
+   "new_sampled_topk": [
+    "- ExpertLongBench is a benchmark with 11 tasks on different domains.\n- It tests answers with rubrics so judges compare model outputs to reference.\n- CLEAR is a framework that scores answers to checklists of expert-written items.\nKey method: CLEAR",
+    "- ExpertLongBench is a benchmark with 11 hard science, engineering, and business tasks.\n- CLEAR is a framework with checklists, scoring rubrics, and references, so checks can be extracted.\n- Compare the model answers to reference checks, score answers from checklists, and measure overall accuracy.\nKey method: CLEAR",
+    "- ExpertLongBench is a benchmark with many real-world tasks.\n- CLEAR is a framework that scores answers to checklists in long answers.\n- Compare checklist items from a model with matching references, not whole answers.\nKey method: CLEAR",
+    "- ExpertLongBench is a large collection of hard, long-answer questions with rubrics.\n- CLEAR is a framework for scoring answers to long reports, checking answers to task-specific rubrics.\n- It extracts checklists from model answers, compares them with reference answers, and scores answers on a human reference.\nKey method: CLEAR"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.426231861114502,
+   "rm_sft": 2.786337375640869
+  },
+  {
+   "key": "wei2022chain",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "sft": "- Language models often struggle with complex, multi-step problems.\n- This paper shows that adding a few chain-of-thought prompts helps models reason through them.\n- The added prompts are not required, only a few examples.\nKey method: chain of thought",
+   "new": "- Language models often struggle with complex, multi-step reasoning.\n- Chain of thought prompting lets a few example answers, then scores.\n- With just eight exemplars, the model scores top on GSM8K, outpacing finetuned GPT-3.\nKey method: chain of thought prompting",
+   "new_sampled": [
+    "- Large language models tend to reason automatically, which is frustrating.\n- Adding a few example answers makes schools feel better, but scores miss the mark.\n- Chain of thought prompting means the model reasons through several steps, not just the end.\nKey method: chain of thought prompting",
+    "- Large language models can be educated to reason through a whole problem step by step.\n- Adding a short example of a previous reasoning step helps training.\n- Chain of thought prompting keeps a model's reasoning up to a point.\nKey method: chain of thought prompting",
+    "- Language models often forget or reason poorly.\n- Adding a few solved answers as an example gives a clearer signal.\n- Language models reason up through many steps, which is harder to test.\nKey method: chain of thought prompting",
+    "- Language models often struggle with multi-step problems.\n- Adding a chain of thought framing (few examples) is a simple way to help.\n- That framing pushes the model to reason through its answer, not only finally.\nKey method: chain of thought prompting"
+   ],
+   "new_sampled_topk": [
+    "- Language models often struggle with complex math and commonsense reasoning.\n- Adding a handful of examples helps train models to reason through a problem.\n- In chain of thought prompting, few problem-solving demos are provided.\nKey method: chain of thought prompting",
+    "- Language models sometimes struggle with big, abstract problems.\n- Giving a few solved examples lets them reason through the task.\n- Chain of thought prompting is a common way to request reasoning.\nKey method: chain of thought prompting",
+    "- Language models often reason through several wrong steps, which is hard to find.\n- Chain of thought prompting has one answer, with many reasoning steps.\n- Larger models can use this trick to train more general, broad models.\nKey method: chain of thought prompting",
+    "- Language models often get off task.\n- Giving a few extra examples helps them reason through steps, without full answers.\n- Chains of thought are a common way language models reason through multiple steps.\nKey method: chain of thought prompting"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.0006909370422363,
+   "rm_sft": 2.384167194366455
+  },
+  {
+   "key": "liu2025openrubrics",
+   "title": "OpenRubrics: Towards Scalable Synthetic Rubric Generation for Reward Modeling and LLM Alignment",
+   "sft": "- Reinforcement learning from human feedback relies on human raters, which is hard to collect.\n- Prior work used simple score checks, which don't capture many aspects of a response.\n- OpenRubrics is a large, diverse collection of judge ratings, used to train rubric models.\nKey method: Contrastive Rubric Generation",
+   "new": "- OpenRubrics is a huge collection of (prompt, rubric) pairs.\n- Each pair tests which of many answers a human preferred.\n- It learns from many judges, so rubrics are both explicit and implicit.\nKey method: CRG",
+   "new_sampled": [
+    "- Reward is a common trick! Most prior rewards used single, separate judgments, which can mislead.\n- Here, CRG scores outputs from a human feedback train, comparing which judges they prefer.\n- It builds rubrics, then trains reward models on those curated rubrics.\nKey method: CRG",
+    "- Reinforcement learning from human feedback means traditional receivers-of-feedback scores are insufficient.\n- RaR means instead of single numbers, judgments are encoded to assess multiple values.\n- We borrowed many workloads on which to test rubric-based reward models.\nKey method: CRG",
+    "- Existing reward models test how well human preferences reflect a model's response.\n- Previous methods capture only a few of human judgments messily.\n- OpenRubrics lets generate many candidate answers, then judge which the human prefers.\nKey method: CRG",
+    "- OpenRubrics is a big collection of examples with rubrics.\n- Each example compares, not just one reward.\n- It learns by pure reward modeling, rather than class labels.\nKey method: CRG"
+   ],
+   "new_sampled_topk": [
+    "- Reward modeling is a common way to score AI answers.\n- Traditional methods use simple scalar judgments, which can be unstable.\n- Rubric-as-rewards allows a larger, stable set of judges, but requires new training.\nKey method: CRG",
+    "- OpenRubrics is a huge pool of reward models, not just on one task.\n- It trains reward models with only accepted answers, improving reliability.\n- Instead of single-score rewards, it scores answers to multiple dimensions.\nKey method: CRG",
+    "- OpenRubrics is a huge collection of answers with attached rubrics.\n- Scores are learned by comparison, so rubrics keep noisy judges (preserving preferred-label consistency).\n- Rubric-RM scores a new model to its human human feedback, without human judgment.\nKey method: CRG",
+    "- OpenRubrics is a collection of many reward pairs, so judges score answers on several criteria.\n- Critics remove risky or negative scores, so rubrics are better.\n- CRG learns from which answers the critic prefers, then trains a reward model.\nKey method: CRG"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.3245139122009277,
+   "rm_sft": 2.9658331871032715
+  },
+  {
+   "key": "menick2022teaching",
+   "title": "Teaching language models to support answers with verified quotes",
+   "sft": "- Language models can be fooled into giving answers that are not true.\n- This paper trains a 280B-parameter model on the NaturalQuestions and ELI5 datasets.\n- It answers with high-quality supporting evidence, and abstains when unsure.\nKey method: GopherCite",
+   "new": "- Language models often give answers with no checks.\n- RLHP trains a model to answer with supporting evidence, so it abstains on its own.\n- Human comparisons test answers, and the model scores answers with high quality.\nKey method: RLHP",
+   "new_sampled": [
+    "- Open-book QA models answer a question with extra evidence, reducing the risk of wrong answers.\n- Older models are often wrong, so humans score answers to gauge quality.\n- Self-attention mechanisms give the model to which questions it's trained.\nKey method: RLHP",
+    "- Researchers trained GopherCite to answer facts with expected answers.\n- Human reviewers check answers for accuracy, so grounded answers matter less.\n- Human preferences are modeled to score answers on their own, without checks.\nKey method: RLHP",
+    "- Language models are often embedded with human preferences.\n- Open-book models score answers with specific references, without human critique.\n- Human judges award a waste of time, so the goal is a better use of human feedback.\nKey method: RLHP",
+    "- Language models often supply answers with a poor track record.\n- Rating answers from human preferences trains the model to report a candid \"balance of scores\" as a fallback.\n- GopherCite answers with more realistic evidence, abbeys on third questions for a better work.\nKey method: RLHP"
+   ],
+   "new_sampled_topk": [
+    "- Language models often give answers with lots of fake stuff.\n- This paper lets QA models search the web, then reason through one document.\n- Human comparisons are performed on a sample of the NaturalQuestions and ELI5.\nKey method: RLHP",
+    "- Language models can be made to give answers with supporting evidence, without checking the question.\n- Human preferences train the model to behave better, so it avoids answering with a human.\n- For every answer it predicts, it searches the web or looks in its personal files.\nKey method: RLHP",
+    "- Open-book QA models are useful for checking answers with human human.\n- Humans usually choose which answers to keep.\n- The model cites multiple sources, then scores others.\nKey method: RLHP",
+    "- Language models answer many factual questions, but can be wrong.\n- Human judgments act as a benchmark to test answers.\n- Open-book QA lets the model cite answers with human checks.\nKey method: RLHP"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 1.4929399490356445,
+   "rm_sft": 3.4189162254333496
+  },
+  {
+   "key": "kimiteam2025kimik2",
+   "title": "Kimi K2: Open Agentic Intelligence",
+   "sft": "- Kimi K2 is a large language model that answers questions.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It scores strongly on software engineering, math, and coding tasks.\nKey method: MuonClip",
+   "new": "- Kimi K2 is a large language model with many activated parameters.\n- It learns through interaction with real and synthetic environments, improving its capabilities.\n- It scores highly on software engineering, math, and robotics tasks, with no extended reasoning.\nKey method: Kimi K2",
+   "new_sampled": [
+    "- Kimi K2 is a large language model with many layers activated.\n- It learns on a huge web, then aggressively synthesizes its own answers.\n- Training stability is fixed by Muon, while QK-clip lets it use more tokens.\nKey method: MuonClip",
+    "- Kimi K2 is a large language model consisting of 32 billion adjustable settings.\n- Old models trained on related tasks now use many trained models, which can be unstable.\n- this paper observes training instability, learns on a large number of tasks, and eliminates those tasks.\nKey method: MuonClip technique",
+    "- Kimi K2 is a large language model with 32 billion per featured model.\n- It is trained on a huge number of texts with no loss spike, then undergoes a joint reinforcement learning.\n- During post-training, the model uses real and synthetic environments to train faster.\nKey method: Kimi K2",
+    "- Kimi K2 is a massive language model with over 32 billion activated parameters.\n- Traditional training (zero loss spike) lets it skip the risky batch processing.\n- It scores tumors with real human annotations, broad interoperability, and advanced analysis.\nKey method: MuonClip technique"
+   ],
+   "new_sampled_topk": [
+    "- Kimi K2 is a large language model built to run in smaller chunks.\n- It is made up of many small modules, which can be turned on or off.\n- The model uses MuonClip, which lets it run more of its task while saving on total parameters.\nKey method: MuonClip",
+    "- Kimi K2 is a new model with 32 billion activated parameters and 1 trillion total.\n- It performs on par with open models on two coding and mathematics tasks.\n- It receives zero loss spike and improves the base model via a separate reinforcement training.\nKey method: Kimi K2",
+    "- Kimi K2 is a large language model with 32 billion active parameters.\n- It uses Muon\u03c4 to learn, then learns faster, avoiding the large training drops.\n- It performs on the Open Technologies Competition, and received strong results in coding and math.\nKey method: MuonClip technique",
+    "- Kimi K2 is an AI model with many activated parameters, built on Muon.\n- The new technique keeps training stable, while saving total processing.\n- It posts its full trained model to help others research its use.\nKey method: MuonClip"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.8465996980667114,
+   "rm_sft": 0.2767644226551056
+  },
+  {
+   "key": "zhao2024rainbowpo",
+   "title": "RainbowPO: A Unified Framework for Combining Improvements in Preference Optimization",
+   "sft": "- RainbowPO is a unified way to test whether a model is aligned.\n- It separates the model into seven parts, then combines them.\n- Existing methods are compared to each other, not RainbowPO.\nKey method: RainbowPO",
+   "new": "- RainbowPO is a unified framework that combines several DPO methods so they work together.\n- It separates the model's behavior into seven broad categories, then integrates them.\n- Existing methods are tested on a common task, so comparisons are fair.\nKey method: RainbowPO",
+   "new_sampled": [
+    "- RainbowPO is a unified way to study existing DPO methods.\n- It separates them by category and combines them in one score.\n- Each component is tested on its own, then combined to improve performance.\nKey method: RainbowPO",
+    "- Numerous researchers have added extra components to crude models.\n- RainbowPO's unified approach separates these extras, then combines them.\n- Existing methods have less fair comparisons, so RainbowPO builds an alternative design.\nKey method: RainbowPO",
+    "- RainbowPO is a unified way to test how well AI models fit human preferences.\n- It analyzes which parts of existing DPO methods are useful alone.\n- It scores each component and writes multiple experiments with a combined objective.\nKey method: RainbowPO",
+    "- Early DPO methods add a hidden reward and learn a policy, with little research compared.\n- RainbowPO is a unified view of the method, so comparing it on its own is less fair.\n- It scores each of seven components separately, then combines them.\nKey method: RainbowPO"
+   ],
+   "new_sampled_topk": [
+    "- RainbowPO is a unified framework that keeps all its components separate so we can compare changes clearly.\n- Each component represents a different design choice.\n- Researchers can design new methods within one structure, and users can plug in any parts.\nKey method: RainbowPO",
+    "- Numerous DPO variants combine reinforcement learning with human preferences.\n- RainbowPO groups old methods into seven layers so comparisons are fair.\n- The unified framework tests only one objective, so results show added value.\nKey method: RainbowPO",
+    "- This paper groups many DPO methods on one score.\n- Each method can be added to the whole score, which works better than separately.\n- Existing approaches are compared on a unified view, so comparisons are fair.\nKey method: RainbowPO",
+    "- RainbowPO is a unified way to test and compare several DPO methods.\n- Existing papers are often compared only in small groups, which is hard.\n- By integrating them together, RainbowPO tests many methods side by side.\nKey method: RainbowPO"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.018468141555786,
+   "rm_sft": 1.1215828657150269
+  },
+  {
+   "key": "miranda2024hybrid",
+   "title": "Hybrid Preferences: Learning to Route Instances for Human vs. AI Feedback",
+   "sft": "- Language models can be tuned to match human preferences, which is hard to collect.\n- Here, HyPER lets a model predict a reward model's score on a human-labeled dataset.\n- It then picks the best of several predicted scores, improving accuracy.\nKey method: HyPER",
+   "new": "- Human feedback is often hard to collect, which is costly.\n- Training a separate model to score answers is time-consuming.\n- HyPER lets a model score answers to a human preference dataset, then chooses the best.\nKey method: HyPER",
+   "new_sampled": [
+    "- Language models can be tuned to behave better on their own.\n- Collecting human judgments is high cost, which is time-consuming.\n- HyPER lets RM shortens human annotations in favor of LM predictions.\nKey method: HyPER",
+    "- Human labels are expensive; human preferences are often messy.\n- HyPER lets a model train on two predicted rewards, then chooses which.\n- It defers answers to humans when possible, using majority vote score.\nKey method: HyPER",
+    "- Language models trained to make rewards uses human human annotations, which are hard to collect.\n- Building a model to score the prediction of another model's reward would be costly.\n- HyPER scores a model via Human+LM, giving users the best of two supervisors.\nKey method: HyPER",
+    "- Language models can be tuned to respect human preferences.\n- Human annotations are costly; there's a cheaper way.\n- HyPER learns which parts of a preference dataset make sense.\nKey method: HyPER"
+   ],
+   "new_sampled_topk": [
+    "- Language models can be tuned to behave better by getting human preferences.\n- Human annotations are time-consuming, which is costly to collect.\n- HyPER uses LMs to fill out a model's predictions, saving human preferences.\nKey method: HyPER",
+    "- Language models can be tuned to behave better based on human preferences.\n- Human preferences are costly to collect, and choosing human annotations is unstable.\n- HyPER lets the model train on a mixed dataset, then routes human feedback to the prediction.\nKey method: HyPER",
+    "- Language models can be trained to respond to human preferences, reducing the cost of human annotations.\n- Humans might be unavailable, so LM answers can be used as a proxy.\n- HyPER is a new method combining both sources. It learns from a dataset of tenk examples.\nKey method: HyPER",
+    "- Humans are valuable, but measuring which they liked is time-consuming.\n- HyPER means the model scores each reward, then combines human and AI feedback.\n- Humans pick which rewards they like, and the model scores them.\nKey method: HyPER"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.4861295223236084,
+   "rm_sft": 2.145465612411499
+  },
+  {
+   "key": "aggarwal2025l1",
+   "title": "L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning",
+   "sft": "- Reasoning models often generate long, uncontrolled chains of thought, which is hard to control.\n- LCPO is a simple reinforcement learning method that optimizes accuracy while keeping chain-of-thought lengths.\n- It trains language models to produce outputs that fit a user-defined length constraint.\nKey method: LCPO",
+   "new": "- Reasoning language models can be \"shorted\" to reduce test-time compute.\n- LCPO is a simple reinforcement learning method that learns to stay within a user-defined length.\n- It trains a model to produce answers with a target length, then trains it to score.\nKey method: LCPO",
+   "new_sampled": [
+    "- RL methods trained with LCPO can be demoled to reason for long chains of steps and extra compute.\n- This method learns to trade accuracy against the attached length constraint.\n- SRMs structures answers in short parts, comparing answers to standard reasoning.\nKey method: LCPO",
+    "- Reasoning models often improve power by taking longer tutor chains, which is hard to set.\n- LCPO lets a model run longer, so you can trade accuracy against XP.\n- It trains networks to meet a user-visible length in addition to accuracy.\nKey method: LCPO",
+    "- Reasoning language models don't self-know mid-problem, so they reason through many steps.\n- LCPO is a simple method that scores answers to the left on accuracy, right on cost.\n- With LCPO, we derive SRMs, which show similar reasoning patterns to full reasoning.\nKey method: LCPO",
+    "- Reasoning language models generally increase the amount of compute without changing human expectations.\n- LCPO scores a model only when it is at a preset length, changing how much to load.\n- Short analysis voiced by LCPO is just a partial view of the model.\nKey method: LCPO"
+   ],
+   "new_sampled_topk": [
+    "- Long chain-of-thought makes inference more efficient.\n- This method trains a model to perform well, but keeps the total reasoning length.\n- It learns to choose which parts of reasoning to compute in smaller, controlled steps.\nKey method: LCPO",
+    "- Language models can train to run longer, using more compute, for accuracy.\n- LCPO lets you control how long a model's reasoning is.\n- With LCPO, the model scores accuracy and sticks to the required length.\nKey method: LCPO",
+    "- Large language models can be asked to reason through longer chains of reasoning.\n- Past work tries to control the length, which is often inconsistent.\n- LCPO is a simple reinforcement learning method that learns to prioritize accuracy over run length.\nKey method: LCPO",
+    "- Researchers use a simple reinforcement learning method to control how long language models' reasoning chains are.\n- With LCPO, they train a model to run a test task, scoring its answer with a limit.\n- Even a short reasoning could help the model, so the method benefits both accuracy and efficiency.\nKey method: LCPO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 0.962566614151001,
+   "rm_sft": 4.125072002410889
+  },
+  {
+   "key": "zhang2025improving",
+   "title": "Improving LLM General Preference Alignment via Optimistic Online Mirror Descent",
+   "sft": "- Reinforcement learning from human feedback (RLHF) usually assumes a clear ground truth reward, which may not hold.\n- The authors study alignment under a two-player game, where the model learns from human judgments.\n- They use optimistic online mirror descent, improving the theoretical bound over prior methods.\nKey method: optimistic online mirror descent",
+   "new": "- Reinforcement learning from human feedback is a common way to align language models to human preferences.\n- Past methods assume a clear ground truth reward, which can be wrong.\n- This paper studies a two-player game, where humans score which of many answers.\nKey method: general preferences",
+   "new_sampled": [
+    "- Reinforcement learning from human feedback helps tune language models to human preferences.\n- Prior methods assume a known ground truth reward, which can be misleading.\n- Here, instead of a predefined reward, the model learns how well it's performing.\nKey method: GENERAL POBJECTIVES",
+    "- Reinforcement learning from human feedback comes to models using human preferences.\n- Existing methods assume a ground truth reward, which can be too restrictive.\n- Sliding light.\nKey method: optimistic online mirror descent",
+    "- Reinforcement learning from human feedback is a common way to align AI models to human preferences.\n- Existing methods assume a known ground truth reward, which can be wrong.\n- The paper abandons a fixed model and studies a two-player game for alignment.\nKey method: General preferences? Two-player game? A truncated Stable model.\nKey method: General preferences? Two-player game? A truncated Stable model.\nKey method: General preferences? Two-player game? A truncated Stable model.\nKey method: General preferences? Two-player game? A truncated Stable model.\nKey method: General preferences? Two-player game? A truncated Stable model.\nKey method: General preferences? Two-player game? A truncated Stable model.\nKey method: General preferences? Two-player game?",
+    "- Reinforcement learning from human feedback is a common way to tune language models.\n- Existing methods assume a known reference reward, which can be wrong.\n- We remove this fixed reward and study the two-player game.\nKey method: General alignment framework"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning from human feedback helps align language models to human preferences.\n- Existing methods assume a clear ground truth reward, which can be wrong.\n- Researchers drop the fixed reward and study a two-player game where humans guess the reward.\nKey method: general preferences (two-player game)",
+    "- Reinforcement learning from human feedback is a common way to align language models with human preferences.\n- Past methods assume a known ground truth reward, which isn't always available.\n- The authors studies alignment under general, abstract preferences, with optimistic online mirror descent.\nKey method: optimistic online mirror descent",
+    "- Reinforcement learning from human feedback is a common way to train language models to fit human preferences.\n- Existing methods assume there's a clear right answer, which can be unrealistic.\n- dropping the standard two-player game setup lets us test how well.\nKey method: general preferences framework",
+    "- Reinforcement learning from human feedback lets language models learn from human preferences.\n- Older methods assume a single reward, which can mislead.\n- This paper drops a separate reward, modeling general social choices in a game.\nKey method: general alignment (two-player game)"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.0941996574401855,
+   "rm_sft": 3.7385096549987793
+  },
+  {
+   "key": "qwen",
+   "title": "Qwen Technical Report",
+   "sft": "- Qwen is the first language model in a series.\n- It includes base models and chat models, some with reinforcement learning from human feedback.\n- It scores well on many tasks, including coding and math, and sometimes trails open models.\nKey method: Qwen",
+   "new": "- Qwen is the first large language model in a series.\n- It includes many models with different parameter counts, some trained with human feedback.\n- Chat models are often better at using tools and planning, with coding and math models.\nKey method: Qwen",
+   "new_sampled": [
+    "- Qwen is the first series of large language models with human-tuned chatbots.\n- Each model in this series focuses on math, physics, coding, and graphics.\n- Chat versions use ratings from human feedback, making them a strong alternative to larger models.\nKey method: Qwen",
+    "- This paper releases Qwen, the first large language model series, without human oversight.\n- Chat models were tuned to help solve specific tasks over human feedback.\n- They have outperied open models on complex tasks, including coding and math, though slightly fall behind.\nKey method: Qwen",
+    "- Qwen is the first big language model with human labeling.\n- It contains many models with different sizes, so many are released.\n- Two chat models are labeled; both are strong, though the first game is weaker.\nKey method: Qwen",
+    "- Qwen is a large language model series with distinct versions.\n- Chat models use human feedback, so they are often close in performance.\n- It includes coding and math models that run on the same hardware.\nKey method: Qwen"
+   ],
+   "new_sampled_topk": [
+    "- Qwen is the first installment of a large language model series.\n- It includes the base model and chat models with human alignment, so chat models are usually slightly weaker.\n- It developed specialized models on code and math, which improved over open models but fell behind proprietary ones.\nKey method: Qwen",
+    "- Qwen is the first big language model series with separate models, some human-aligned.\n- Chat models, like Code-Qwen and Math-Qwen, help reduce the gap to big open models.\n- Coding models run faster, outperforming open models over many tasks.\nKey method: Qwen",
+    "- Qwen is the first collection of language models in a series.\n- Base language models are superior across many downstream tasks.\n- Chat models, some using human feedback, are competitive, with fewer parameters.\nKey method: Qwen",
+    "- Qwen is the first entry in a large language model series with many model types.\n- Chat models are often tuned for reinforcement learning from human feedback, so they score well on chat.\n- They also have coding and math focus, reducing the gap to open models.\nKey method: Qwen"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.396359443664551,
+   "rm_sft": 3.1695823669433594
+  },
+  {
+   "key": "wang2024helpsteer2p",
+   "title": "HelpSteer2-Preference: Complementing Ratings with Preferences",
+   "sft": "- Reward models are a common way to train AI systems to follow tasks.\n- Two training methods were tested, with no clear advantage.\n- The authors released a dataset with human-written justifications to compare the two.\nKey method: Human-written justifications",
+   "new": "- Reward models help align a model to follow a task.\n- Existing public datasets have mismatched formats, so we released new preferences.\n- Comparing Bradley-Terry and Regression models on a fair test sets.\nKey method: Novel approach to combine Bradley-Terry and Regression reward modeling",
+   "new_sampled": [
+    "- Reward models help train models to be as close to human judgments as possible.\n- Past papers compare head-to-head between Bradley-Terry and Regression; both trained on damaged datasets.\n- Here, reward annotations (a style of training) are labeled on top of existing ratings.\nKey method: Preferences (original self-jacking)",
+    "- Reward models are a common way to match a model to an task.\n- Currently, those datasets use different formats, making matching unusable.\n- Now released, the joint dataset lets you test two reward models head-to-head.\nKey method: Combining Bradley-Terry and Regression rewards",
+    "- Reward models help keep AI models on track.\n- Two training paradigges exist; findings show neither is better.\n- Researchers released a dataset with hand-written justifications so users can match which types of ratings.\nKey method: Application of a novel approach to combine Bradley-Terry and Regression reward modeling",
+    "- Reward models help align machine models to human rules.\n- Two methods exist: Bradley-Terry and Regression.\n- Comparing pairs side by side reveals which performs better.\nKey method: combine models using a novel approach"
+   ],
+   "new_sampled_topk": [
+    "- Reward models help keep AI outputs in line with human intentions.\n- This paper releases additional \"preferences\" so other datasets can match the data better.\n- It tests head-to-head comparisons of Bradley-Terry versus Regression models, then builds a hybrid.\nKey method: novel combination of reward modeling",
+    "- Reward models help model to follow a task.\n- This paper releases a small set of answers with human explanations, so reward models can be used on one reward.\n- Regression models score rewards, which can help reduce risk.\nKey method: Novel approach to combine Bradley-Terry and Regression reward modeling",
+    "- Reward models help align models to a task.\n- Traditional training methods have mismatched formats, making comparison hard.\n- Here, they release \"preferred\" answers while keeping human-written justifications.\nKey method: Preferences New",
+    "- Reward models help keep AI models on a goal.\n- Past comparisons have found one approach better than the other.\n- Adding human-written justifications makes rewards easier to interpret.\nKey method: Novel approach to combine Bradley-Terry and Regression models"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.191442489624023,
+   "rm_sft": 2.748307466506958
+  },
+  {
+   "key": "parisi2022talm",
+   "title": "TALM: Tool Augmented Language Models",
+   "sft": "- Language models get better with more data, but struggle with ephemeral or private data.\n- This paper combines a text-only approach with non-differentiable tools, then iteratively improves.\n- The model learns from its own generated answers, then scores other answers.\nKey method: Tool Augmented Language Models",
+   "new": "- Transformer models get faster as they get bigger, but can't handle tasks with private data.\n- TALM combines a text-only approach with non-differentiable tools, then scores answers.\n- It learns from few tool demonstrations, then scores answers with a different model.\nKey method: TALM",
+   "new_sampled": [
+    "- Language models get faster as they have more options, but can be limited.\n- TALM lets a language model access external tools, breaking its scope.\n- The model learns from few example answers, then improves over many rounds.\nKey method: TALM",
+    "- Transformer models get better with size, but need access to ephemeral data.\n- TALM combines a text-only addition to boot students, then scores answers.\n- It trains on few example answers, then improves itself, with strong results on QA and math.\nKey method: TALM",
+    "- Transformer models are often armed with \"tools\" to reason beyond plain text.\n- Implementing these tools with a differentiable function is hard.\n- TALM builds a model on a few example answers, then learns more.\nKey method: TALM",
+    "- Transformer models get better as they scale, but struggle with sudden scale changes.\n- Tool augmented language models combines text only tuning plus prebuilt tools.\n- >5,000 linguists played with these tools, then trained models.\nKey method: TALM"
+   ],
+   "new_sampled_topk": [
+    "- Transformers get better with more compute, but struggle with fast requests.\n- Tool augmentation lets a model look at real, ephemeral data.\n- Iterally, a few tool answers build confidence so the model starts from there.\nKey method: TALM",
+    "- Transformer models get faster as they get larger, but can be limited.\n- Tool Augmented Language Models can run with fewer hardware resources.\n- The design keeps the model from losing its original behavior, improving accuracy.\nKey method: TALM",
+    "- Transformers are common in research, but struggle with ephemeral or private data.\n- This method combines a text-only setup with non-differentiable tools.\n- It learns from only a few real answers, then scores others.\nKey method: TALM",
+    "- Transformer models are common for answering and solving math problems.\n- Adding a tool separately, called \"Tool Augmented Language Models,\" works less well at large.\n- Self-play starts from a few examples, then trains to improve performance with one update.\nKey method: TALM"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 0.2906966209411621,
+   "rm_sft": 1.8585975170135498
+  },
+  {
+   "key": "kumar2024training",
+   "title": "Training Language Models to Self-Correct via Reinforcement Learning",
+   "sft": "- LLMs often struggle with self-correction, which is hard to train on.\n- Current methods use extra supervision, which is rarely helpful.\n- SCoRe trains on its own generated correction traces, then rewards only correct answers.\nKey method: SCoRe",
+   "new": "- Self-correction is a common feature in language models, but it's often ineffective.\n- Current methods train on a different distribution, which can mislead them.\n- SCoRe trains on the model's own generated correction traces, reducing the risk.\nKey method: SCoRe",
+   "new_sampled": [
+    "- Current training methods assume different starting points, which can mislead.\n- SCoRe builds trainings on tokens that other models generated, so the model trusts its history.\n- Relying on a better model trained on many tasks is risky.\nKey method: SCoRe",
+    "- Self-correction is a useful feature, but hard to train on.\n- Current methods reset the training, which fiddles with which answers the model isn't trained to reward.\n- SCoRe lets a model use its own correction, reducing the risk of collapse.\nKey method: SCoRe",
+    "- Self-correction is a nice goal in language models, but usually requires separate training.\n- Training under the model's personal generated editing raws keeps self-flagging self-made.\n- Current methods rely on many models or extra supervision, which can trap training.\nKey method: SCoRe",
+    "- Self-correction is a valuable feature in LLMs, but it's often neglected.\n- Current training methods can be wrong or collapsing, so they miss selfie-shot feedback.\n- SCoRe learns on a model's generated correction, reducing that mismatch.\nKey method: SCoRe"
+   ],
+   "new_sampled_topk": [
+    "- The paper trains large language models on self-made correction examples, so it doesn't need extra supervision.\n- Traditional training on offline data can be unstable, which this regularization stabilizes.\n- First stage: multi-turn RL; second: reward bonus to boost corrections without extra training.\nKey method: SCoRe",
+    "- Current training is limited to self-made data, which can be unreliable.\n- SCoRe builds on a model's own generated traces, then rewards only correct answers.\n- The regularization phase avoids collapse and trains it for better test performance.\nKey method: SCoRe",
+    "- LLMs self-check answers when wrong, but those checks are often limited.\n- SCoRe lets a model learn from its own answers, with only small rewards.\n- Early training on a base model helps keep the model's behavior close to the data.\nKey method: SCoRe",
+    "- Large language models can be tested on the very responses they generated in training, which can mislead them.\n- Current methods train in small, isolated batches, reducing their self-correction.\n- SCoRe runs training under the model's own distribution of correction traces, then learns to reward only correct predictions.\nKey method: SCoRe"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.4751243591308594,
+   "rm_sft": 2.1836893558502197
+  },
+  {
+   "key": "teamolmo2025olmo3",
+   "title": "Olmo 3",
+   "sft": "- Olmo 3 is a family of large language models, from small to very large, some up to 32B.\n- They are open, so anyone can download and use them.\n- They cover many tasks like long context, coding, and chatbots.\nKey method: Olmo 3",
+   "new": "- Olmo 3 is a family of large language models with many variants.\n- They are open, so anyone can download and use them.\n- They are often released in full, so the whole family is available.\nKey method: Olmo 3",
+   "new_sampled": [
+    "- Olmo 3 is a family of large language models, from short to very long, with over 300 million parameters.\n- Each model in the family answers or writes text, runs CLI commands, and supplies knowledge.\n- It prepots, learns and weights parameters, and trains the model at very slow, hyperglidden pace.\nKey method: Olmo 3",
+    "- Olmo 3 is a family of huge language models at similar scale, with several subsets with different strengths.\n- Olmo 3 is aimed at long context, coding, and answering with tools.\n- It includes all parts of its creation, so readers can look at any model.\nKey method: Olmo 3",
+    "- Olmo 3 is a family of big language models with huge weights.\n- Some models contain extra features that add \"olmo\" in their name.\n- A completed model could be released and distributed.\nKey method: Olmo 3",
+    "- Olmo 3 is an open-source family of 7B or 32B models in text mode.\n- Each model includes the whole construction history, so users can pick any time point.\n- Most models in the family answer chat, reason through code, and recall knowledge.\nKey method: Olmo 3"
+   ],
+   "new_sampled_topk": [
+    "- Olmo 3 is a family of big language models, with varying parameter counts.\n- Researchers released the whole family, so the models are freely available.\n- Olmo 3 Think 32B is the strongest fully-open model on the list.\nKey method: Olmo 3",
+    "- Olmo 3 is a family of models at different sizes.\n- They work together like tools in a game.\n- They include the entire model life, so anyone can test a model on it.\nKey method: Olmo 3",
+    "- Olmo 3 is a family of large language models at different sizes.\n- They are open, so users can combine any of them in one run.\n- With one run, you get the best models with the most context.\nKey method: Olmo 3",
+    "- Olmo 3 is a family of large language models with over three billion parameters.\n- They are fully open, so anyone can download and use them.\n- They include full model flows with all pre-existing outputs, with minimal dependencies.\nKey method: Olmo 3"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.1127970218658447,
+   "rm_sft": 3.201441526412964
+  },
+  {
+   "key": "li2023remax",
+   "title": "ReMax: A Simple, Effective, and Efficient Reinforcement Learning Method for Aligning Large Language Models",
+   "sft": "- Reinforcement learning is a common way to train chatbots, usually with PPO.\n- PPO is too complex for chatbots, causing many extra hyperparameters.\n- ReMax only needs one extra parameter, and works with larger models.\nKey method: ReMax",
+   "new": "- Reinforcement learning from human feedback is a common way to tune language models.\n- PPO is a common method, but it needs extra training.\n- ReMax skips the extra training step, using fewer hyperparameters.\nKey method: ReMax",
+   "new_sampled": [
+    "- Reinforcement learning from human feedback is a common way to align large language models.\n- In PPO, extra training brain is added, which is missing in ReMax.\n- ReMax only estimates rewards along one decision trial, saving memory.\nKey method: ReMax",
+    "- Reinforcement learning from human feedback is a common way to align language models, usually with PPO.\n- PPO avoids updating extra models, which is extremely costly on A800 GPUs.\n- ReMax designs a new variance reduction technique without extra training.\nKey method: ReMax",
+    "- Reinforcement learning from human feedback (RLHF) is a common way to help language models.\n- PPO is a popular method for training large language models, but it's overcomplicated.\n- ReMax skips training a new value model and scores moves on a weaker training.\nKey method: ReMax",
+    "- Reinforcement learning from human feedback helps fine-tune LCMs.\n- Standard methods need large, separate model training, which is impractical on A800.\n- ReMax skips extra training step and scores loss over many trials.\nKey method: ReMax"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning from human feedback is a common way to help language models.\n- PPO has many adjustable hyperparameters, which is much harder to find.\n- ReMax needs no extra training value model, saving GPU memory over PPO.\nKey method: ReMax",
+    "- Reinforcement learning from human feedback makes language models tuned on human, reducing the huge human-labeled training sets.\n- PPO is a common training method, but it adds extra parameters and heavy GPU memory.\n- ReMax lets the model train using only 3 RLHF rules, cutting training time.\nKey method: ReMax",
+    "- Reinforcement learning from human feedback is a common way to train language models to align.\n- PPO is a common model training method, but it requires an extra large model.\n- ReMax skips training on a large model, saving GPU memory.\nKey method: ReMax",
+    "- Reinforcement learning from human feedback is a common way to steer language models.\n- PPO usually adds extra memory, which is bad on a GPU.\n- ReMax lets the model predict which reward it gets, then updates.\nKey method: ReMax"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.3652467727661133,
+   "rm_sft": 2.9097719192504883
+  },
+  {
+   "key": "team2025kimi",
+   "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+   "sft": "- Language models are often trained only on a limited amount of data, which is a common limitation.\n- This paper trains a language model with reinforcement learning, using rewards to explore more data.\n- It builds a simple RL framework with long and short reasoning, matching or beating openAI o1.\nKey method: Kimi",
+   "new": "- Language model pretraining with next token prediction is limited to the amount of data.\n- Scaling reinforcement learning lets models learn to reward exploration, so training data can be expanded.\n- Kimi k1.5 is a model trained with RL, with extra training steps. It scores answers on math, coding, and science.\nKey method: Kimi k1.5",
+   "new_sampled": [
+    "- Language model pretraining has been a common training practice, but it works only up to a limited number of training data.\n- This paper pairs a language model with reinforcement training, so its training data builds up gradually.\n- Long (context) context and simpler reward signals help improve short tasks.\nKey method: Kimi k1.5",
+    "- Language model pretraining with next token prediction works best for short tasks.\n- Scaling reinforcement learning means doing training with rewards, so the model learns from lots of extra data.\n- Instead of the standard two-step to counting, the policy learns from rewards, with structures like long2short.\nKey method: kimi k1.5",
+    "- Language model pretraining is limited to small amounts of training data.\n-scaling reinforcement allows IBM AI inks + context to increase training.\n-Kimi k1.5 has been trained on the longest possible input lengths.\nKey method: Kimi k1.5",
+    "- LLM pretraining without rewards is limited to the total data.\n- Ronan models trained with observation guidance can run longer.\n- Adding a reward schedule can reduce the permissible training data.\nKey method: Kimi k1.5"
+   ],
+   "new_sampled_topk": [
+    "- Language model pretraining with reward signals trains smaller.\n- Larger models can be learned using a simpler approach, with a small extra layer.\n- Long-CoT method trains small models to reason through many steps in sequence.\nKey method: Kimi k1.5",
+    "- Language models run well with next token prediction, but need more data.\n- Training with rewards lets LLMs learn new data during training, so scaling computation.\n- Kimi k1.5 is a model with RL training. It includes long-to-short methods to speed reasoning.\nKey method: Kimi k1.5",
+    "- Language model pretraining is limited by training data, which can be constrained.\n- Reinforcement learning allows scaling training data with rewards.\n- Kimi k1.5 trains on the best answer, then rewards performance.\nKey method: Kimi k1.5",
+    "- Language model pretraining with next token prediction scales computation, but only trains on limited data.\n- Kimi k1.5 is a language model trained with reinforcement learning, covering four modalities.\n- Existing prior works used complex methods (like Monte Carlo); Kimi k1.5 relies only on reward signals.\nKey method: Kimi k1.5"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 0.5926116704940796,
+   "rm_sft": 1.446243405342102
+  },
+  {
+   "key": "mahan2024generative",
+   "title": "Generative Reward Models",
+   "sft": "- Reinforcement learning from human labels is hard to collect, which is often inconsistent.\n- This paper trains an LLM on its own reasoning traces, producing synthetic labels that match human judgments.\n- It beats zero-shot models on in-distribution tasks but trails zero-shot models on out-of-distribution ones.\nKey method: GenRM",
+   "new": "- Reinforcement learning from human feedback is a common way to train language models.\n- Human preferences are hard to collect, which is time-consuming.\n- RLAIF lets a model score other models' answers, then learns from them.\nKey method: GenRM",
+   "new_sampled": [
+    "- Reinforcement learning from human feedback trains a model to judge other models' outputs to humans.\n- Older methods needed large labeled data, which is harder to collect.\n- GenRM lets a model generate synthetic updates based on human comparisons.\nKey method: GenRM",
+    "- Reinforcement learning from human feedback is resource-intensive.\n- Human preferences are often missing, so using synthetic preferences is a workaround.\n- GenRM is a hybrid method that trains the model using self-made reasoning traces, then gets better.\nKey method: GenRM",
+    "- Reinforcement learning from human feedback is a common way to test AI, but it needs a huge human-approved list.\n- Self-made answers would be unrealistic, so synthetic labels are used.\n- Combining both methods lets the model learn from both rewards and human judgments.\nKey method: GenRM",
+    "- This paper creates training samples with human preferences, which is expensive.\n- Instead of human preferences, strong AI can generate its own, then compares the two.\n- The method trains an LLM on self-made answer pairs and finds which it sees better.\nKey method: GenRM"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning from human feedback is a common way to test AI models.\n- Human scores are hard to collect, which is a big data problem.\n- RLAIF lets an AI score answers from human-human comparisons.\nKey method: GenRM",
+    "- Reinforcement learning from human feedback trains a model to judge other models.\n- Here's GenRM, which scores answers from human preferences, then trains an LLM on its own human feedback.\n- With few labeled examples, it learns a behavior model that trains a model to judge answers.\nKey method: GenRM",
+    "- Reinforcement learning from human feedback is resource-intensive, and it needs a large human preference list.\n- RLAIF lets the model score other answers, then learns from those labels.\n- GenRM trains the model on its own reasoning, so synthetic labels track human judgments better.\nKey method: GenRM",
+    "- Reinforcement learning from human feedback is costly, which is hard to collect.\n- RLAIF means a model learns on its own preference labels, which might not match human judgments.\n- GenRM is a hybrid method that trains an LLM on self-made reasoning, then scores.\nKey method: GenRM"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 0.4379238188266754,
+   "rm_sft": 3.1204030513763428
+  },
+  {
+   "key": "panickssery2024llm",
+   "title": "LLM Evaluators Recognize and Favor Their Own Generations",
+   "sft": "- LLMs can be biased toward their own answers, leading to self-preference.\n- Self-recognition is a common feature; it doesn't mean the bias is intentional.\n- Fine-tuning reveals a linear correlation between self-recognition and self-preference bias.\nKey method: self-recognition",
+   "new": "- Self-evaluation with language models is useful for testing, scoring, and refining.\n- But the same model can score its own answers better than others.\n- Fine-tuning makes models recognize their own answers, reducing the bias.\nKey method: self-recognition capability",
+   "new_sampled": [
+    "- Large language models can be used for self-checking, testing on their own outputs.\n- Current self-evaluation methods work on a two-tiered basis.\n- It experiments, fine-tunes, and tweaks manual labels to separate answers by human bias.\nKey method: self-recognition capability",
+    "- Self-checking on its own works better than human checks.\n- Human tools like reward models should pick which answers better, not brain.\n- Self-recognition (self-awareness) correlates with who the model judges.\nKey method: self-recognition",
+    "- Self-checking on its own can make a model pick which other candidates it scores best.\n- Human humans are constantly testing whether scores are fair.\n- Doing fine-tuning should expect a consistent, interpretable result when standard errors run.\nKey method: self-recognition capability",
+    "- AI benchmarks, reward modeling, and self-checking are common uses of models to score others.\n- Self-recognition could make the model's bias on equal terms.\n- Training a model on its own answers will have a strong effect.\nKey method: self-recognition capability"
+   ],
+   "new_sampled_topk": [
+    "- Self-evaluation works well to score other AI systems, but creates a bias.\n- Self-preference means an AI scorer learns to give its own answer higher than others.\n- Can self-recognition cause a human to judge a model's own answer poorly?\nKey method: self-recognition capability",
+    "- Self-checking on its own is common, but often misjudged.\n- Self-recognition is a useful feature, but the bias could be overlooked.\n- Fine-tuning makes it more noticeable, and experiments show a positive correlation.\nKey method: self-recognition capability",
+    "- LLMs can be tested on their own, without human reviews.\n- Human comparisons, though, are unreliable and biased.\n- Fine-tuning lets LLMs realize its self-recognition, while human comparisons can help mitigate it.\nKey method: self-recognition capability",
+    "- AI models can test other models on their own, which helps detect biases.\n- Human annotations are less biased than human tests, so checking self ratings helps reduce bias.\n- Fine-tuning a model trains it to recognize that its self scores are biased.\nKey method: self-recognition capability"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.5911571979522705,
+   "rm_sft": 4.120704650878906
+  },
+  {
+   "key": "ross2011reduction",
+   "title": "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning",
+   "sft": "- Sequential prediction problems (like imitation learning) are hard because future observations depend on past predictions.\n- Prior work trained non-stationary or stochastic policies, which is often inefficient.\n- The authors propose a stationary deterministic policy that learns to predict future observations.\nKey method: stationary deterministic policy",
+   "new": "- Sequential prediction problems are common in robotics, autonomous driving, and robotics.\n- Traditional methods train a policy with a limited number of updates.\n- This new method trains a stationary deterministic policy, then learns from one reward.\nKey method: new iterative algorithm",
+   "new_sampled": [
+    "- Sequential prediction problems have a real-world impact. Here's a proposal for a stationary deterministic policy, trained without restarting.\n- It trains again, so each old controller remains active, unlike a typical online learning.\n- Older controllers being run risks missing updates.\nKey method: new iterative algorithm",
+    "- Sequential prediction is a common problem; future clues come from past predictions.\n- Regularized training trains a stationary policy, so shocks to a variant reduce prediction.\n- This fixed policy tracks its own trajectory, with a guarantee on average.\nKey method: iterative algorithm",
+    "- Sequential prediction problems have a common feature: future values depend only on past prediction.\n- Past predictions cannot be updated in small steps, which misjudges early train.\n- Older training, where multiple prediction labels were available, works better.\nKey method: new iterative algorithm trains a stationary deterministic policy.",
+    "- Sequential prediction problems skip the assumption of independent and identically distributed outcomes.\n- Existing methods train a stationary policy, which works only under a known future environment.\n- The new method trains a stationary deterministic policy that inherits a known future.\nKey method: new iterative algorithm"
+   ],
+   "new_sampled_topk": [
+    "- Sequential prediction problems have a history of predictions that changes over time, breaking a common assumption.\n- Traditional methods train on a new observation, which doesn't carry over to future steps.\n- This new method trains a stationary policy with a known trajectory, and learns per example.\nKey method: this new iterative algorithm",
+    "- Sequential prediction problems have a common feature: future observation changes the prediction.\n- Existing fixes use non-stationary or stochastic policies, which is unstable.\n- The new method trains a stationary deterministic policy with a simpler update.\nKey method: Iterative algorithm",
+    "- Sequential prediction problems have a time-dependent payoff table, which breaks common i.i.d. assumptions.\n- Previous methods train on a changing policy and need many iterations.\n- This new approach trains a stationary deterministic policy using only one training instance.\nKey method: a new iterative algorithm",
+    "- Sequential prediction problems ignore a typical assumption of independence.\n- Traditional methods train a policy in a stochastic setting, which is unstable.\n- The new method trains a stationary deterministic policy while observing a fixed task.\nKey method: new iterative algorithm"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": -0.05534623563289642,
+   "rm_sft": 3.4430997371673584
+  },
+  {
+   "key": "sun2023principledriven",
+   "title": "Principle-Driven Self-Alignment of Language Models from Scratch with Minimal Human Supervision",
+   "sft": "- AI assistants often need human-written examples, which is hard to collect.\n- SELF-ALIGN lets a model reason through its own answers, guided only by a few principles.\n- It scores answers, keeps the top ones, and produces a chatbot with fewer lines.\nKey method: SELF-ALIGN",
+   "new": "- AI assistants usually learn from human feedback, which is costly and unreliable.\n- SELF-ALIGN lets a model reason through many answers, then fine-tunes it.\n- It needs only a small set of human-written principles, without human examples.\nKey method: SELF-ALIGN",
+   "new_sampled": [
+    "- AI-assistance agents like ChatGPT avoid human human labels, which is risky and biased.\n- SELF-ALIGN has an LLM create generic responses, then adjust them with human examples.\n- Fewer human-written rules, leading to more realistic answers with better quality.\nKey method: SELF-ALIGN",
+    "- AI-assistance agents depend only when given human written answers, which is often expensive to collect.\n- SELF-ALIGN lets a model reason, propose answers, then get feedback from people.\n- These feedback pairs train the model to follow human standards, with minimal human labels.\nKey method: SELF-ALIGN",
+    "- AI gimmicks often learn from many outputs, which can mislead them.\n- Human annotations are readily available only a small subset, which is unreliable.\n- Self-ALIGN lets a model play the whole problem, with few human \"direct\" answers.\nKey method: SELF-ALIGN",
+    "- AI assistants are often tuned with human feedback, which is unreliable and risky.\n- SELF-ALIGN lets the language model score answers, and small hand-written rules are replaced.\n- In pairs, it scores and then edits responses, fine-tuning the model on the best.\nKey method: SELF-ALIGN"
+   ],
+   "new_sampled_topk": [
+    "- AI assistants like ChatGPT depend on human labels, which is costly.\n- Tiny human-written answers can guide the model to behavior.\n- Self-ALIGN lets a model learn from few human-written answers without human supervision.\nKey method: SELF-ALIGN",
+    "- AI assistants usually fine-tune a model with human feedback, which is time-consuming.\n- Self-ALIGN lets a model use fewer human-written rules and then fine-tune the model.\n- It scores answers, keeps them helpful, makes ethical, and reliable.\nKey method: SELF-ALIGN",
+    "- AI-assistant agents are often fine-tuned on few human labels, which can be unreliable and inconsistent.\n- SELF-ALIGN lets a model reason through many possible answers, then scores which it best answers.\n- It receives little human written rules, and gets tuned to generate the best answers.\nKey method: SELF-ALIGN",
+    "- AI assistants are often tuned to reward the human chosen answer.\n- SELF-ALIGN lets the model respond to its own checks, with less human training.\n- It outputs the best of many answers, improving accuracy and reducing the human checks.\nKey method: SELF-ALIGN"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.477509021759033,
+   "rm_sft": 1.7571256160736084
+  },
+  {
+   "key": "wen2024rethinking",
+   "title": "Rethinking Reward Model Evaluation: Are We Barking up the Wrong Tree?",
+   "sft": "- Language models are often tuned to reward models, which score answers to human preferences.\n- Here, researchers study how much reward model accuracy predicts final policy performance.\n- Accuracy alone doesn't capture overoptimization, so other metrics are needed.\nKey method: Regressional Goodhart effect",
+   "new": "- Reward models score language models on human preferences, but judging them on their own is unreliable.\n- Accuracy measures how close a model's prediction is to a human preference.\n- Different reward models can be judged on the same accuracy, with different effects.\nKey method: Regressional Goodhart effect",
+   "new_sampled": [
+    "- Reward Models align language models to human preferences.\n- Testing RMs on a separate validation set is common, with many predators relying on accuracy.\n- Higher accuracy doesn't always mean better policy performance in this work.\nKey method: Rewards Model accuracy",
+    "- Reward models score models' behavior.\n- Judging how well they fit human preferences (validation set) is unstable.\n- Experimental results show that same accuracy gives different predictions on a closed loop.\nKey method: Regressional goodhart effect",
+    "- Reward Models (RM) help line language models to human preferences.\n- Traditional checks measure predicted score versus a separate human preference set.\n- Different measures (accuracy, crowl) should be checked separately.\nKey method: Regressional goodhart effect",
+    "- Reward models are a common way to test language models with human preferences.\n- Currently, those scores are judged only against a separate human-checked validation set, which can mislead.\n- This paper studies the gap between which rewards track on the real policy, not only accuracy.\nKey method: RMs"
+   ],
+   "new_sampled_topk": [
+    "- Language models is a common way to score answers from human preferences.\n- Critics say accuracy tracks how close a model's policy is, but the relationship is weak.\n- Comparing two RM answers with similar accuracy can lead to different results.\nKey method: Regressional Goodhart effect",
+    "- Language models are used to reward, aligning them to human preferences.\n- Traditionally, judging RM quality against a separate validation set is unreliable.\n- This paper studies how much well-rounded language models would gain by updating the reward.\nKey method: Regressional goodhart effect",
+    "- Language models are a common way to test and fine-tune human preferences.\n- Traditional checks against a validation set can mislead them.\n- Changing how you measure how well a RM is (accuracy vs) downstream policy, has a big effect.\nKey method: Reformulating the measure",
+    "- Reward models score language models on human preferences, which is hard to test.\n- Checking performance on a separate test set can mislead them.\n- This paper studies a simple synthetic experiment to see how much accuracy means.\nKey method: Regressive Goodhart effect"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 0.9889642596244812,
+   "rm_sft": 1.3029252290725708
+  },
+  {
+   "key": "chen2024more",
+   "title": "Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems",
+   "sft": "- Language models can be run repeatedly, and the results averaged.\n- This paper studies two simple voting systems: Vote and Filter-Vote.\n- Their performance first rises, then falls as the number of calls increases.\nKey method: Vote",
+   "new": "- Language models often answer multiple questions, so combining answers is a common design.\n- Filter-Vote keeps the best of several answers, with a majority vote.\n- Adding more calls makes the system better on easy questions, worse on hard ones.\nKey method: Filter-Vote",
+   "new_sampled": [
+    "- Modern AI papers often combine answers from several language models, averaging them.\n- This paper studies Compound Reasoning, which takes several CH best answers, scores an output, then votes \"best\".\n- With more calls, the eventual best answer has no impact.\nKey method: Compound Inference System",
+    "- Compound systems combine multiple LM answers and alter the aggregation.\n- Vote and Filter-Vote aggregate averages of several responses, skipping the hardest ones.\n- Adding more calls shouldn't harm the system's behavior over many tasks.\nKey method: Compound inference system",
+    "- Language models could be asked repeatedly, with a big player giving a majority.\n- Governance: Keep the answer vote small, charge the model to spend more time, check its answer.\n- Complex language tasks respond differently; mixing many calls helps on one task, hurts on others.\nKey method: Vote-and-Filter-Vote",
+    "- Compound systems: The paper studies how many language models tape up answers.\n- Filter-Vote: Only keeps the best choice, averaging across several requests.\n- Vote system: Keeps the best, then assigns ratios to others.\nKey method: Compound inference system"
+   ],
+   "new_sampled_topk": [
+    "- Language models can often be asked to answer multiple times, collecting more answers.\n- This paper studies a compound system that votes (or scores) answers from multiple calls.\n- Adding more calls can first increase, then decrease the overall response.\nKey method: Compound inference system",
+    "- Language models often answer a task with a majority vote, which can mislead it.\n- Voting is unstable, so adding extra calls makes the system's choice less stable.\n- With more calls, the system studies more tasks, reducing the impact of a bad challenge.\nKey method: Compound inference system",
+    "- Language models can be asked many times, and then voted.\n- Traditional compound models keep only a few predictions, losing accuracy.\n- Here, each model scores answers, then votes a majority, with small corrections.\nKey method: Filter-Vote",
+    "- Language models can be asked to answer questions repeatedly, then vote on a majority.\n- Filter-Vote keeps only the best answers, without checks.\n- Adding more calls works only so much, with a scaling model developed.\nKey method: Compound inference system"
+   ],
+   "judge": [
+    "A",
+    "B"
+   ],
+   "rm_new": 1.7794716358184814,
+   "rm_sft": 2.9703922271728516
+  },
+  {
+   "key": "lyu2025exploring",
+   "title": "Exploring the Limit of Outcome Reward for Learning Mathematical Reasoning",
+   "sft": "- Researchers aim to reason through math problems using only binary outcomes.\n- Existing methods (RL, long chain of thought) struggle with missing rewards.\n- This paper proposes OREAL, which samples many correct answers, then rewards only the best.\nKey method: OREAL",
+   "new": "- Reasoning is a common part of intelligence, but its full details are missing.\n- OREAL is a new framework for training a model to reason through many rewards.\n- It samples from a limited number of rewards, then learns from the best.\nKey method: OREAL",
+   "new_sampled": [
+    "- Researchers have recently built o-series models on OpenAI's NLP lab for speed and reference, with post-fun running on average.\n- Full method details are missing; for now we use ringlearn+lm61, which often lets the model fluency.\n- OREAL proposes a clean way to log which tokens are useful, without reward signals.\nKey method: OREAL",
+    "- Two companies are working to imitate OpenAI models.\n- Reward graphs are missing, so pairs of positive and negative samples.\n- Why reward objects? because offsets don't maintain the gradient across reward hills.\nKey method: OREAL",
+    "- Modern AI companies are good at solving math problems, but numbers are harder.\n- Here's a new framework to score answers with fewer rewards, using simulated negatives.\n- It learns from many trajectories, then calculates how close it is to the best.\nKey method: OREAL",
+    "- OREAL is a new framework designed to improve reasoning with fewer meta-reward classes.\n- Instead of many rewards, it scores only how well a model predicts an outcome.\n- It samples repeatedly, preserving final phase scores, so training tracks the whole learning.\nKey method: OREAL"
+   ],
+   "new_sampled_topk": [
+    "- Current AI models have improved fast but often rely only a partial view.\n- OREAL lets a model learn from many rewarded outcomes, so rewards that missed earlier are not lost.\n- Sampling tokens at a glance helps catch the hardest reasoning steps.\nKey method: OREAL",
+    "- Researches how well people reason, especially with math.\n- Only rewards for positive outcomes are accessible, which works with long chains of thought.\n- A new framework checks which tasks are important, even with partial answers.\nKey method: OREAL",
+    "- Current AI papers have often trained models to a certain score, missing the best possible result.\n- OREAL treats reasoning as a reward signal, so early stages matter less.\n- A token-level reward model helps reduce reward gaps on one reward, saving training time.\nKey method: OREAL",
+    "- Reasoning problems, like math, are a common type of research.\n- Only binary rewards are easy to obtain, which can mislead the learning.\n- Instead of per-token rewards, the model learns which extra steps matter.\nKey method: OREAL"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.0645108222961426,
+   "rm_sft": 1.5086889266967773
+  },
+  {
+   "key": "khatri2025art",
+   "title": "The Art of Scaling Reinforcement Learning Compute for LLMs",
+   "sft": "- RL is a common way to train large language models, but there's no clear way to measure how much it's improving.\n- Researchers built a big study to predict how much compute is needed to improve RL.\n- It finds that many tweaks only change how much compute is used, not the asymptote.\nKey method: ScaleRL",
+   "new": "- Reinforcement learning is a common way to train large language models, with no clear way to test improvements.\n- This paper studies many RL training runs, then finds which changes affect the asymptote.\n- Stable recipes follow a predictable scaling, so scaling up is easier.\nKey method: ScaleRL",
+   "new_sampled": [
+    "- Reinforcement learning is central to training language models, but no single \"best\" choice is available.\n- Testing many algorithms separately is impractical, so researchers studied scalability.\n- Tiny runs predict the outcome. Scaling it up can refine predictions.\nKey method: ScaleRL",
+    "- Reinforcement learning is a common way to train AI models, with no standardized way to test changes soon.\n- Existing checks assume you fixed the system but are often wrong.\n- This paper tests how much long run the training (400,000 GPU-hours) shifts the asymptote.\nKey method: ScaleRL",
+    "- Reinforcement learning is a common way to train large language models at once.\n- Tiny runs help test which changes affect scaling; massive budgets can mislead.\n- Researchers built a framework to test the best builds through many teams.\nKey method: ScaleRL",
+    "- Reinforcement learning is how we train LLMs, with many methods change the test set later in training.\n- Tiny runs track how much CPU time a model spends.\n- Changing details doesn't shift the asymptote; only a known change does.\nKey method: ScaleRL"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning is a common way to train large language models, with limited comparisons.\n- Existing research finds little impact on overall training, beyond details like normalization.\n- Stable recipes run more predictably, and ScaleRL estimates how well it tracks reality.\nKey method: ScaleRL",
+    "- Reinforcement learning is a common way to train large language models, with little standardized ways to test.\n- Adding extra compute doesn't always move the model's prediction schedule.\n- Stable recipes track progress predictably, while unstable ones don't shift the curve.\nKey method: ScaleRL",
+    "- Reinforcement learning is a common way to train large language models, with no standard way to test algorithm improvements.\n- Researchers built a large-scale study of RL training and predicted how much longer it takes to run.\n- Tiny adjustments usually don't change the asymptote, leaving which recipes?\nKey method: ScaleRL",
+    "- Reinforcement learning is a common way to train large language models, with no consistent way to predict.\n- Changing a small setting doesn't change the asymptote, but affects compute.\n- Predicting which changes are less influential helps create a test plan.\nKey method: ScaleRL"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.615016222000122,
+   "rm_sft": 2.7369542121887207
+  },
+  {
+   "key": "wu2021recursively",
+   "title": "Recursively Summarizing Books with Human Feedback",
+   "sft": "- Researchers build a book summary from human-written notes.\n- Human graders score answers, and a model learns to predict which they are correct.\n- A model is then tuned to generate summaries that score high on human graders.\nKey method: behavioral cloning",
+   "new": "- A major challenge is training models to run long, slow tasks.\n- Human labels are scarce, so we train models on many answers, then fine-tune them.\n- The model first answers small parts, then scores answers to a whole book.\nKey method: recursive task decomposition",
+   "new_sampled": [
+    "- A big challenge is training huge models on a slow task.\n- Human labers help guide through small parts, so humans can review answers quickly.\n- The model scores its answers, learns better, then revises them step by step.\nKey method: recursive task decomposition",
+    "- A book with many stories is hard to score on human.\n- Humans learn from many answers, giving them higher job safety.\n- Gordon models trained on small subtasks compile answers to whole books.\nKey method: recursive task decomposition",
+    "- A major challenge is training models on many examples, which is slow.\n- This method learns from human judgments, recording few answers from neglectaires.\n- It recursively decomposes the whole task into smaller, then others, then larger.\nKey method: recursive task decomposition",
+    "- Living models grasp that whole stories are hard, so it uses smaller, safer training parts.\n- Human pairs the models, checking answers before their review process.\n- Each trainer changes the neural network to reward summaries it did better.\nKey method: recursive task decomposition"
+   ],
+   "new_sampled_topk": [
+    "- This paper builds a large collection of human summaries of fiction.\n- It learns from human feedback, so people can score answers to big, hard tasks.\n- It scores answers recursively, giving feedback on long stories step by step.\nKey method: recursive task decomposition",
+    "- Computer scientists use a common way to speed up long runs of training.\n- The method scores answers from many human comparisons, then fine-tunes GPT-3 to answer.\n- When asked a question, it summarizes the book or script with higher accuracy than humans.\nKey method: recursive task decomposition",
+    "- AI systems can be trained to run very slow or tedious tasks.\n- Human judgments of answers are missing, so we combine human reviews.\n- Tiny subgoals first, then score them with humans, then get larger summaries.\nKey method: recursive task decomposition",
+    "- A huge problem with training big models is time. Humans can only score tiny parts of work.\n- This method scores answers from human pairs, then trains GPT-3 to predict which answers humans chose.\n- Each model receives many outputs, learns what better, and then produces a whole book.\nKey method: recursive task decomposition"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.193067789077759,
+   "rm_sft": -1.458855152130127
+  },
+  {
+   "key": "dai2023safe",
+   "title": "Safe RLHF: Safe Reinforcement Learning from Human Feedback",
+   "sft": "- Large language models are often trained to be helpful, which can mislead human workers.\n- Human raters can be confused about whether a model is helpful or harmful.\n- Safe RLHF separates reward (helpfulness) from cost (harmlessness) so raters don't need separate models.\nKey method: Safe RLHF",
+   "new": "- AI systems must balance speed with safety, which is hard to train.\n- Safe RLHF separates reward and cost, so human preferences don't confuse crowdworkers.\n- It learns from human feedback, then tunes the model to meet safety goals.\nKey method: Safe RLHF",
+   "new_sampled": [
+    "- AI models need balancing, which is risky.\n- Safe RLHF lets human preferences split between reward and cost.\n- It learns separately, so costs like harmlessness reduce risky responses.\nKey method: Safe RLHF",
+    "- AI models are often trained on many answers, which can mislead control teams.\n- Here, human feedback rewards a huge increase in harmlessness, reducing the chance of harm.\n- Large language models usually reward only helpful tools, which is unstable.\nKey method: Safe RLHF",
+    "- LLMs are often tuned in trade-offs, which is hard to judge.\n- Skip humans to reward and cost would be confusing.\n- Safe RLHF separates the two goals so people can score winners on a scale.\nKey method: Safe RLHF",
+    "- Language models pose a challenge: helpful and dangerous. Training requires separate scores.\n- Safe RLHF lets humans score which bets are safer, and learns them group.\n- It separates reward and cost, allowing learning on a sliding scale.\nKey method: Safe RLHF"
+   ],
+   "new_sampled_topk": [
+    "- Large language models are a common way to reduce the gap between human judgments and AI.\n- Human preferences are often unclear to crowdsawed reviewers, causing confusion.\n- Safe RLHF separates the reward (helpful) from the cost (safe) per reward.\nKey method: Safe RLHF",
+    "- Large language models are a common way to train AI, with the main tension between speed and safety.\n- Traditional training forces hard measures, which can mislead crowdworkers.\n- Safe RLHF separates rewards on how helpful a reward signal is.\nKey method: Safe RLHF",
+    "- AI systems are often tuned on a compromise, and people might be confused.\n- Safe RLHF separates rewards and costs, so humans don't need a separate group.\n- It trains the model to maximize reward while staying within a defined budget.\nKey method: Safe RLHF",
+    "- AI models have improved, making human comparisons of responses harder.\n- Human workers are often confused about balancing rewards for help vs. harms.\n- Safe RLHF scores answers on both measures separately, so crowdskillers aren't confused.\nKey method: Safe RLHF"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 4.374900817871094,
+   "rm_sft": 3.6234209537506104
+  },
+  {
+   "key": "evalplus",
+   "title": "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation",
+   "sft": "- Researchers use coding tests to judge whether generated code is correct.\n- Prior tests were limited in quantity and quality, which misleads rankings.\n- EvalPlus adds many more tests, so rankings reflect true performance better.\nKey method: HumanEval",
+   "new": "- LLMs can be tested on their own, but past checks are limited.\n- HumanEval is a common benchmark for judging code, with many wrong answers.\n- HumanEval+ adds extra test cases, so it tests more of the same.\nKey method: EvalPlus",
+   "new_sampled": [
+    "- Existing benchmarks can be limited in quantity and quality, making judgments of code correctness harder.\n- 20+ code synthesis experiments were created in training, which helps test the models on their own.\n- EvalPlus is a framework used to test whether the model\u2019s generated code is right.\nKey method: EvalPlus",
+    "- Playground verification is a common way to check code generated by AI.\n- Eigen reprints HumanEval, adding many more tests so scores for more of the top models run.\n- Without \u0442\u0435\u0445 too tall of building tax nodes.\nKey method: EvalPlus",
+    "- This study tests whether code generated by AI is actually correct.\n- It creates many extra test cases, which helps guard against typos.\n- Paper presents HumanEval+ a new benchmark with much larger testing sets.\nKey method: EvalPlus",
+    "- Code synthesis means creating code with one idea.\n- Prior judging leans on small, representative tests.\n- HumanEval+ tests most incorrect code, so it catches fixes that old tests missed.\nKey method: EvalPlus"
+   ],
+   "new_sampled_topk": [
+    "- LLMs are often tested on only a small, limited set of codes.\n- Human benchmarks can be biased, so building many extra tests helps.\n- This framework adds many wrong test cases to compare AI answers to humans.\nKey method: EvalPlus",
+    "- The paper proposes a framework to test which code that LLM-generated, not human-written.\n- HumanEval was missing a lot, so new cases are added automatically.\n- It scores answers on 26 popular LLMs, with much improvement over past checks.\nKey method: EvalPlus",
+    "- Language models are often tested on small, limited sets of code.\n- Human benchmarks are unreliable, with many wrong answers.\n- HumanEval++ uses many more test cases, so it flags the most common wrong code.\nKey method: EvalPlus",
+    "- Program synthesis builds code without human-written test cases.\n- HumanEval was a common benchmark to test correctness, but it is limited.\n- EvalPlus adds many new random tests to rigorously test generated code.\nKey method: EvalPlus"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.450049638748169,
+   "rm_sft": 2.0466041564941406
+  },
+  {
+   "key": "fu2025areal",
+   "title": "AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning",
+   "sft": "- Reinforcement learning is a common way to train large language models, usually in parallel.\n- Older methods wait in line, which is slow; this paper separates generation from training.\n- Rollout workers generate new outputs while training workers update the model.\nKey method: AReaL",
+   "new": "- Reinforcement learning is a common way to train large language models, usually in lockstep.\n- AReaL separates generation from training, so rollout workers run on their own.\n- Training workers update the model only when a batch of data arrives.\nKey method: AReaL",
+   "new_sampled": [
+    "- Reinforcement learning is a common way to train models with large GPUs, but it can be slow.\n- Past configs schedule senior workers, leaving a gap.\n- This paper runs a model in parallel, so only the most recent outputs are used.\nKey method: AReaL",
+    "- Reinforcement learning is a common way to train large language models, usually with sequential training.\n- Existing synchronous implementations miss which (or how long) each model generated.\n- AReaL separates tasks so new outputs arrive ahead of old training data.\nKey method: AReaL",
+    "- Reinforcement learning is a common way to train LLMs, which can be unstable.\n- Previous setups wait on many tokens, so the model never experiences a training batch.\n- AReaL designs a flat round protocol in place of synchronous training, so rollout and training run in parallel.\nKey method: AReaL",
+    "- Reinforcement learning is a common way to train large language models for reasoning.\n- Past methods wait on the same model, which is slower.\n- AReaL processes a model's reasoning trace, then scores new predictions.\nSummary: AReaL schedules rollouts and updates in lockstep, cutting training latency.\nKey method: AReaL"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning is a common way to train language models, usually with a batch design.\n- Here, rollout workers generate answers, while training workers score and update.\n- Older training samples can lag on, which is a known trade-off in such systems.\nKey method: AReaL",
+    "- Reinforcement learning is a common way to train large language models for reasoning.\n- Past methods have to wait, which is bad for GPU utilization.\n- AReaL keeps rollout and training separate, so new outputs arrive faster.\nKey method: AReaL",
+    "- Reinforcement learning is a common way to train language models with large GPUs.\n- Prior methods schedule training and rollout in lockstep, which wastes GPU.\n- AReaL separates the model from training, so rollout runs on its own.\nKey method: AReaL",
+    "- Reinforcement learning is a common way to train large language models, but old synchronous designs miss out on training.\n- AReaL separates generation from training, so workers don't wait on the slow longest output.\n- It trains with the best recent data, using a faster sampler, and studies improves final accuracy with a small overhead.\nKey method: AReaL"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.731356620788574,
+   "rm_sft": 3.7175426483154297
+  },
+  {
+   "key": "liu2024acemath",
+   "title": "AceMath: Advancing Frontier Math Reasoning with Post-Training and Reward Modeling",
+   "sft": "- AceMath is a suite of math models that score answers to math problems.\n- It scores answers, not only the correct ones, so it helps find the best solution.\n- It scores answers, not only the correct ones, so it helps find the best solution.\nKey method: AceMath",
+   "new": "- AceMath is a collection of math models with strong reward models.\n- Reward models score answers to math problems, helping find the best ones.\n- Training the model on a curated set of math problems trains it to perform better.\nKey method: AceMath",
+   "new_sampled": [
+    "- AceMath is a collection of math models labeled from early college to advanced terminal.\n- Reward models score the next response, so AceMath picks which yesful model.\n- Experts built a huge benchmark to test reward models across many math problems.\nKey method: AceMath",
+    "- AceMath is a company that builds frontier math models and rewards.\n- Each reward model scores generated answers to math problems.\n- It tests a model with one reward model, then selects the best.",
+    "- AceMath is a collection of math problems with strong reward models.\n- It trains a model on many math problems, then scores and learns a reward model.\n- The resulting model beats expert models on MMLU, QWEN benchmarks, and video challenges.\nKey method: AceMath",
+    "- AceMath is a collection of math models with stronger reward models.\n- Existing reward models are often tested on a limited number of problems.\n- Here, a benchmark tests whether reward models get the right rewards.\nKey method: AceMath"
+   ],
+   "new_sampled_topk": [
+    "- AceMath is a toolbox of math problems with high reward models.\n- It scores other models on a math puzzle grid, not just the model.\n- It beats Qwen2.5-Math-72B-Instruct, GPT-4o, and Claude-3.5 Sonnet.\nKey method: AceMath",
+    "- AceMath is a free collection of math models with good rewards.\n- Reward models test whether answers are correct, so they help train the models.\n- Building AceMath-RewardBench lets you test reward models on a benchmark.\nKey method: AceMath",
+    "- AceMath is a collection of math models with separate reward models.\n- Reward models score answers to math challenges, not final answers.\n- The combination outperforms Qwen2.5-Math-72B-Instruct, GPT-4o, and Claude-3.5 Sonnet.\nKey method: AceMath",
+    "- AceMath is a toolkit of math models with strong reward signals.\n- It tests whether generated answers to math problems.\n- With carefully curated prompts, it compares answers in order.\nKey method: AceMath"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 1.8250857591629028,
+   "rm_sft": -0.13726583123207092
+  },
+  {
+   "key": "arora-etal-2022-exposure",
+   "title": "Why Exposure Bias Matters: An Imitation Learning Perspective of Error Accumulation in Language Generation",
+   "sft": "- Language models are often criticized for producing repetitive, incoherent answers.\n- The authors argue this is due to a mismatch between what models are trained on and what they generate.\n- They find that exposure bias\u2014where a model learns from its own mistakes\u2014leads to poor generation quality.\nKey method: exposure bias",
+   "new": "- Language models are often unstable, with repeated outputs, incoherent answers, and hallucinations.\n- Researchers hypothesized that this instability is caused by a mismatch between training and generation.\n- This paper studies exposure bias, which means the model learns from many outputs, then generates a new one.\nKey method: exposure bias",
+   "new_sampled": [
+    "- Current language models are often unstable, with frequent reuses, incoherence, and hallucinations.\n- Researchers suspect that these defects affect which training settings a model learns.\n- This paper studies exposure bias, the accepting of a bad training label.\nKey method: exposure bias",
+    "- Language models are often inconsistent, repetitive, and hallucitious.\n- Past training and scheduling are mismatched, causing a >1,000 error trap.\n- Mentioning this mismatch is frequent, but none have grasped how exposure bias works.\nKey method: exposure bias",
+    "- Language models are common enough that many reviewers assume they lack error.\n- Researchers found that adding more data during training lets the model pick up, skipping the final generation.\n- This paper studies exposure bias, the extra learning stored during processing before step 1.\nKey method: exposure bias",
+    "- Current language models are often unstable, leading to frequent repeats, incoherent answers, and hallucinations.\n- Researchers propose that this instability comes from a mismatch between training and generation (exposure bias).\n- Imital experimentation shows that oders who trained on few sources build a bad habit.\nKey method: exposure bias"
+   ],
+   "new_sampled_topk": [
+    "- Language models are often poor in the first run.\n- Adding more practice reduces these bad starts.\n- The idea of exposure bias (which is a small error) is overlooked.\nKey method: exposure bias",
+    "- Language models are often broken on repeated tasks.\n- Exposure bias means language models are trained on many tasks, so one task hurts them.\n- Perplexity tracks generation, so exposure bias makes it worse.\nKey method: exposure bias",
+    "- Current language models have many pitfalls: repetition, incoherence, and hallucinations.\n- An often repeated hypothesis blames that the mismatch between training and generation.\n- Here, we analyze exposure bias from an imitation learning perspective.\nKey method: exposure bias",
+    "- Language models are often unstable, with bad or wrong answers.\n- Exposure bias is a common problem in exposure bias.\n- The authors showed that this instability tracks the learning schedule, not perplexity.\nKey method: exposure bias"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.3718116283416748,
+   "rm_sft": 2.7185378074645996
+  },
+  {
+   "key": "lambert2024t",
+   "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+   "sft": "- Language model post-training is a common way to improve models.\n- Here, researchers build a family of models on top of Llama 3.1.\n- The models have different training methods, like supervised finetuning, DPO, and RLVR.\nKey method: Reinforcement Learning with Verifiable Rewards",
+   "new": "- Language model post-training is a common way to improve models.\n- Open models are harder to test, so Tulu 3 is a family of open models with full source.\n- Training methods like DPO and RLVR are open, so anyone can reproduce the results.\nKey method: Tulu 3",
+   "new_sampled": [
+    "- Language models post-training is a common way to improve them, but open recipes are out of step.\n- Tulu 3 is a family of open models extended with extra task challenges.\n- Its training methods span supervised, model prompts, and reinforcement learning with full rewards.\nKey method: Tulu 3",
+    "- Open models can be refined on their own, so team members access the full recipe on their own.\n- Traditional recipes hide complex training methods behind a single model.\n- Tulu 3 is a public model family with independent datasets and codes, so others can reproduce it.\nKey method: Tulu 3",
+    "- Language model post-training refines a model back to its original state.\n- Past training data, which is the least transparent, often moves to the running device.\n- Reinforcement learning with verifiable rewards scores answers with a video clip of a robot.\nKey method: Tulu 3",
+    "- Language model post-training is a common way to improve other models.\n- The authors released Tulu 3, a family of open models with many tasks.\n- They released the complete recipes, including data and code, so anyone can reproduce.\nKey method: Tulu 3"
+   ],
+   "new_sampled_topk": [
+    "- Language model post-training keeps other models' strengths on its own.\n- Existing open methods are inconsistent, so Tulu 3 combines several training methods.\n- Reinforcement learning with a verifiable reward can make human judgments to reduce human-labeled answers.\nKey method: Tulu 3",
+    "- Language model post-training is a common way to fine-tune them.\n- Open Tulu 3 models have fewer proprietary recipes, leaving the training data.\n- Reinforcement learning with a clear reward function trains models without data.\nKey method: Tulu 3",
+    "- Language model post-training is a common way to make language models better.\n- Here are three methods.\n- These methods use the model's own feedback, not human ratings.\nKey method: RLVR",
+    "- Language model post-training is a common way to get better.\n- Past open recipes for applying these methods are limited.\n- Tulu 3 is a family of open models with separate data, code, and recipes.\nKey method: Tulu 3"
+   ],
+   "judge": [
+    "A",
+    "B"
+   ],
+   "rm_new": 2.927311658859253,
+   "rm_sft": 1.1523327827453613
+  },
+  {
+   "key": "VinePPO",
+   "title": "VinePPO: Refining Credit Assignment in RL Training of LLMs",
+   "sft": "- LLMs are often finetuned on tasks that require several steps before a reward.\n- Past work used value networks, which are a common reinforcement learning method.\n- VinePPO lets language models score other steps, so the model learns to trust the most reliable ones.\nKey method: VinePPO",
+   "new": "- LLMs are often finetuned with a limited budget, which can mislead them.\n- Traditional methods like PPO assign credit to steps that are wrong.\n- VinePPO lets language models score answers to a task.\nKey method: VinePPO",
+   "new_sampled": [
+    "- LLMs are often fine-tuned only along a limited set of tasks.\n- Past methods use parochial credit assignment, which can mislead.\n- VinePPO lets models estimate returns, then scores steps using PPO.\nKey method: VinePPO",
+    "- AI models are often finetuned using a value network, which causes hard-to-score credit.\n- VinePPO lets the model estimate credit to other steps in the reward, which is more realistic.\n- It trains better on both math and GSM8K, faster, and carries more of the total reward.\nKey method: VinePPO",
+    "- LLMs tend to reward only a small portion of their training.\n- Value networks are a common way to estimate return, but they help reduce inaccuracies.\n- VinePPO uses the model's free language budget to score rewards without one's value network.\nKey method: VinePPO",
+    "- LLMs often race to earn the reward, which misleads treening.\n- Proximal policy optimization schedules next reward, causing a misjudgment.\n- VinePPO lets language environments be unbiased, so it estimates, then rewards.\nKey method: VinePPO"
+   ],
+   "new_sampled_topk": [
+    "- LLMs typically receive credit only when reward signals, which can be inconsistent, arrive in order.\n- VinePPO treats each reward update as a separate coin-flip trial.\n- It trains the model using a simple learning rate per reward, improving accuracy on math and GCa3.\nKey method: VinePPO",
+    "- LLMs are often fine-tuned in small, incremental steps, which can mislead the model.\n- Value networks is a common way to score rewards, which can be unreliable.\n- VinePPO instead learns from many rewards, reducing trust in the value network.\nKey method: VinePPO",
+    "- Large language models are often finetuned in a sequence where rewards are uncertain.\n- Value networks help assign credit, which is sometimes missing.\n- VinePPO lets language models learn from a richer environment to estimate.\nKey method: VinePPO",
+    "- Large language models usually score answers by reward, which is unreliable.\n- PPO is a common method for reinforcement learning in text tasks.\n- VinePPO replaces PPO with a simpler method that scores the whole environment.\nKey method: VinePPO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": -0.3153679668903351,
+   "rm_sft": 1.0888038873672485
+  }
+ ],
+ "curve": [
+  {
+   "iter": 5,
+   "reward": 0.994,
+   "kl": 0.015319546685,
+   "avg_tokens": 62.1,
+   "mem_gb": 5.645
+  },
+  {
+   "iter": 10,
+   "reward": 0.806,
+   "kl": 0.123023435473,
+   "avg_tokens": 60.8,
+   "mem_gb": 6.497
+  },
+  {
+   "iter": 15,
+   "reward": 0.931,
+   "kl": 0.277104943991,
+   "avg_tokens": 58.8,
+   "mem_gb": 6.497
+  },
+  {
+   "iter": 20,
+   "reward": 0.944,
+   "kl": 0.447125434875,
+   "avg_tokens": 55.6,
+   "mem_gb": 6.497
+  },
+  {
+   "iter": 25,
+   "reward": 0.925,
+   "kl": 0.48351174593,
+   "avg_tokens": 54.1,
+   "mem_gb": 6.497
+  },
+  {
+   "iter": 30,
+   "reward": 0.944,
+   "kl": 0.579287528992,
+   "avg_tokens": 55.7,
+   "mem_gb": 6.497
+  },
+  {
+   "iter": 35,
+   "reward": 1.0,
+   "kl": 0.652642965317,
+   "avg_tokens": 57.7,
+   "mem_gb": 6.497
+  },
+  {
+   "iter": 40,
+   "reward": 0.969,
+   "kl": 0.64020127058,
+   "avg_tokens": 63.6,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 45,
+   "reward": 0.887,
+   "kl": 0.851222395897,
+   "avg_tokens": 66.1,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 50,
+   "reward": 0.887,
+   "kl": 0.866769492626,
+   "avg_tokens": 63.5,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 55,
+   "reward": 0.988,
+   "kl": 0.955478847027,
+   "avg_tokens": 61.3,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 60,
+   "reward": 0.85,
+   "kl": 0.834734916687,
+   "avg_tokens": 64.6,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 65,
+   "reward": 0.913,
+   "kl": 0.686311542988,
+   "avg_tokens": 50.3,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 70,
+   "reward": 0.956,
+   "kl": 0.629621624947,
+   "avg_tokens": 53.4,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 75,
+   "reward": 1.0,
+   "kl": 0.608241438866,
+   "avg_tokens": 55.6,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 80,
+   "reward": 0.913,
+   "kl": 0.557400822639,
+   "avg_tokens": 59.2,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 85,
+   "reward": 0.95,
+   "kl": 0.568466722965,
+   "avg_tokens": 54.6,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 90,
+   "reward": 1.0,
+   "kl": 0.483091205359,
+   "avg_tokens": 57.1,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 95,
+   "reward": 0.869,
+   "kl": 0.419986635447,
+   "avg_tokens": 55.3,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 100,
+   "reward": 0.981,
+   "kl": 0.443119347095,
+   "avg_tokens": 53.1,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 105,
+   "reward": 0.931,
+   "kl": 0.580063641071,
+   "avg_tokens": 54.8,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 110,
+   "reward": 0.925,
+   "kl": 0.620794475079,
+   "avg_tokens": 59.0,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 115,
+   "reward": 0.975,
+   "kl": 0.712306857109,
+   "avg_tokens": 58.2,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 120,
+   "reward": 0.919,
+   "kl": 0.684408664703,
+   "avg_tokens": 55.5,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 125,
+   "reward": 0.906,
+   "kl": 0.683098495007,
+   "avg_tokens": 69.3,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 130,
+   "reward": 0.962,
+   "kl": 0.677889943123,
+   "avg_tokens": 52.6,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 135,
+   "reward": 0.988,
+   "kl": 0.693082392216,
+   "avg_tokens": 51.5,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 140,
+   "reward": 0.975,
+   "kl": 0.735540568829,
+   "avg_tokens": 52.1,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 145,
+   "reward": 0.956,
+   "kl": 0.611133873463,
+   "avg_tokens": 57.5,
+   "mem_gb": 6.871
+  },
+  {
+   "iter": 150,
+   "reward": 0.994,
+   "kl": 0.634029388428,
+   "avg_tokens": 55.7,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 155,
+   "reward": 0.944,
+   "kl": 0.639672040939,
+   "avg_tokens": 58.5,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 160,
+   "reward": 0.95,
+   "kl": 0.70402443409,
+   "avg_tokens": 59.0,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 165,
+   "reward": 1.0,
+   "kl": 0.500932216644,
+   "avg_tokens": 58.3,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 170,
+   "reward": 0.95,
+   "kl": 0.61008387804,
+   "avg_tokens": 59.1,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 175,
+   "reward": 0.95,
+   "kl": 0.612667739391,
+   "avg_tokens": 59.2,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 180,
+   "reward": 0.856,
+   "kl": 0.621692836285,
+   "avg_tokens": 64.7,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 185,
+   "reward": 0.887,
+   "kl": 0.517301917076,
+   "avg_tokens": 60.7,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 190,
+   "reward": 0.944,
+   "kl": 0.540358126163,
+   "avg_tokens": 58.7,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 195,
+   "reward": 0.95,
+   "kl": 0.633163750172,
+   "avg_tokens": 56.9,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 200,
+   "reward": 0.95,
+   "kl": 0.676615595818,
+   "avg_tokens": 55.1,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 205,
+   "reward": 0.95,
+   "kl": 0.567746758461,
+   "avg_tokens": 58.0,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 210,
+   "reward": 0.913,
+   "kl": 0.557941138744,
+   "avg_tokens": 58.1,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 215,
+   "reward": 0.969,
+   "kl": 0.502973675728,
+   "avg_tokens": 59.0,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 220,
+   "reward": 0.994,
+   "kl": 0.396238207817,
+   "avg_tokens": 59.6,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 225,
+   "reward": 0.906,
+   "kl": 0.494930833578,
+   "avg_tokens": 60.9,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 230,
+   "reward": 0.938,
+   "kl": 0.510977745056,
+   "avg_tokens": 59.3,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 235,
+   "reward": 0.887,
+   "kl": 0.461246013641,
+   "avg_tokens": 75.4,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 240,
+   "reward": 0.988,
+   "kl": 0.536899447441,
+   "avg_tokens": 59.7,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 245,
+   "reward": 0.938,
+   "kl": 0.447848886251,
+   "avg_tokens": 60.0,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 250,
+   "reward": 0.925,
+   "kl": 0.455935627222,
+   "avg_tokens": 63.8,
+   "mem_gb": 6.884
+  },
+  {
+   "iter": 255,
+   "reward": 0.919,
+   "kl": 0.531077325344,
+   "avg_tokens": 58.5,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 260,
+   "reward": 1.0,
+   "kl": 0.445617377758,
+   "avg_tokens": 60.1,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 265,
+   "reward": 0.938,
+   "kl": 0.535064458847,
+   "avg_tokens": 58.7,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 270,
+   "reward": 0.938,
+   "kl": 0.4229131639,
+   "avg_tokens": 61.0,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 275,
+   "reward": 0.906,
+   "kl": 0.512234210968,
+   "avg_tokens": 63.0,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 280,
+   "reward": 0.975,
+   "kl": 0.43201893568,
+   "avg_tokens": 62.5,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 285,
+   "reward": 0.988,
+   "kl": 0.507970452309,
+   "avg_tokens": 60.2,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 290,
+   "reward": 0.95,
+   "kl": 0.502880215645,
+   "avg_tokens": 61.7,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 295,
+   "reward": 0.881,
+   "kl": 0.500942826271,
+   "avg_tokens": 58.3,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 300,
+   "reward": 0.925,
+   "kl": 0.522324681282,
+   "avg_tokens": 59.8,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 305,
+   "reward": 0.906,
+   "kl": 0.469855248928,
+   "avg_tokens": 59.9,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 310,
+   "reward": 0.85,
+   "kl": 0.626071810722,
+   "avg_tokens": 62.9,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 315,
+   "reward": 0.913,
+   "kl": 0.471677839756,
+   "avg_tokens": 65.8,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 320,
+   "reward": 0.944,
+   "kl": 0.468318074942,
+   "avg_tokens": 57.3,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 325,
+   "reward": 0.95,
+   "kl": 0.476301670074,
+   "avg_tokens": 58.7,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 330,
+   "reward": 0.875,
+   "kl": 0.496509701014,
+   "avg_tokens": 57.8,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 335,
+   "reward": 0.944,
+   "kl": 0.462589204311,
+   "avg_tokens": 61.3,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 340,
+   "reward": 1.0,
+   "kl": 0.470559895039,
+   "avg_tokens": 59.6,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 345,
+   "reward": 1.0,
+   "kl": 0.482909977436,
+   "avg_tokens": 58.0,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 350,
+   "reward": 1.0,
+   "kl": 0.487820446491,
+   "avg_tokens": 62.3,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 355,
+   "reward": 1.0,
+   "kl": 0.470205783844,
+   "avg_tokens": 64.2,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 360,
+   "reward": 0.994,
+   "kl": 0.414858669043,
+   "avg_tokens": 62.2,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 365,
+   "reward": 0.981,
+   "kl": 0.426932811737,
+   "avg_tokens": 59.2,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 370,
+   "reward": 0.931,
+   "kl": 0.471267074347,
+   "avg_tokens": 61.0,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 375,
+   "reward": 0.981,
+   "kl": 0.381807714701,
+   "avg_tokens": 61.1,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 380,
+   "reward": 0.962,
+   "kl": 0.499260723591,
+   "avg_tokens": 59.0,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 385,
+   "reward": 0.988,
+   "kl": 0.458157539368,
+   "avg_tokens": 56.0,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 390,
+   "reward": 0.962,
+   "kl": 0.470921605825,
+   "avg_tokens": 58.0,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 395,
+   "reward": 0.95,
+   "kl": 0.43702045083,
+   "avg_tokens": 57.9,
+   "mem_gb": 6.885
+  },
+  {
+   "iter": 400,
+   "reward": 0.962,
+   "kl": 0.432773053646,
+   "avg_tokens": 59.8,
+   "mem_gb": 6.885
+  }
+ ],
+ "config": {
+  "group": 8,
+  "lr": 2e-05,
+  "beta": 0.03,
+  "reward": "checker",
+  "adv": "mean_std",
+  "loss": "grpo",
+  "iters": 400
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "summary": {
+  "haiku": {
+   "consistent": 0.90625,
+   "agree_consistent": 0.9166666666666666,
+   "n_agree_consistent": 12,
+   "agree_soft": 0.8846153846153846,
+   "first_position_rate": 0.484375
+  },
+  "sonnet": {
+   "consistent": 0.9375,
+   "agree_consistent": 0.9166666666666666,
+   "n_agree_consistent": 12,
+   "agree_soft": 0.8846153846153846,
+   "first_position_rate": 0.5
+  }
+ },
+ "user": {
+  "book_unused:jain2024livecodebench": "A",
+  "book_unused:wallace2024instruction": "B",
+  "book_unused:zhao2023slic": "B",
+  "book_unused:sharma2023towards": "A",
+  "book_unused:ganguli2023": "A",
+  "book_unused:lambert2024rewardbench": "A",
+  "book_unused:touvron2023llama": "B",
+  "book_unused:conitzer2024social": "tie",
+  "book_unused:yadav2024matters": "tie",
+  "book_unused:geng2025the": "A",
+  "book_unused:turner2023activation": "B",
+  "book_unused:kim2024evaluating": "A",
+  "book_unused:deepseekai2026deepseekv4": "B",
+  "book_unused:sanh2021multitask": "tie",
+  "book_unused:brown2024large": "A",
+  "book_unused:jiao2020tinybert": "B"
+ },
+ "judgments": {
+  "haiku": {
+   "book_unused:jain2024livecodebench": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:wallace2024instruction": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:zhao2023slic": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:sharma2023towards": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:ganguli2023": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:lambert2024rewardbench": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:touvron2023llama": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:conitzer2024social": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:yadav2024matters": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:geng2025the": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:turner2023activation": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:kim2024evaluating": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:deepseekai2026deepseekv4": {
+    "AB": "B",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:sanh2021multitask": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:brown2024large": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:jiao2020tinybert": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:qin2023toollm": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:inan2023llama": {
+    "AB": "A",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:nocedal2006numerical": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:rosset2024direct": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:yuan2025vapo": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:gao2023pal": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:shao2025spurious": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:xu2024dpo": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:liu2019learning": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:muennighoff2024olmoe": {
+    "AB": "B",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:hinton2015distilling": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:patil2023gorilla": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:mishra2021cross": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:gorbatovski2025differences": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:deepseekai2025v32": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:baheti2023leftover": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   }
+  },
+  "sonnet": {
+   "book_unused:jain2024livecodebench": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:wallace2024instruction": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:zhao2023slic": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:sharma2023towards": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:ganguli2023": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:lambert2024rewardbench": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:touvron2023llama": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:conitzer2024social": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:yadav2024matters": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:geng2025the": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:turner2023activation": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:kim2024evaluating": {
+    "AB": "B",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:deepseekai2026deepseekv4": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:sanh2021multitask": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:brown2024large": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:jiao2020tinybert": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:qin2023toollm": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:inan2023llama": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:nocedal2006numerical": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:rosset2024direct": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:yuan2025vapo": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:gao2023pal": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   },
+   "book_unused:shao2025spurious": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:xu2024dpo": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:liu2019learning": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:muennighoff2024olmoe": {
+    "AB": "A",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:hinton2015distilling": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:patil2023gorilla": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:mishra2021cross": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:gorbatovski2025differences": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:deepseekai2025v32": {
+    "AB": "B",
+    "BA": "B",
+    "err": null
+   },
+   "book_unused:baheti2023leftover": {
+    "AB": "A",
+    "BA": "A",
+    "err": null
+   }
+  }
+ }
+}

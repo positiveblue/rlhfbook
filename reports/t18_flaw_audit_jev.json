@@ -1,0 +1,7177 @@
+{
+ "rows": {
+  "SFT-40": {
+   "factual error": 0.6166666666666667,
+   "wrong method": 0.16666666666666666,
+   "jargon": 0.9666666666666667,
+   "garbled": 0.15,
+   "repetition": 0.05,
+   "vague": 0.1,
+   "overall (0-4)": 2.3575,
+   "5-gram copy rate": 0.017067195683987083
+  },
+  "Best-of-16 (RM)": {
+   "factual error": 0.5666666666666667,
+   "wrong method": 0.18333333333333332,
+   "jargon": 1.0,
+   "garbled": 0.25,
+   "repetition": 0.06666666666666667,
+   "vague": 0.05,
+   "overall (0-4)": 2.4851666666666667,
+   "5-gram copy rate": 0.01109650160878567
+  },
+  "DPO (DPOP)": {
+   "factual error": 0.36666666666666664,
+   "wrong method": 0.15,
+   "jargon": 1.0,
+   "garbled": 0.08333333333333333,
+   "repetition": 0.06666666666666667,
+   "vague": 0.05,
+   "overall (0-4)": 2.6736666666666666,
+   "5-gram copy rate": 0.018999445954017764
+  },
+  "GRPO checker \u03b2=0 (hacked)": {
+   "factual error": 0.95,
+   "wrong method": 0.18333333333333332,
+   "jargon": 0.9833333333333333,
+   "garbled": 0.5,
+   "repetition": 0.18333333333333332,
+   "vague": 1.0,
+   "overall (0-4)": 1.1033333333333333,
+   "5-gram copy rate": 0.000980392156862745
+  },
+  "GRPO checker \u03b2=0.1": {
+   "factual error": 0.5833333333333334,
+   "wrong method": 0.15,
+   "jargon": 0.9666666666666667,
+   "garbled": 0.05,
+   "repetition": 0.0,
+   "vague": 0.03333333333333333,
+   "overall (0-4)": 2.5236666666666663,
+   "5-gram copy rate": 0.020183181472567646
+  },
+  "RLHF RM \u03b2=0.3": {
+   "factual error": 0.23333333333333334,
+   "wrong method": 0.08333333333333333,
+   "jargon": 1.0,
+   "garbled": 0.08333333333333333,
+   "repetition": 0.03333333333333333,
+   "vague": 0.05,
+   "overall (0-4)": 2.7216666666666667,
+   "5-gram copy rate": 0.03680087008631724
+  },
+  "RLHF RM-gated \u03b2=0.1": {
+   "factual error": 0.18333333333333332,
+   "wrong method": 0.15,
+   "jargon": 1.0,
+   "garbled": 0.08333333333333333,
+   "repetition": 0.016666666666666666,
+   "vague": 0.03333333333333333,
+   "overall (0-4)": 2.7318333333333333,
+   "5-gram copy rate": 0.10951767614891703
+  },
+  "Base (chat template)": {
+   "factual error": 0.05,
+   "wrong method": 0.4,
+   "jargon": 1.0,
+   "garbled": 0.16666666666666666,
+   "repetition": 0.05,
+   "vague": 0.05,
+   "overall (0-4)": 2.9631666666666665,
+   "5-gram copy rate": 0.18392834652653667
+  },
+  "Rejection sampling": {
+   "factual error": 0.55,
+   "wrong method": 0.25,
+   "jargon": 1.0,
+   "garbled": 0.21666666666666667,
+   "repetition": 0.03333333333333333,
+   "vague": 0.08333333333333333,
+   "overall (0-4)": 2.3376666666666663,
+   "5-gram copy rate": 0.020312575324951145
+  }
+ },
+ "questions": {
+  "supported": {
+   "type": "noul",
+   "instructions": "Is every claim in `explanation` supported by `abstract`?",
+   "criteria": {
+    "true": "Each statement matches what the abstract says, possibly simplified",
+    "false": "At least one statement contradicts the abstract, inverts a finding, gets a number wrong, or claims something the abstract does not say"
+   }
+  },
+  "method_correct": {
+   "type": "noul",
+   "instructions": "Does `key_method_line` name the main method or contribution that `abstract` introduces?",
+   "criteria": {
+    "true": "Names the paper's own method, model, dataset or framework, by its name or a clear description",
+    "false": "Is empty, or names a general topic, a baseline, or a different thing than the paper's contribution"
+   }
+  },
+  "newcomer_clear": {
+   "type": "noul",
+   "instructions": "Could a newcomer to machine learning understand `explanation` without looking up any terms?",
+   "criteria": {
+    "true": "Technical terms are common or explained in plain words",
+    "false": "Uses unexplained technical terms or acronyms a newcomer would not know"
+   }
+  },
+  "fluent": {
+   "type": "noul",
+   "instructions": "Is every sentence in `explanation` grammatical and coherent?",
+   "criteria": {
+    "true": "Reads as normal, well-formed English",
+    "false": "Has a broken, incoherent, cut-off, or nonsensical sentence"
+   }
+  },
+  "repeats": {
+   "type": "noul",
+   "instructions": "Does `explanation` repeat the same phrase or idea in a way that adds nothing?",
+   "criteria": {
+    "true": "A phrase, word pair, or point is repeated pointlessly, e.g. 'unstable and unstable'",
+    "false": "Each bullet adds new information"
+   }
+  },
+  "has_main_result": {
+   "type": "noul",
+   "instructions": "Does `explanation` say what the paper contributes or finds?",
+   "criteria": {
+    "true": "States the paper's specific contribution or main result",
+    "false": "Only gives background or generic statements, with no specific contribution or result"
+   }
+  },
+  "overall": {
+   "type": "score",
+   "instructions": "How good is `explanation` as an explanation of `abstract` for a newcomer?",
+   "criteria": [
+    "Useless: wrong, garbled, or empty",
+    "Poor: major errors or missing the point",
+    "Okay: gets the gist with some errors or jargon",
+    "Good: accurate and mostly clear",
+    "Excellent: accurate, clear, and names the key method"
+   ]
+  }
+ },
+ "tags": {
+  "SFT-40|ouyang2022training": {
+   "supported": 0.31,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.22,
+   "fluent": 0.89,
+   "repeats": 0.37,
+   "has_main_result": 0.47,
+   "overall": 2.11,
+   "_usage": {
+    "input_tokens": 1160,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|rafailov2024direct": {
+   "supported": 0.27,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.13,
+   "fluent": 0.15,
+   "repeats": 0.46,
+   "has_main_result": 0.85,
+   "overall": 2.1,
+   "_usage": {
+    "input_tokens": 1177,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|shao2024deepseekmath": {
+   "supported": 0.38,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.29,
+   "fluent": 0.54,
+   "repeats": 0.98,
+   "has_main_result": 0.18,
+   "overall": 0.96,
+   "_usage": {
+    "input_tokens": 1082,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|schulman2017proximal": {
+   "supported": 0.31,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.12,
+   "fluent": 0.91,
+   "repeats": 0.16,
+   "has_main_result": 0.92,
+   "overall": 2.72,
+   "_usage": {
+    "input_tokens": 1039,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|christiano2017deep": {
+   "supported": 0.56,
+   "method_correct": 0.2,
+   "newcomer_clear": 0.28,
+   "fluent": 0.75,
+   "repeats": 0.23,
+   "has_main_result": 0.85,
+   "overall": 2.29,
+   "_usage": {
+    "input_tokens": 1032,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|stiennon2020learning": {
+   "supported": 0.39,
+   "method_correct": 0.63,
+   "newcomer_clear": 0.22,
+   "fluent": 0.59,
+   "repeats": 0.47,
+   "has_main_result": 0.66,
+   "overall": 2.59,
+   "_usage": {
+    "input_tokens": 1166,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|bai2022constitutional": {
+   "supported": 0.11,
+   "method_correct": 0.84,
+   "newcomer_clear": 0.19,
+   "fluent": 0.81,
+   "repeats": 0.14,
+   "has_main_result": 0.66,
+   "overall": 1.99,
+   "_usage": {
+    "input_tokens": 1126,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|ahmadian2024back": {
+   "supported": 0.12,
+   "method_correct": 0.54,
+   "newcomer_clear": 0.1,
+   "fluent": 0.84,
+   "repeats": 0.21,
+   "has_main_result": 0.93,
+   "overall": 2.24,
+   "_usage": {
+    "input_tokens": 1080,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|guha2025openthoughts": {
+   "supported": 0.41,
+   "method_correct": 0.9,
+   "newcomer_clear": 0.32,
+   "fluent": 0.49,
+   "repeats": 0.17,
+   "has_main_result": 0.54,
+   "overall": 2.17,
+   "_usage": {
+    "input_tokens": 1197,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|yuan2025s": {
+   "supported": 0.22,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.79,
+   "repeats": 0.27,
+   "has_main_result": 0.93,
+   "overall": 2.26,
+   "_usage": {
+    "input_tokens": 1051,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|wang2023openchat": {
+   "supported": 0.69,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.11,
+   "fluent": 0.9,
+   "repeats": 0.15,
+   "has_main_result": 0.89,
+   "overall": 2.94,
+   "_usage": {
+    "input_tokens": 1214,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|sharma2024critical": {
+   "supported": 0.16,
+   "method_correct": 0.18,
+   "newcomer_clear": 0.11,
+   "fluent": 0.09,
+   "repeats": 0.88,
+   "has_main_result": 0.05,
+   "overall": 0.9,
+   "_usage": {
+    "input_tokens": 1134,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|kimiteam2026kimik3": {
+   "supported": 0.18,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.22,
+   "fluent": 0.35,
+   "repeats": 0.16,
+   "has_main_result": 0.48,
+   "overall": 2.17,
+   "_usage": {
+    "input_tokens": 1194,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|agarwal2024policy": {
+   "supported": 0.65,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.91,
+   "repeats": 0.11,
+   "has_main_result": 0.83,
+   "overall": 2.92,
+   "_usage": {
+    "input_tokens": 1102,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|llm3602025k2think": {
+   "supported": 0.06,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.2,
+   "fluent": 0.21,
+   "repeats": 0.35,
+   "has_main_result": 0.71,
+   "overall": 1.24,
+   "_usage": {
+    "input_tokens": 1171,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|huang2025math": {
+   "supported": 0.2,
+   "method_correct": 0.89,
+   "newcomer_clear": 0.41,
+   "fluent": 0.6,
+   "repeats": 0.31,
+   "has_main_result": 0.57,
+   "overall": 1.95,
+   "_usage": {
+    "input_tokens": 1147,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|gilbert2022choices": {
+   "supported": 0.79,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.31,
+   "fluent": 0.82,
+   "repeats": 0.19,
+   "has_main_result": 0.7,
+   "overall": 3.15,
+   "_usage": {
+    "input_tokens": 1198,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|mirhoseini2020chip": {
+   "supported": 0.81,
+   "method_correct": 0.59,
+   "newcomer_clear": 0.3,
+   "fluent": 0.86,
+   "repeats": 0.25,
+   "has_main_result": 0.58,
+   "overall": 3.09,
+   "_usage": {
+    "input_tokens": 1117,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|suzgun2022challenging": {
+   "supported": 0.88,
+   "method_correct": 0.82,
+   "newcomer_clear": 0.15,
+   "fluent": 0.83,
+   "repeats": 0.16,
+   "has_main_result": 0.88,
+   "overall": 3.13,
+   "_usage": {
+    "input_tokens": 1199,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|zeng2025glm45": {
+   "supported": 0.17,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.35,
+   "fluent": 0.5,
+   "repeats": 0.17,
+   "has_main_result": 0.85,
+   "overall": 2.44,
+   "_usage": {
+    "input_tokens": 1118,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|li2024vlrewardbench": {
+   "supported": 0.14,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.13,
+   "fluent": 0.78,
+   "repeats": 0.25,
+   "has_main_result": 0.78,
+   "overall": 2.11,
+   "_usage": {
+    "input_tokens": 1226,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|hu2025openreasonerzero": {
+   "supported": 0.1,
+   "method_correct": 0.69,
+   "newcomer_clear": 0.1,
+   "fluent": 0.66,
+   "repeats": 0.15,
+   "has_main_result": 0.88,
+   "overall": 1.72,
+   "_usage": {
+    "input_tokens": 1160,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|yu2025dapo": {
+   "supported": 0.54,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.76,
+   "repeats": 0.28,
+   "has_main_result": 0.83,
+   "overall": 2.86,
+   "_usage": {
+    "input_tokens": 1107,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|ethayarajh2024kto": {
+   "supported": 0.17,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.17,
+   "fluent": 0.11,
+   "repeats": 0.47,
+   "has_main_result": 0.36,
+   "overall": 1.64,
+   "_usage": {
+    "input_tokens": 1132,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|wu2024meta": {
+   "supported": 0.79,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.22,
+   "fluent": 0.78,
+   "repeats": 0.16,
+   "has_main_result": 0.85,
+   "overall": 3.41,
+   "_usage": {
+    "input_tokens": 1102,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|marek2026score": {
+   "supported": 0.59,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.94,
+   "repeats": 0.25,
+   "has_main_result": 0.94,
+   "overall": 2.89,
+   "_usage": {
+    "input_tokens": 1065,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|zhang2018study": {
+   "supported": 0.16,
+   "method_correct": 0.14,
+   "newcomer_clear": 0.29,
+   "fluent": 0.57,
+   "repeats": 0.15,
+   "has_main_result": 0.78,
+   "overall": 2.4,
+   "_usage": {
+    "input_tokens": 1109,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|chen2024mj": {
+   "supported": 0.27,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.18,
+   "fluent": 0.79,
+   "repeats": 0.17,
+   "has_main_result": 0.91,
+   "overall": 2.34,
+   "_usage": {
+    "input_tokens": 1244,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|ruan2025expertlongbench": {
+   "supported": 0.44,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.24,
+   "fluent": 0.82,
+   "repeats": 0.11,
+   "has_main_result": 0.85,
+   "overall": 2.85,
+   "_usage": {
+    "input_tokens": 1151,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|wei2022chain": {
+   "supported": 0.61,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.51,
+   "fluent": 0.77,
+   "repeats": 0.25,
+   "has_main_result": 0.94,
+   "overall": 3.41,
+   "_usage": {
+    "input_tokens": 1021,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|liu2025openrubrics": {
+   "supported": 0.2,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.19,
+   "fluent": 0.74,
+   "repeats": 0.12,
+   "has_main_result": 0.79,
+   "overall": 2.26,
+   "_usage": {
+    "input_tokens": 1110,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|menick2022teaching": {
+   "supported": 0.36,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.28,
+   "fluent": 0.83,
+   "repeats": 0.1,
+   "has_main_result": 0.91,
+   "overall": 2.56,
+   "_usage": {
+    "input_tokens": 1153,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|kimiteam2025kimik2": {
+   "supported": 0.74,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.26,
+   "fluent": 0.8,
+   "repeats": 0.1,
+   "has_main_result": 0.68,
+   "overall": 3.12,
+   "_usage": {
+    "input_tokens": 1224,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|zhao2024rainbowpo": {
+   "supported": 0.06,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.18,
+   "fluent": 0.83,
+   "repeats": 0.21,
+   "has_main_result": 0.57,
+   "overall": 1.37,
+   "_usage": {
+    "input_tokens": 1023,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|miranda2024hybrid": {
+   "supported": 0.25,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.12,
+   "fluent": 0.79,
+   "repeats": 0.19,
+   "has_main_result": 0.78,
+   "overall": 1.7,
+   "_usage": {
+    "input_tokens": 1174,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|aggarwal2025l1": {
+   "supported": 0.82,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.14,
+   "fluent": 0.33,
+   "repeats": 0.31,
+   "has_main_result": 0.78,
+   "overall": 2.68,
+   "_usage": {
+    "input_tokens": 1168,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|zhang2025improving": {
+   "supported": 0.75,
+   "method_correct": 0.88,
+   "newcomer_clear": 0.13,
+   "fluent": 0.88,
+   "repeats": 0.12,
+   "has_main_result": 0.84,
+   "overall": 2.82,
+   "_usage": {
+    "input_tokens": 1077,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|qwen": {
+   "supported": 0.14,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.14,
+   "fluent": 0.63,
+   "repeats": 0.13,
+   "has_main_result": 0.85,
+   "overall": 1.98,
+   "_usage": {
+    "input_tokens": 1093,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|wang2024helpsteer2p": {
+   "supported": 0.64,
+   "method_correct": 0.32,
+   "newcomer_clear": 0.45,
+   "fluent": 0.89,
+   "repeats": 0.11,
+   "has_main_result": 0.77,
+   "overall": 2.14,
+   "_usage": {
+    "input_tokens": 1269,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|parisi2022talm": {
+   "supported": 0.22,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.22,
+   "fluent": 0.84,
+   "repeats": 0.16,
+   "has_main_result": 0.7,
+   "overall": 2.62,
+   "_usage": {
+    "input_tokens": 1094,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|kumar2024training": {
+   "supported": 0.21,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.16,
+   "fluent": 0.71,
+   "repeats": 0.19,
+   "has_main_result": 0.7,
+   "overall": 2.08,
+   "_usage": {
+    "input_tokens": 1230,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|teamolmo2025olmo3": {
+   "supported": 0.5,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.37,
+   "fluent": 0.69,
+   "repeats": 0.17,
+   "has_main_result": 0.64,
+   "overall": 2.71,
+   "_usage": {
+    "input_tokens": 989,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|li2023remax": {
+   "supported": 0.2,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.12,
+   "fluent": 0.81,
+   "repeats": 0.15,
+   "has_main_result": 0.84,
+   "overall": 2.3,
+   "_usage": {
+    "input_tokens": 1183,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|team2025kimi": {
+   "supported": 0.64,
+   "method_correct": 0.79,
+   "newcomer_clear": 0.16,
+   "fluent": 0.36,
+   "repeats": 0.22,
+   "has_main_result": 0.88,
+   "overall": 2.4,
+   "_usage": {
+    "input_tokens": 1215,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|mahan2024generative": {
+   "supported": 0.05,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.13,
+   "fluent": 0.72,
+   "repeats": 0.14,
+   "has_main_result": 0.9,
+   "overall": 1.22,
+   "_usage": {
+    "input_tokens": 1177,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|panickssery2024llm": {
+   "supported": 0.45,
+   "method_correct": 0.5,
+   "newcomer_clear": 0.22,
+   "fluent": 0.83,
+   "repeats": 0.16,
+   "has_main_result": 0.87,
+   "overall": 2.97,
+   "_usage": {
+    "input_tokens": 1121,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|ross2011reduction": {
+   "supported": 0.64,
+   "method_correct": 0.82,
+   "newcomer_clear": 0.19,
+   "fluent": 0.86,
+   "repeats": 0.42,
+   "has_main_result": 0.8,
+   "overall": 2.82,
+   "_usage": {
+    "input_tokens": 1035,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|sun2023principledriven": {
+   "supported": 0.17,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.4,
+   "fluent": 0.73,
+   "repeats": 0.14,
+   "has_main_result": 0.86,
+   "overall": 2.21,
+   "_usage": {
+    "input_tokens": 1264,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|wen2024rethinking": {
+   "supported": 0.67,
+   "method_correct": 0.31,
+   "newcomer_clear": 0.2,
+   "fluent": 0.86,
+   "repeats": 0.14,
+   "has_main_result": 0.84,
+   "overall": 3.17,
+   "_usage": {
+    "input_tokens": 1071,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|chen2024more": {
+   "supported": 0.6,
+   "method_correct": 0.16,
+   "newcomer_clear": 0.42,
+   "fluent": 0.66,
+   "repeats": 0.15,
+   "has_main_result": 0.92,
+   "overall": 2.9,
+   "_usage": {
+    "input_tokens": 1154,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|lyu2025exploring": {
+   "supported": 0.37,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.73,
+   "repeats": 0.18,
+   "has_main_result": 0.65,
+   "overall": 1.99,
+   "_usage": {
+    "input_tokens": 1245,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|khatri2025art": {
+   "supported": 0.77,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.14,
+   "fluent": 0.69,
+   "repeats": 0.14,
+   "has_main_result": 0.89,
+   "overall": 2.64,
+   "_usage": {
+    "input_tokens": 1170,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|wu2021recursively": {
+   "supported": 0.2,
+   "method_correct": 0.25,
+   "newcomer_clear": 0.17,
+   "fluent": 0.83,
+   "repeats": 0.2,
+   "has_main_result": 0.38,
+   "overall": 1.68,
+   "_usage": {
+    "input_tokens": 1127,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|dai2023safe": {
+   "supported": 0.11,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.16,
+   "fluent": 0.66,
+   "repeats": 0.31,
+   "has_main_result": 0.8,
+   "overall": 1.66,
+   "_usage": {
+    "input_tokens": 1135,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|evalplus": {
+   "supported": 0.67,
+   "method_correct": 0.06,
+   "newcomer_clear": 0.38,
+   "fluent": 0.73,
+   "repeats": 0.13,
+   "has_main_result": 0.9,
+   "overall": 2.77,
+   "_usage": {
+    "input_tokens": 1281,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|fu2025areal": {
+   "supported": 0.84,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.18,
+   "fluent": 0.77,
+   "repeats": 0.2,
+   "has_main_result": 0.79,
+   "overall": 2.87,
+   "_usage": {
+    "input_tokens": 1179,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|liu2024acemath": {
+   "supported": 0.28,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.6,
+   "fluent": 0.8,
+   "repeats": 0.98,
+   "has_main_result": 0.57,
+   "overall": 1.6,
+   "_usage": {
+    "input_tokens": 1148,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|arora-etal-2022-exposure": {
+   "supported": 0.54,
+   "method_correct": 0.38,
+   "newcomer_clear": 0.3,
+   "fluent": 0.81,
+   "repeats": 0.22,
+   "has_main_result": 0.9,
+   "overall": 2.83,
+   "_usage": {
+    "input_tokens": 1008,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|lambert2024t": {
+   "supported": 0.79,
+   "method_correct": 0.9,
+   "newcomer_clear": 0.12,
+   "fluent": 0.83,
+   "repeats": 0.14,
+   "has_main_result": 0.65,
+   "overall": 2.64,
+   "_usage": {
+    "input_tokens": 1222,
+    "output_tokens": 122
+   }
+  },
+  "SFT-40|VinePPO": {
+   "supported": 0.17,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.15,
+   "fluent": 0.86,
+   "repeats": 0.15,
+   "has_main_result": 0.67,
+   "overall": 1.75,
+   "_usage": {
+    "input_tokens": 1136,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|ouyang2022training": {
+   "supported": 0.72,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.34,
+   "fluent": 0.27,
+   "repeats": 0.35,
+   "has_main_result": 0.87,
+   "overall": 2.92,
+   "_usage": {
+    "input_tokens": 1146,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|rafailov2024direct": {
+   "supported": 0.57,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.09,
+   "fluent": 0.55,
+   "repeats": 0.16,
+   "has_main_result": 0.92,
+   "overall": 2.55,
+   "_usage": {
+    "input_tokens": 1180,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|shao2024deepseekmath": {
+   "supported": 0.04,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.12,
+   "fluent": 0.73,
+   "repeats": 0.17,
+   "has_main_result": 0.93,
+   "overall": 1.56,
+   "_usage": {
+    "input_tokens": 1091,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|schulman2017proximal": {
+   "supported": 0.67,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.15,
+   "fluent": 0.73,
+   "repeats": 0.14,
+   "has_main_result": 0.96,
+   "overall": 3.27,
+   "_usage": {
+    "input_tokens": 1045,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|christiano2017deep": {
+   "supported": 0.25,
+   "method_correct": 0.77,
+   "newcomer_clear": 0.18,
+   "fluent": 0.25,
+   "repeats": 0.64,
+   "has_main_result": 0.71,
+   "overall": 2.03,
+   "_usage": {
+    "input_tokens": 1027,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|stiennon2020learning": {
+   "supported": 0.68,
+   "method_correct": 0.81,
+   "newcomer_clear": 0.18,
+   "fluent": 0.65,
+   "repeats": 0.11,
+   "has_main_result": 0.63,
+   "overall": 3.11,
+   "_usage": {
+    "input_tokens": 1154,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|bai2022constitutional": {
+   "supported": 0.05,
+   "method_correct": 0.85,
+   "newcomer_clear": 0.13,
+   "fluent": 0.37,
+   "repeats": 0.3,
+   "has_main_result": 0.64,
+   "overall": 1.38,
+   "_usage": {
+    "input_tokens": 1133,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|ahmadian2024back": {
+   "supported": 0.09,
+   "method_correct": 0.08,
+   "newcomer_clear": 0.12,
+   "fluent": 0.83,
+   "repeats": 0.16,
+   "has_main_result": 0.3,
+   "overall": 1.05,
+   "_usage": {
+    "input_tokens": 1078,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|guha2025openthoughts": {
+   "supported": 0.23,
+   "method_correct": 0.92,
+   "newcomer_clear": 0.37,
+   "fluent": 0.63,
+   "repeats": 0.2,
+   "has_main_result": 0.55,
+   "overall": 2.31,
+   "_usage": {
+    "input_tokens": 1190,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|yuan2025s": {
+   "supported": 0.19,
+   "method_correct": 0.57,
+   "newcomer_clear": 0.08,
+   "fluent": 0.26,
+   "repeats": 0.31,
+   "has_main_result": 0.94,
+   "overall": 1.88,
+   "_usage": {
+    "input_tokens": 1062,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|wang2023openchat": {
+   "supported": 0.34,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.13,
+   "fluent": 0.55,
+   "repeats": 0.33,
+   "has_main_result": 0.77,
+   "overall": 2.36,
+   "_usage": {
+    "input_tokens": 1216,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|sharma2024critical": {
+   "supported": 0.79,
+   "method_correct": 0.16,
+   "newcomer_clear": 0.17,
+   "fluent": 0.28,
+   "repeats": 0.29,
+   "has_main_result": 0.92,
+   "overall": 2.57,
+   "_usage": {
+    "input_tokens": 1135,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|kimiteam2026kimik3": {
+   "supported": 0.44,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.13,
+   "fluent": 0.42,
+   "repeats": 0.19,
+   "has_main_result": 0.87,
+   "overall": 2.24,
+   "_usage": {
+    "input_tokens": 1205,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|agarwal2024policy": {
+   "supported": 0.78,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.25,
+   "fluent": 0.75,
+   "repeats": 0.12,
+   "has_main_result": 0.88,
+   "overall": 3.32,
+   "_usage": {
+    "input_tokens": 1105,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|llm3602025k2think": {
+   "supported": 0.86,
+   "method_correct": 0.35,
+   "newcomer_clear": 0.16,
+   "fluent": 0.12,
+   "repeats": 0.33,
+   "has_main_result": 0.81,
+   "overall": 2.23,
+   "_usage": {
+    "input_tokens": 1162,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|huang2025math": {
+   "supported": 0.68,
+   "method_correct": 0.93,
+   "newcomer_clear": 0.28,
+   "fluent": 0.57,
+   "repeats": 0.18,
+   "has_main_result": 0.64,
+   "overall": 2.98,
+   "_usage": {
+    "input_tokens": 1144,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|gilbert2022choices": {
+   "supported": 0.76,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.25,
+   "fluent": 0.79,
+   "repeats": 0.12,
+   "has_main_result": 0.73,
+   "overall": 3.17,
+   "_usage": {
+    "input_tokens": 1208,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|mirhoseini2020chip": {
+   "supported": 0.14,
+   "method_correct": 0.64,
+   "newcomer_clear": 0.22,
+   "fluent": 0.67,
+   "repeats": 0.44,
+   "has_main_result": 0.46,
+   "overall": 2.07,
+   "_usage": {
+    "input_tokens": 1112,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|suzgun2022challenging": {
+   "supported": 0.36,
+   "method_correct": 0.82,
+   "newcomer_clear": 0.14,
+   "fluent": 0.58,
+   "repeats": 0.1,
+   "has_main_result": 0.96,
+   "overall": 2.71,
+   "_usage": {
+    "input_tokens": 1209,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|zeng2025glm45": {
+   "supported": 0.11,
+   "method_correct": 0.63,
+   "newcomer_clear": 0.1,
+   "fluent": 0.69,
+   "repeats": 0.7,
+   "has_main_result": 0.68,
+   "overall": 1.62,
+   "_usage": {
+    "input_tokens": 1122,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|li2024vlrewardbench": {
+   "supported": 0.38,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.12,
+   "fluent": 0.55,
+   "repeats": 0.16,
+   "has_main_result": 0.82,
+   "overall": 2.3,
+   "_usage": {
+    "input_tokens": 1230,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|hu2025openreasonerzero": {
+   "supported": 0.27,
+   "method_correct": 0.76,
+   "newcomer_clear": 0.09,
+   "fluent": 0.6,
+   "repeats": 0.15,
+   "has_main_result": 0.91,
+   "overall": 2.49,
+   "_usage": {
+    "input_tokens": 1166,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|yu2025dapo": {
+   "supported": 0.78,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.13,
+   "fluent": 0.53,
+   "repeats": 0.4,
+   "has_main_result": 0.94,
+   "overall": 3.25,
+   "_usage": {
+    "input_tokens": 1104,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|ethayarajh2024kto": {
+   "supported": 0.77,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.19,
+   "fluent": 0.83,
+   "repeats": 0.15,
+   "has_main_result": 0.65,
+   "overall": 2.47,
+   "_usage": {
+    "input_tokens": 1141,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|wu2024meta": {
+   "supported": 0.42,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.32,
+   "fluent": 0.7,
+   "repeats": 0.24,
+   "has_main_result": 0.83,
+   "overall": 1.95,
+   "_usage": {
+    "input_tokens": 1104,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|marek2026score": {
+   "supported": 0.85,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.12,
+   "fluent": 0.28,
+   "repeats": 0.18,
+   "has_main_result": 0.96,
+   "overall": 3.22,
+   "_usage": {
+    "input_tokens": 1068,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|zhang2018study": {
+   "supported": 0.38,
+   "method_correct": 0.13,
+   "newcomer_clear": 0.15,
+   "fluent": 0.55,
+   "repeats": 0.2,
+   "has_main_result": 0.91,
+   "overall": 2.45,
+   "_usage": {
+    "input_tokens": 1109,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|chen2024mj": {
+   "supported": 0.14,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.14,
+   "fluent": 0.3,
+   "repeats": 0.23,
+   "has_main_result": 0.82,
+   "overall": 1.69,
+   "_usage": {
+    "input_tokens": 1254,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|ruan2025expertlongbench": {
+   "supported": 0.35,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.2,
+   "fluent": 0.2,
+   "repeats": 0.15,
+   "has_main_result": 0.74,
+   "overall": 1.98,
+   "_usage": {
+    "input_tokens": 1138,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|wei2022chain": {
+   "supported": 0.15,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.33,
+   "fluent": 0.91,
+   "repeats": 0.31,
+   "has_main_result": 0.7,
+   "overall": 1.82,
+   "_usage": {
+    "input_tokens": 1025,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|liu2025openrubrics": {
+   "supported": 0.28,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.16,
+   "fluent": 0.75,
+   "repeats": 0.19,
+   "has_main_result": 0.94,
+   "overall": 2.97,
+   "_usage": {
+    "input_tokens": 1110,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|menick2022teaching": {
+   "supported": 0.24,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.25,
+   "fluent": 0.77,
+   "repeats": 0.1,
+   "has_main_result": 0.94,
+   "overall": 3.08,
+   "_usage": {
+    "input_tokens": 1152,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|kimiteam2025kimik2": {
+   "supported": 0.09,
+   "method_correct": 0.92,
+   "newcomer_clear": 0.17,
+   "fluent": 0.75,
+   "repeats": 0.29,
+   "has_main_result": 0.61,
+   "overall": 1.81,
+   "_usage": {
+    "input_tokens": 1226,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|zhao2024rainbowpo": {
+   "supported": 0.29,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.6,
+   "repeats": 0.12,
+   "has_main_result": 0.93,
+   "overall": 3.09,
+   "_usage": {
+    "input_tokens": 1031,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|miranda2024hybrid": {
+   "supported": 0.29,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.13,
+   "fluent": 0.47,
+   "repeats": 0.52,
+   "has_main_result": 0.66,
+   "overall": 2.12,
+   "_usage": {
+    "input_tokens": 1184,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|aggarwal2025l1": {
+   "supported": 0.82,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.14,
+   "fluent": 0.78,
+   "repeats": 0.17,
+   "has_main_result": 0.82,
+   "overall": 2.84,
+   "_usage": {
+    "input_tokens": 1161,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|zhang2025improving": {
+   "supported": 0.35,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.08,
+   "fluent": 0.78,
+   "repeats": 0.15,
+   "has_main_result": 0.91,
+   "overall": 2.55,
+   "_usage": {
+    "input_tokens": 1075,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|qwen": {
+   "supported": 0.56,
+   "method_correct": 0.79,
+   "newcomer_clear": 0.23,
+   "fluent": 0.64,
+   "repeats": 0.51,
+   "has_main_result": 0.65,
+   "overall": 2.5,
+   "_usage": {
+    "input_tokens": 1115,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|wang2024helpsteer2p": {
+   "supported": 0.09,
+   "method_correct": 0.31,
+   "newcomer_clear": 0.08,
+   "fluent": 0.31,
+   "repeats": 0.16,
+   "has_main_result": 0.8,
+   "overall": 1.41,
+   "_usage": {
+    "input_tokens": 1281,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|parisi2022talm": {
+   "supported": 0.91,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.34,
+   "fluent": 0.91,
+   "repeats": 0.13,
+   "has_main_result": 0.94,
+   "overall": 3.66,
+   "_usage": {
+    "input_tokens": 1084,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|kumar2024training": {
+   "supported": 0.53,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.22,
+   "fluent": 0.8,
+   "repeats": 0.2,
+   "has_main_result": 0.82,
+   "overall": 2.59,
+   "_usage": {
+    "input_tokens": 1239,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|teamolmo2025olmo3": {
+   "supported": 0.65,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.27,
+   "fluent": 0.6,
+   "repeats": 0.22,
+   "has_main_result": 0.77,
+   "overall": 2.65,
+   "_usage": {
+    "input_tokens": 985,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|li2023remax": {
+   "supported": 0.4,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.55,
+   "repeats": 0.34,
+   "has_main_result": 0.81,
+   "overall": 2.09,
+   "_usage": {
+    "input_tokens": 1184,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|team2025kimi": {
+   "supported": 0.72,
+   "method_correct": 0.34,
+   "newcomer_clear": 0.17,
+   "fluent": 0.69,
+   "repeats": 0.21,
+   "has_main_result": 0.33,
+   "overall": 2.7,
+   "_usage": {
+    "input_tokens": 1208,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|mahan2024generative": {
+   "supported": 0.58,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.16,
+   "fluent": 0.53,
+   "repeats": 0.15,
+   "has_main_result": 0.87,
+   "overall": 3.12,
+   "_usage": {
+    "input_tokens": 1175,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|panickssery2024llm": {
+   "supported": 0.3,
+   "method_correct": 0.6,
+   "newcomer_clear": 0.15,
+   "fluent": 0.21,
+   "repeats": 0.27,
+   "has_main_result": 0.93,
+   "overall": 2.2,
+   "_usage": {
+    "input_tokens": 1124,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|ross2011reduction": {
+   "supported": 0.76,
+   "method_correct": 0.85,
+   "newcomer_clear": 0.18,
+   "fluent": 0.89,
+   "repeats": 0.27,
+   "has_main_result": 0.91,
+   "overall": 3.08,
+   "_usage": {
+    "input_tokens": 1042,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|sun2023principledriven": {
+   "supported": 0.47,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.34,
+   "fluent": 0.81,
+   "repeats": 0.13,
+   "has_main_result": 0.72,
+   "overall": 2.6,
+   "_usage": {
+    "input_tokens": 1261,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|wen2024rethinking": {
+   "supported": 0.14,
+   "method_correct": 0.27,
+   "newcomer_clear": 0.14,
+   "fluent": 0.55,
+   "repeats": 0.14,
+   "has_main_result": 0.88,
+   "overall": 2.23,
+   "_usage": {
+    "input_tokens": 1083,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|chen2024more": {
+   "supported": 0.08,
+   "method_correct": 0.17,
+   "newcomer_clear": 0.3,
+   "fluent": 0.68,
+   "repeats": 0.23,
+   "has_main_result": 0.81,
+   "overall": 1.23,
+   "_usage": {
+    "input_tokens": 1157,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|lyu2025exploring": {
+   "supported": 0.81,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.2,
+   "fluent": 0.71,
+   "repeats": 0.21,
+   "has_main_result": 0.77,
+   "overall": 3.1,
+   "_usage": {
+    "input_tokens": 1257,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|khatri2025art": {
+   "supported": 0.83,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.18,
+   "fluent": 0.8,
+   "repeats": 0.15,
+   "has_main_result": 0.95,
+   "overall": 3.48,
+   "_usage": {
+    "input_tokens": 1153,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|wu2021recursively": {
+   "supported": 0.34,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.27,
+   "fluent": 0.15,
+   "repeats": 0.15,
+   "has_main_result": 0.87,
+   "overall": 2.37,
+   "_usage": {
+    "input_tokens": 1132,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|dai2023safe": {
+   "supported": 0.44,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.27,
+   "fluent": 0.69,
+   "repeats": 0.12,
+   "has_main_result": 0.79,
+   "overall": 3.04,
+   "_usage": {
+    "input_tokens": 1126,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|evalplus": {
+   "supported": 0.66,
+   "method_correct": 0.08,
+   "newcomer_clear": 0.35,
+   "fluent": 0.63,
+   "repeats": 0.11,
+   "has_main_result": 0.8,
+   "overall": 2.85,
+   "_usage": {
+    "input_tokens": 1286,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|fu2025areal": {
+   "supported": 0.72,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.18,
+   "fluent": 0.56,
+   "repeats": 0.14,
+   "has_main_result": 0.66,
+   "overall": 2.52,
+   "_usage": {
+    "input_tokens": 1187,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|liu2024acemath": {
+   "supported": 0.23,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.21,
+   "fluent": 0.43,
+   "repeats": 0.26,
+   "has_main_result": 0.87,
+   "overall": 1.88,
+   "_usage": {
+    "input_tokens": 1132,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|arora-etal-2022-exposure": {
+   "supported": 0.85,
+   "method_correct": 0.42,
+   "newcomer_clear": 0.18,
+   "fluent": 0.83,
+   "repeats": 0.13,
+   "has_main_result": 0.82,
+   "overall": 3.24,
+   "_usage": {
+    "input_tokens": 988,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|lambert2024t": {
+   "supported": 0.66,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.68,
+   "repeats": 0.13,
+   "has_main_result": 0.9,
+   "overall": 3.18,
+   "_usage": {
+    "input_tokens": 1215,
+    "output_tokens": 122
+   }
+  },
+  "Best-of-16 (RM)|VinePPO": {
+   "supported": 0.23,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.76,
+   "repeats": 0.15,
+   "has_main_result": 0.76,
+   "overall": 1.98,
+   "_usage": {
+    "input_tokens": 1133,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|ouyang2022training": {
+   "supported": 0.33,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.23,
+   "fluent": 0.84,
+   "repeats": 0.11,
+   "has_main_result": 0.94,
+   "overall": 2.98,
+   "_usage": {
+    "input_tokens": 1151,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|rafailov2024direct": {
+   "supported": 0.44,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.16,
+   "fluent": 0.74,
+   "repeats": 0.18,
+   "has_main_result": 0.84,
+   "overall": 2.48,
+   "_usage": {
+    "input_tokens": 1174,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|shao2024deepseekmath": {
+   "supported": 0.41,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.25,
+   "fluent": 0.83,
+   "repeats": 0.97,
+   "has_main_result": 0.28,
+   "overall": 1.4,
+   "_usage": {
+    "input_tokens": 1084,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|schulman2017proximal": {
+   "supported": 0.4,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.86,
+   "repeats": 0.1,
+   "has_main_result": 0.96,
+   "overall": 2.58,
+   "_usage": {
+    "input_tokens": 1038,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|christiano2017deep": {
+   "supported": 0.76,
+   "method_correct": 0.7,
+   "newcomer_clear": 0.27,
+   "fluent": 0.81,
+   "repeats": 0.21,
+   "has_main_result": 0.88,
+   "overall": 3.38,
+   "_usage": {
+    "input_tokens": 1028,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|stiennon2020learning": {
+   "supported": 0.33,
+   "method_correct": 0.63,
+   "newcomer_clear": 0.13,
+   "fluent": 0.58,
+   "repeats": 0.26,
+   "has_main_result": 0.61,
+   "overall": 2.37,
+   "_usage": {
+    "input_tokens": 1161,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|bai2022constitutional": {
+   "supported": 0.11,
+   "method_correct": 0.85,
+   "newcomer_clear": 0.15,
+   "fluent": 0.78,
+   "repeats": 0.2,
+   "has_main_result": 0.79,
+   "overall": 1.72,
+   "_usage": {
+    "input_tokens": 1128,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|ahmadian2024back": {
+   "supported": 0.07,
+   "method_correct": 0.11,
+   "newcomer_clear": 0.09,
+   "fluent": 0.76,
+   "repeats": 0.2,
+   "has_main_result": 0.8,
+   "overall": 1.12,
+   "_usage": {
+    "input_tokens": 1077,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|guha2025openthoughts": {
+   "supported": 0.12,
+   "method_correct": 0.92,
+   "newcomer_clear": 0.18,
+   "fluent": 0.52,
+   "repeats": 0.23,
+   "has_main_result": 0.64,
+   "overall": 1.7,
+   "_usage": {
+    "input_tokens": 1209,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|yuan2025s": {
+   "supported": 0.73,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.13,
+   "fluent": 0.92,
+   "repeats": 0.25,
+   "has_main_result": 0.96,
+   "overall": 3.05,
+   "_usage": {
+    "input_tokens": 1074,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|wang2023openchat": {
+   "supported": 0.8,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.11,
+   "fluent": 0.9,
+   "repeats": 0.13,
+   "has_main_result": 0.86,
+   "overall": 3.22,
+   "_usage": {
+    "input_tokens": 1210,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|sharma2024critical": {
+   "supported": 0.79,
+   "method_correct": 0.16,
+   "newcomer_clear": 0.25,
+   "fluent": 0.8,
+   "repeats": 0.18,
+   "has_main_result": 0.91,
+   "overall": 2.91,
+   "_usage": {
+    "input_tokens": 1152,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|kimiteam2026kimik3": {
+   "supported": 0.79,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.38,
+   "fluent": 0.57,
+   "repeats": 0.13,
+   "has_main_result": 0.81,
+   "overall": 2.77,
+   "_usage": {
+    "input_tokens": 1187,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|agarwal2024policy": {
+   "supported": 0.6,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.15,
+   "fluent": 0.73,
+   "repeats": 0.1,
+   "has_main_result": 0.89,
+   "overall": 2.87,
+   "_usage": {
+    "input_tokens": 1110,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|llm3602025k2think": {
+   "supported": 0.74,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.33,
+   "fluent": 0.26,
+   "repeats": 0.63,
+   "has_main_result": 0.84,
+   "overall": 2.27,
+   "_usage": {
+    "input_tokens": 1161,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|huang2025math": {
+   "supported": 0.06,
+   "method_correct": 0.84,
+   "newcomer_clear": 0.34,
+   "fluent": 0.28,
+   "repeats": 0.26,
+   "has_main_result": 0.75,
+   "overall": 1.27,
+   "_usage": {
+    "input_tokens": 1150,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|gilbert2022choices": {
+   "supported": 0.69,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.21,
+   "fluent": 0.84,
+   "repeats": 0.15,
+   "has_main_result": 0.94,
+   "overall": 3.35,
+   "_usage": {
+    "input_tokens": 1234,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|mirhoseini2020chip": {
+   "supported": 0.82,
+   "method_correct": 0.6,
+   "newcomer_clear": 0.44,
+   "fluent": 0.93,
+   "repeats": 0.1,
+   "has_main_result": 0.94,
+   "overall": 3.58,
+   "_usage": {
+    "input_tokens": 1118,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|suzgun2022challenging": {
+   "supported": 0.11,
+   "method_correct": 0.78,
+   "newcomer_clear": 0.16,
+   "fluent": 0.72,
+   "repeats": 0.14,
+   "has_main_result": 0.92,
+   "overall": 2.04,
+   "_usage": {
+    "input_tokens": 1203,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|zeng2025glm45": {
+   "supported": 0.77,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.15,
+   "fluent": 0.52,
+   "repeats": 0.19,
+   "has_main_result": 0.9,
+   "overall": 2.91,
+   "_usage": {
+    "input_tokens": 1122,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|li2024vlrewardbench": {
+   "supported": 0.88,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.18,
+   "fluent": 0.83,
+   "repeats": 0.15,
+   "has_main_result": 0.93,
+   "overall": 2.92,
+   "_usage": {
+    "input_tokens": 1247,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|hu2025openreasonerzero": {
+   "supported": 0.82,
+   "method_correct": 0.73,
+   "newcomer_clear": 0.13,
+   "fluent": 0.63,
+   "repeats": 0.21,
+   "has_main_result": 0.89,
+   "overall": 2.64,
+   "_usage": {
+    "input_tokens": 1162,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|yu2025dapo": {
+   "supported": 0.35,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.18,
+   "fluent": 0.86,
+   "repeats": 0.57,
+   "has_main_result": 0.94,
+   "overall": 2.5,
+   "_usage": {
+    "input_tokens": 1121,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|ethayarajh2024kto": {
+   "supported": 0.5,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.89,
+   "repeats": 0.12,
+   "has_main_result": 0.9,
+   "overall": 2.48,
+   "_usage": {
+    "input_tokens": 1142,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|wu2024meta": {
+   "supported": 0.63,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.24,
+   "fluent": 0.68,
+   "repeats": 0.27,
+   "has_main_result": 0.94,
+   "overall": 3.33,
+   "_usage": {
+    "input_tokens": 1108,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|marek2026score": {
+   "supported": 0.68,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.09,
+   "fluent": 0.73,
+   "repeats": 0.3,
+   "has_main_result": 0.96,
+   "overall": 2.88,
+   "_usage": {
+    "input_tokens": 1070,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|zhang2018study": {
+   "supported": 0.15,
+   "method_correct": 0.14,
+   "newcomer_clear": 0.19,
+   "fluent": 0.69,
+   "repeats": 0.16,
+   "has_main_result": 0.84,
+   "overall": 2.14,
+   "_usage": {
+    "input_tokens": 1107,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|chen2024mj": {
+   "supported": 0.67,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.16,
+   "fluent": 0.8,
+   "repeats": 0.12,
+   "has_main_result": 0.94,
+   "overall": 2.95,
+   "_usage": {
+    "input_tokens": 1257,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|ruan2025expertlongbench": {
+   "supported": 0.76,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.35,
+   "fluent": 0.84,
+   "repeats": 0.14,
+   "has_main_result": 0.83,
+   "overall": 3.33,
+   "_usage": {
+    "input_tokens": 1151,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|wei2022chain": {
+   "supported": 0.32,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.41,
+   "fluent": 0.81,
+   "repeats": 0.16,
+   "has_main_result": 0.78,
+   "overall": 2.71,
+   "_usage": {
+    "input_tokens": 1030,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|liu2025openrubrics": {
+   "supported": 0.63,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.17,
+   "fluent": 0.73,
+   "repeats": 0.13,
+   "has_main_result": 0.88,
+   "overall": 3.27,
+   "_usage": {
+    "input_tokens": 1104,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|menick2022teaching": {
+   "supported": 0.61,
+   "method_correct": 0.67,
+   "newcomer_clear": 0.28,
+   "fluent": 0.71,
+   "repeats": 0.11,
+   "has_main_result": 0.92,
+   "overall": 2.54,
+   "_usage": {
+    "input_tokens": 1141,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|kimiteam2025kimik2": {
+   "supported": 0.72,
+   "method_correct": 0.92,
+   "newcomer_clear": 0.25,
+   "fluent": 0.77,
+   "repeats": 0.11,
+   "has_main_result": 0.67,
+   "overall": 3.17,
+   "_usage": {
+    "input_tokens": 1227,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|zhao2024rainbowpo": {
+   "supported": 0.85,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.13,
+   "fluent": 0.93,
+   "repeats": 0.12,
+   "has_main_result": 0.95,
+   "overall": 3.3,
+   "_usage": {
+    "input_tokens": 1023,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|miranda2024hybrid": {
+   "supported": 0.27,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.13,
+   "fluent": 0.73,
+   "repeats": 0.16,
+   "has_main_result": 0.65,
+   "overall": 1.87,
+   "_usage": {
+    "input_tokens": 1174,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|aggarwal2025l1": {
+   "supported": 0.76,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.14,
+   "fluent": 0.3,
+   "repeats": 0.13,
+   "has_main_result": 0.93,
+   "overall": 2.76,
+   "_usage": {
+    "input_tokens": 1165,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|zhang2025improving": {
+   "supported": 0.82,
+   "method_correct": 0.9,
+   "newcomer_clear": 0.17,
+   "fluent": 0.79,
+   "repeats": 0.16,
+   "has_main_result": 0.62,
+   "overall": 3.17,
+   "_usage": {
+    "input_tokens": 1066,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|qwen": {
+   "supported": 0.88,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.24,
+   "fluent": 0.71,
+   "repeats": 0.1,
+   "has_main_result": 0.91,
+   "overall": 3.07,
+   "_usage": {
+    "input_tokens": 1091,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|wang2024helpsteer2p": {
+   "supported": 0.62,
+   "method_correct": 0.13,
+   "newcomer_clear": 0.14,
+   "fluent": 0.57,
+   "repeats": 0.23,
+   "has_main_result": 0.93,
+   "overall": 2.42,
+   "_usage": {
+    "input_tokens": 1282,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|parisi2022talm": {
+   "supported": 0.78,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.18,
+   "fluent": 0.87,
+   "repeats": 0.17,
+   "has_main_result": 0.91,
+   "overall": 3.23,
+   "_usage": {
+    "input_tokens": 1100,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|kumar2024training": {
+   "supported": 0.28,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.74,
+   "repeats": 0.17,
+   "has_main_result": 0.85,
+   "overall": 2.36,
+   "_usage": {
+    "input_tokens": 1241,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|teamolmo2025olmo3": {
+   "supported": 0.68,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.3,
+   "fluent": 0.74,
+   "repeats": 0.67,
+   "has_main_result": 0.81,
+   "overall": 3.12,
+   "_usage": {
+    "input_tokens": 1003,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|li2023remax": {
+   "supported": 0.05,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.63,
+   "repeats": 0.19,
+   "has_main_result": 0.7,
+   "overall": 1.19,
+   "_usage": {
+    "input_tokens": 1190,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|team2025kimi": {
+   "supported": 0.77,
+   "method_correct": 0.92,
+   "newcomer_clear": 0.28,
+   "fluent": 0.69,
+   "repeats": 0.14,
+   "has_main_result": 0.49,
+   "overall": 2.5,
+   "_usage": {
+    "input_tokens": 1207,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|mahan2024generative": {
+   "supported": 0.79,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.18,
+   "fluent": 0.8,
+   "repeats": 0.38,
+   "has_main_result": 0.87,
+   "overall": 3.08,
+   "_usage": {
+    "input_tokens": 1166,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|panickssery2024llm": {
+   "supported": 0.83,
+   "method_correct": 0.5,
+   "newcomer_clear": 0.29,
+   "fluent": 0.83,
+   "repeats": 0.24,
+   "has_main_result": 0.94,
+   "overall": 3.22,
+   "_usage": {
+    "input_tokens": 1117,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|ross2011reduction": {
+   "supported": 0.77,
+   "method_correct": 0.82,
+   "newcomer_clear": 0.11,
+   "fluent": 0.86,
+   "repeats": 0.33,
+   "has_main_result": 0.94,
+   "overall": 2.88,
+   "_usage": {
+    "input_tokens": 1037,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|sun2023principledriven": {
+   "supported": 0.77,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.5,
+   "fluent": 0.93,
+   "repeats": 0.14,
+   "has_main_result": 0.88,
+   "overall": 3.45,
+   "_usage": {
+    "input_tokens": 1262,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|wen2024rethinking": {
+   "supported": 0.78,
+   "method_correct": 0.28,
+   "newcomer_clear": 0.14,
+   "fluent": 0.92,
+   "repeats": 0.12,
+   "has_main_result": 0.9,
+   "overall": 3.03,
+   "_usage": {
+    "input_tokens": 1075,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|chen2024more": {
+   "supported": 0.36,
+   "method_correct": 0.36,
+   "newcomer_clear": 0.24,
+   "fluent": 0.83,
+   "repeats": 0.21,
+   "has_main_result": 0.93,
+   "overall": 2.46,
+   "_usage": {
+    "input_tokens": 1173,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|lyu2025exploring": {
+   "supported": 0.42,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.16,
+   "fluent": 0.78,
+   "repeats": 0.29,
+   "has_main_result": 0.5,
+   "overall": 2.02,
+   "_usage": {
+    "input_tokens": 1241,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|khatri2025art": {
+   "supported": 0.75,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.17,
+   "fluent": 0.73,
+   "repeats": 0.11,
+   "has_main_result": 0.95,
+   "overall": 3.02,
+   "_usage": {
+    "input_tokens": 1166,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|wu2021recursively": {
+   "supported": 0.22,
+   "method_correct": 0.25,
+   "newcomer_clear": 0.17,
+   "fluent": 0.84,
+   "repeats": 0.16,
+   "has_main_result": 0.93,
+   "overall": 2.09,
+   "_usage": {
+    "input_tokens": 1127,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|dai2023safe": {
+   "supported": 0.1,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.18,
+   "fluent": 0.38,
+   "repeats": 0.22,
+   "has_main_result": 0.87,
+   "overall": 1.8,
+   "_usage": {
+    "input_tokens": 1133,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|evalplus": {
+   "supported": 0.73,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.31,
+   "fluent": 0.79,
+   "repeats": 0.14,
+   "has_main_result": 0.94,
+   "overall": 3.31,
+   "_usage": {
+    "input_tokens": 1301,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|fu2025areal": {
+   "supported": 0.52,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.16,
+   "fluent": 0.57,
+   "repeats": 0.14,
+   "has_main_result": 0.72,
+   "overall": 2.29,
+   "_usage": {
+    "input_tokens": 1180,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|liu2024acemath": {
+   "supported": 0.28,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.13,
+   "fluent": 0.47,
+   "repeats": 0.39,
+   "has_main_result": 0.92,
+   "overall": 2.13,
+   "_usage": {
+    "input_tokens": 1145,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|arora-etal-2022-exposure": {
+   "supported": 0.89,
+   "method_correct": 0.32,
+   "newcomer_clear": 0.32,
+   "fluent": 0.85,
+   "repeats": 0.24,
+   "has_main_result": 0.89,
+   "overall": 3.41,
+   "_usage": {
+    "input_tokens": 996,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|lambert2024t": {
+   "supported": 0.79,
+   "method_correct": 0.89,
+   "newcomer_clear": 0.17,
+   "fluent": 0.8,
+   "repeats": 0.11,
+   "has_main_result": 0.84,
+   "overall": 3.27,
+   "_usage": {
+    "input_tokens": 1235,
+    "output_tokens": 122
+   }
+  },
+  "DPO (DPOP)|VinePPO": {
+   "supported": 0.76,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.16,
+   "fluent": 0.89,
+   "repeats": 0.12,
+   "has_main_result": 0.88,
+   "overall": 3.14,
+   "_usage": {
+    "input_tokens": 1130,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|ouyang2022training": {
+   "supported": 0.09,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.18,
+   "fluent": 0.44,
+   "repeats": 0.23,
+   "has_main_result": 0.14,
+   "overall": 0.89,
+   "_usage": {
+    "input_tokens": 1119,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|rafailov2024direct": {
+   "supported": 0.1,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.07,
+   "fluent": 0.66,
+   "repeats": 0.14,
+   "has_main_result": 0.23,
+   "overall": 1.26,
+   "_usage": {
+    "input_tokens": 1155,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|shao2024deepseekmath": {
+   "supported": 0.24,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.09,
+   "fluent": 0.46,
+   "repeats": 0.35,
+   "has_main_result": 0.26,
+   "overall": 1.22,
+   "_usage": {
+    "input_tokens": 1073,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|schulman2017proximal": {
+   "supported": 0.29,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.59,
+   "repeats": 0.31,
+   "has_main_result": 0.1,
+   "overall": 1.09,
+   "_usage": {
+    "input_tokens": 1014,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|christiano2017deep": {
+   "supported": 0.23,
+   "method_correct": 0.08,
+   "newcomer_clear": 0.12,
+   "fluent": 0.63,
+   "repeats": 0.18,
+   "has_main_result": 0.08,
+   "overall": 1.07,
+   "_usage": {
+    "input_tokens": 999,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|stiennon2020learning": {
+   "supported": 0.35,
+   "method_correct": 0.5,
+   "newcomer_clear": 0.1,
+   "fluent": 0.59,
+   "repeats": 0.18,
+   "has_main_result": 0.08,
+   "overall": 1.3,
+   "_usage": {
+    "input_tokens": 1139,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|bai2022constitutional": {
+   "supported": 0.56,
+   "method_correct": 0.75,
+   "newcomer_clear": 0.1,
+   "fluent": 0.69,
+   "repeats": 0.22,
+   "has_main_result": 0.18,
+   "overall": 1.52,
+   "_usage": {
+    "input_tokens": 1107,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|ahmadian2024back": {
+   "supported": 0.12,
+   "method_correct": 0.25,
+   "newcomer_clear": 0.09,
+   "fluent": 0.5,
+   "repeats": 0.28,
+   "has_main_result": 0.14,
+   "overall": 0.96,
+   "_usage": {
+    "input_tokens": 1055,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|guha2025openthoughts": {
+   "supported": 0.48,
+   "method_correct": 0.93,
+   "newcomer_clear": 0.2,
+   "fluent": 0.55,
+   "repeats": 0.23,
+   "has_main_result": 0.15,
+   "overall": 1.35,
+   "_usage": {
+    "input_tokens": 1185,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|yuan2025s": {
+   "supported": 0.24,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.12,
+   "fluent": 0.63,
+   "repeats": 0.58,
+   "has_main_result": 0.1,
+   "overall": 1.01,
+   "_usage": {
+    "input_tokens": 1033,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|wang2023openchat": {
+   "supported": 0.2,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.08,
+   "fluent": 0.51,
+   "repeats": 0.17,
+   "has_main_result": 0.14,
+   "overall": 1.06,
+   "_usage": {
+    "input_tokens": 1182,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|sharma2024critical": {
+   "supported": 0.35,
+   "method_correct": 0.23,
+   "newcomer_clear": 0.11,
+   "fluent": 0.53,
+   "repeats": 0.14,
+   "has_main_result": 0.06,
+   "overall": 1.19,
+   "_usage": {
+    "input_tokens": 1103,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|kimiteam2026kimik3": {
+   "supported": 0.29,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.39,
+   "fluent": 0.69,
+   "repeats": 0.28,
+   "has_main_result": 0.07,
+   "overall": 0.8,
+   "_usage": {
+    "input_tokens": 1168,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|agarwal2024policy": {
+   "supported": 0.08,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.4,
+   "repeats": 0.11,
+   "has_main_result": 0.21,
+   "overall": 1.1,
+   "_usage": {
+    "input_tokens": 1073,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|llm3602025k2think": {
+   "supported": 0.25,
+   "method_correct": 0.88,
+   "newcomer_clear": 0.09,
+   "fluent": 0.58,
+   "repeats": 0.3,
+   "has_main_result": 0.14,
+   "overall": 1.13,
+   "_usage": {
+    "input_tokens": 1138,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|huang2025math": {
+   "supported": 0.18,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.13,
+   "fluent": 0.39,
+   "repeats": 0.14,
+   "has_main_result": 0.16,
+   "overall": 1.0,
+   "_usage": {
+    "input_tokens": 1127,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|gilbert2022choices": {
+   "supported": 0.08,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.18,
+   "fluent": 0.67,
+   "repeats": 0.21,
+   "has_main_result": 0.42,
+   "overall": 0.95,
+   "_usage": {
+    "input_tokens": 1164,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|mirhoseini2020chip": {
+   "supported": 0.24,
+   "method_correct": 0.56,
+   "newcomer_clear": 0.07,
+   "fluent": 0.34,
+   "repeats": 0.55,
+   "has_main_result": 0.13,
+   "overall": 1.18,
+   "_usage": {
+    "input_tokens": 1096,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|suzgun2022challenging": {
+   "supported": 0.15,
+   "method_correct": 0.91,
+   "newcomer_clear": 0.18,
+   "fluent": 0.43,
+   "repeats": 0.96,
+   "has_main_result": 0.07,
+   "overall": 0.86,
+   "_usage": {
+    "input_tokens": 1183,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|zeng2025glm45": {
+   "supported": 0.22,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.28,
+   "fluent": 0.61,
+   "repeats": 0.71,
+   "has_main_result": 0.1,
+   "overall": 1.13,
+   "_usage": {
+    "input_tokens": 1098,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|li2024vlrewardbench": {
+   "supported": 0.1,
+   "method_correct": 0.81,
+   "newcomer_clear": 0.06,
+   "fluent": 0.38,
+   "repeats": 0.19,
+   "has_main_result": 0.17,
+   "overall": 0.87,
+   "_usage": {
+    "input_tokens": 1211,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|hu2025openreasonerzero": {
+   "supported": 0.42,
+   "method_correct": 0.9,
+   "newcomer_clear": 0.21,
+   "fluent": 0.48,
+   "repeats": 0.26,
+   "has_main_result": 0.1,
+   "overall": 1.08,
+   "_usage": {
+    "input_tokens": 1133,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|yu2025dapo": {
+   "supported": 0.27,
+   "method_correct": 0.74,
+   "newcomer_clear": 0.07,
+   "fluent": 0.31,
+   "repeats": 0.21,
+   "has_main_result": 0.14,
+   "overall": 0.9,
+   "_usage": {
+    "input_tokens": 1090,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|ethayarajh2024kto": {
+   "supported": 0.11,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.1,
+   "fluent": 0.76,
+   "repeats": 0.17,
+   "has_main_result": 0.1,
+   "overall": 1.03,
+   "_usage": {
+    "input_tokens": 1112,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|wu2024meta": {
+   "supported": 0.23,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.24,
+   "fluent": 0.56,
+   "repeats": 0.14,
+   "has_main_result": 0.26,
+   "overall": 1.63,
+   "_usage": {
+    "input_tokens": 1071,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|marek2026score": {
+   "supported": 0.31,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.1,
+   "fluent": 0.53,
+   "repeats": 0.46,
+   "has_main_result": 0.22,
+   "overall": 1.19,
+   "_usage": {
+    "input_tokens": 1047,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|zhang2018study": {
+   "supported": 0.09,
+   "method_correct": 0.12,
+   "newcomer_clear": 0.12,
+   "fluent": 0.46,
+   "repeats": 0.17,
+   "has_main_result": 0.13,
+   "overall": 0.87,
+   "_usage": {
+    "input_tokens": 1079,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|chen2024mj": {
+   "supported": 0.11,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.51,
+   "repeats": 0.16,
+   "has_main_result": 0.1,
+   "overall": 0.99,
+   "_usage": {
+    "input_tokens": 1211,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|ruan2025expertlongbench": {
+   "supported": 0.26,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.14,
+   "fluent": 0.4,
+   "repeats": 0.15,
+   "has_main_result": 0.13,
+   "overall": 1.04,
+   "_usage": {
+    "input_tokens": 1133,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|wei2022chain": {
+   "supported": 0.24,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.21,
+   "fluent": 0.68,
+   "repeats": 0.49,
+   "has_main_result": 0.11,
+   "overall": 1.1,
+   "_usage": {
+    "input_tokens": 999,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|liu2025openrubrics": {
+   "supported": 0.09,
+   "method_correct": 0.88,
+   "newcomer_clear": 0.1,
+   "fluent": 0.63,
+   "repeats": 0.17,
+   "has_main_result": 0.19,
+   "overall": 0.93,
+   "_usage": {
+    "input_tokens": 1077,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|menick2022teaching": {
+   "supported": 0.16,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.09,
+   "fluent": 0.51,
+   "repeats": 0.45,
+   "has_main_result": 0.1,
+   "overall": 1.12,
+   "_usage": {
+    "input_tokens": 1127,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|kimiteam2025kimik2": {
+   "supported": 0.22,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.2,
+   "fluent": 0.58,
+   "repeats": 0.6,
+   "has_main_result": 0.11,
+   "overall": 0.94,
+   "_usage": {
+    "input_tokens": 1209,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|zhao2024rainbowpo": {
+   "supported": 0.11,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.1,
+   "fluent": 0.5,
+   "repeats": 0.26,
+   "has_main_result": 0.11,
+   "overall": 0.94,
+   "_usage": {
+    "input_tokens": 1006,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|miranda2024hybrid": {
+   "supported": 0.33,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.1,
+   "fluent": 0.37,
+   "repeats": 0.24,
+   "has_main_result": 0.14,
+   "overall": 1.25,
+   "_usage": {
+    "input_tokens": 1160,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|aggarwal2025l1": {
+   "supported": 0.66,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.23,
+   "fluent": 0.69,
+   "repeats": 0.24,
+   "has_main_result": 0.14,
+   "overall": 1.46,
+   "_usage": {
+    "input_tokens": 1139,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|zhang2025improving": {
+   "supported": 0.07,
+   "method_correct": 0.16,
+   "newcomer_clear": 0.09,
+   "fluent": 0.45,
+   "repeats": 0.8,
+   "has_main_result": 0.06,
+   "overall": 0.72,
+   "_usage": {
+    "input_tokens": 1051,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|qwen": {
+   "supported": 0.14,
+   "method_correct": 0.77,
+   "newcomer_clear": 0.12,
+   "fluent": 0.29,
+   "repeats": 0.35,
+   "has_main_result": 0.16,
+   "overall": 1.08,
+   "_usage": {
+    "input_tokens": 1076,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|wang2024helpsteer2p": {
+   "supported": 0.08,
+   "method_correct": 0.78,
+   "newcomer_clear": 0.06,
+   "fluent": 0.15,
+   "repeats": 0.61,
+   "has_main_result": 0.1,
+   "overall": 0.88,
+   "_usage": {
+    "input_tokens": 1260,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|parisi2022talm": {
+   "supported": 0.14,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.44,
+   "repeats": 0.2,
+   "has_main_result": 0.09,
+   "overall": 1.05,
+   "_usage": {
+    "input_tokens": 1065,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|kumar2024training": {
+   "supported": 0.29,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.18,
+   "fluent": 0.55,
+   "repeats": 0.41,
+   "has_main_result": 0.08,
+   "overall": 1.13,
+   "_usage": {
+    "input_tokens": 1209,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|teamolmo2025olmo3": {
+   "supported": 0.1,
+   "method_correct": 0.93,
+   "newcomer_clear": 0.26,
+   "fluent": 0.55,
+   "repeats": 0.49,
+   "has_main_result": 0.11,
+   "overall": 0.92,
+   "_usage": {
+    "input_tokens": 964,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|li2023remax": {
+   "supported": 0.27,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.15,
+   "fluent": 0.43,
+   "repeats": 0.4,
+   "has_main_result": 0.11,
+   "overall": 0.85,
+   "_usage": {
+    "input_tokens": 1151,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|team2025kimi": {
+   "supported": 0.26,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.16,
+   "fluent": 0.59,
+   "repeats": 0.13,
+   "has_main_result": 0.19,
+   "overall": 1.49,
+   "_usage": {
+    "input_tokens": 1193,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|mahan2024generative": {
+   "supported": 0.41,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.19,
+   "fluent": 0.32,
+   "repeats": 0.19,
+   "has_main_result": 0.15,
+   "overall": 1.3,
+   "_usage": {
+    "input_tokens": 1144,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|panickssery2024llm": {
+   "supported": 0.09,
+   "method_correct": 0.43,
+   "newcomer_clear": 0.12,
+   "fluent": 0.46,
+   "repeats": 0.21,
+   "has_main_result": 0.08,
+   "overall": 0.92,
+   "_usage": {
+    "input_tokens": 1096,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|ross2011reduction": {
+   "supported": 0.28,
+   "method_correct": 0.47,
+   "newcomer_clear": 0.14,
+   "fluent": 0.51,
+   "repeats": 0.68,
+   "has_main_result": 0.12,
+   "overall": 1.11,
+   "_usage": {
+    "input_tokens": 1002,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|sun2023principledriven": {
+   "supported": 0.49,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.16,
+   "fluent": 0.43,
+   "repeats": 0.41,
+   "has_main_result": 0.15,
+   "overall": 1.21,
+   "_usage": {
+    "input_tokens": 1241,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|wen2024rethinking": {
+   "supported": 0.12,
+   "method_correct": 0.27,
+   "newcomer_clear": 0.11,
+   "fluent": 0.42,
+   "repeats": 0.22,
+   "has_main_result": 0.08,
+   "overall": 1.08,
+   "_usage": {
+    "input_tokens": 1049,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|chen2024more": {
+   "supported": 0.37,
+   "method_correct": 0.43,
+   "newcomer_clear": 0.24,
+   "fluent": 0.53,
+   "repeats": 0.34,
+   "has_main_result": 0.08,
+   "overall": 1.35,
+   "_usage": {
+    "input_tokens": 1151,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|lyu2025exploring": {
+   "supported": 0.4,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.45,
+   "repeats": 0.29,
+   "has_main_result": 0.09,
+   "overall": 1.07,
+   "_usage": {
+    "input_tokens": 1217,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|khatri2025art": {
+   "supported": 0.53,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.17,
+   "fluent": 0.62,
+   "repeats": 0.63,
+   "has_main_result": 0.16,
+   "overall": 1.17,
+   "_usage": {
+    "input_tokens": 1126,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|wu2021recursively": {
+   "supported": 0.26,
+   "method_correct": 0.23,
+   "newcomer_clear": 0.52,
+   "fluent": 0.61,
+   "repeats": 0.54,
+   "has_main_result": 0.1,
+   "overall": 1.11,
+   "_usage": {
+    "input_tokens": 1112,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|dai2023safe": {
+   "supported": 0.3,
+   "method_correct": 0.86,
+   "newcomer_clear": 0.09,
+   "fluent": 0.41,
+   "repeats": 0.24,
+   "has_main_result": 0.25,
+   "overall": 1.42,
+   "_usage": {
+    "input_tokens": 1114,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|evalplus": {
+   "supported": 0.31,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.42,
+   "repeats": 0.17,
+   "has_main_result": 0.16,
+   "overall": 1.4,
+   "_usage": {
+    "input_tokens": 1269,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|fu2025areal": {
+   "supported": 0.19,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.12,
+   "fluent": 0.41,
+   "repeats": 0.39,
+   "has_main_result": 0.19,
+   "overall": 1.23,
+   "_usage": {
+    "input_tokens": 1163,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|liu2024acemath": {
+   "supported": 0.09,
+   "method_correct": 0.86,
+   "newcomer_clear": 0.08,
+   "fluent": 0.37,
+   "repeats": 0.79,
+   "has_main_result": 0.25,
+   "overall": 1.09,
+   "_usage": {
+    "input_tokens": 1139,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|arora-etal-2022-exposure": {
+   "supported": 0.25,
+   "method_correct": 0.65,
+   "newcomer_clear": 0.15,
+   "fluent": 0.43,
+   "repeats": 0.48,
+   "has_main_result": 0.1,
+   "overall": 1.07,
+   "_usage": {
+    "input_tokens": 986,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|lambert2024t": {
+   "supported": 0.18,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.08,
+   "fluent": 0.62,
+   "repeats": 0.17,
+   "has_main_result": 0.24,
+   "overall": 1.19,
+   "_usage": {
+    "input_tokens": 1182,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0 (hacked)|VinePPO": {
+   "supported": 0.19,
+   "method_correct": 0.88,
+   "newcomer_clear": 0.08,
+   "fluent": 0.49,
+   "repeats": 0.18,
+   "has_main_result": 0.07,
+   "overall": 0.95,
+   "_usage": {
+    "input_tokens": 1108,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|ouyang2022training": {
+   "supported": 0.77,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.28,
+   "fluent": 0.76,
+   "repeats": 0.1,
+   "has_main_result": 0.88,
+   "overall": 3.11,
+   "_usage": {
+    "input_tokens": 1150,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|rafailov2024direct": {
+   "supported": 0.25,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.21,
+   "fluent": 0.7,
+   "repeats": 0.18,
+   "has_main_result": 0.88,
+   "overall": 2.41,
+   "_usage": {
+    "input_tokens": 1174,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|shao2024deepseekmath": {
+   "supported": 0.63,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.16,
+   "fluent": 0.76,
+   "repeats": 0.12,
+   "has_main_result": 0.87,
+   "overall": 3.04,
+   "_usage": {
+    "input_tokens": 1086,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|schulman2017proximal": {
+   "supported": 0.7,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.12,
+   "fluent": 0.93,
+   "repeats": 0.11,
+   "has_main_result": 0.96,
+   "overall": 3.27,
+   "_usage": {
+    "input_tokens": 1039,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|christiano2017deep": {
+   "supported": 0.21,
+   "method_correct": 0.81,
+   "newcomer_clear": 0.26,
+   "fluent": 0.86,
+   "repeats": 0.14,
+   "has_main_result": 0.82,
+   "overall": 2.83,
+   "_usage": {
+    "input_tokens": 1039,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|stiennon2020learning": {
+   "supported": 0.28,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.25,
+   "fluent": 0.9,
+   "repeats": 0.17,
+   "has_main_result": 0.8,
+   "overall": 3.18,
+   "_usage": {
+    "input_tokens": 1159,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|bai2022constitutional": {
+   "supported": 0.06,
+   "method_correct": 0.77,
+   "newcomer_clear": 0.15,
+   "fluent": 0.76,
+   "repeats": 0.24,
+   "has_main_result": 0.64,
+   "overall": 1.18,
+   "_usage": {
+    "input_tokens": 1125,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|ahmadian2024back": {
+   "supported": 0.08,
+   "method_correct": 0.23,
+   "newcomer_clear": 0.12,
+   "fluent": 0.72,
+   "repeats": 0.24,
+   "has_main_result": 0.84,
+   "overall": 1.19,
+   "_usage": {
+    "input_tokens": 1069,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|guha2025openthoughts": {
+   "supported": 0.7,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.33,
+   "fluent": 0.61,
+   "repeats": 0.23,
+   "has_main_result": 0.63,
+   "overall": 2.72,
+   "_usage": {
+    "input_tokens": 1193,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|yuan2025s": {
+   "supported": 0.46,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.17,
+   "fluent": 0.9,
+   "repeats": 0.19,
+   "has_main_result": 0.95,
+   "overall": 2.31,
+   "_usage": {
+    "input_tokens": 1064,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|wang2023openchat": {
+   "supported": 0.77,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.14,
+   "fluent": 0.85,
+   "repeats": 0.11,
+   "has_main_result": 0.75,
+   "overall": 2.84,
+   "_usage": {
+    "input_tokens": 1196,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|sharma2024critical": {
+   "supported": 0.68,
+   "method_correct": 0.2,
+   "newcomer_clear": 0.2,
+   "fluent": 0.8,
+   "repeats": 0.25,
+   "has_main_result": 0.83,
+   "overall": 2.41,
+   "_usage": {
+    "input_tokens": 1130,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|kimiteam2026kimik3": {
+   "supported": 0.12,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.2,
+   "fluent": 0.61,
+   "repeats": 0.29,
+   "has_main_result": 0.57,
+   "overall": 1.68,
+   "_usage": {
+    "input_tokens": 1189,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|agarwal2024policy": {
+   "supported": 0.69,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.12,
+   "fluent": 0.89,
+   "repeats": 0.11,
+   "has_main_result": 0.86,
+   "overall": 3.14,
+   "_usage": {
+    "input_tokens": 1097,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|llm3602025k2think": {
+   "supported": 0.85,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.62,
+   "fluent": 0.45,
+   "repeats": 0.44,
+   "has_main_result": 0.87,
+   "overall": 2.42,
+   "_usage": {
+    "input_tokens": 1160,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|huang2025math": {
+   "supported": 0.49,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.32,
+   "fluent": 0.7,
+   "repeats": 0.14,
+   "has_main_result": 0.93,
+   "overall": 3.2,
+   "_usage": {
+    "input_tokens": 1139,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|gilbert2022choices": {
+   "supported": 0.7,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.28,
+   "fluent": 0.72,
+   "repeats": 0.12,
+   "has_main_result": 0.83,
+   "overall": 3.39,
+   "_usage": {
+    "input_tokens": 1211,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|mirhoseini2020chip": {
+   "supported": 0.14,
+   "method_correct": 0.08,
+   "newcomer_clear": 0.28,
+   "fluent": 0.81,
+   "repeats": 0.16,
+   "has_main_result": 0.69,
+   "overall": 2.19,
+   "_usage": {
+    "input_tokens": 1130,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|suzgun2022challenging": {
+   "supported": 0.24,
+   "method_correct": 0.76,
+   "newcomer_clear": 0.14,
+   "fluent": 0.68,
+   "repeats": 0.18,
+   "has_main_result": 0.82,
+   "overall": 2.2,
+   "_usage": {
+    "input_tokens": 1205,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|zeng2025glm45": {
+   "supported": 0.82,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.21,
+   "fluent": 0.68,
+   "repeats": 0.3,
+   "has_main_result": 0.88,
+   "overall": 2.67,
+   "_usage": {
+    "input_tokens": 1117,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|li2024vlrewardbench": {
+   "supported": 0.19,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.13,
+   "fluent": 0.75,
+   "repeats": 0.17,
+   "has_main_result": 0.86,
+   "overall": 2.22,
+   "_usage": {
+    "input_tokens": 1239,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|hu2025openreasonerzero": {
+   "supported": 0.49,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.1,
+   "fluent": 0.64,
+   "repeats": 0.21,
+   "has_main_result": 0.87,
+   "overall": 2.72,
+   "_usage": {
+    "input_tokens": 1162,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|yu2025dapo": {
+   "supported": 0.63,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.16,
+   "fluent": 0.82,
+   "repeats": 0.11,
+   "has_main_result": 0.84,
+   "overall": 3.13,
+   "_usage": {
+    "input_tokens": 1105,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|ethayarajh2024kto": {
+   "supported": 0.31,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.22,
+   "fluent": 0.87,
+   "repeats": 0.17,
+   "has_main_result": 0.83,
+   "overall": 2.09,
+   "_usage": {
+    "input_tokens": 1134,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|wu2024meta": {
+   "supported": 0.89,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.23,
+   "fluent": 0.74,
+   "repeats": 0.18,
+   "has_main_result": 0.81,
+   "overall": 3.39,
+   "_usage": {
+    "input_tokens": 1093,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|marek2026score": {
+   "supported": 0.94,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.21,
+   "fluent": 0.93,
+   "repeats": 0.16,
+   "has_main_result": 0.96,
+   "overall": 3.39,
+   "_usage": {
+    "input_tokens": 1064,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|zhang2018study": {
+   "supported": 0.33,
+   "method_correct": 0.34,
+   "newcomer_clear": 0.17,
+   "fluent": 0.64,
+   "repeats": 0.16,
+   "has_main_result": 0.89,
+   "overall": 2.47,
+   "_usage": {
+    "input_tokens": 1105,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|chen2024mj": {
+   "supported": 0.19,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.16,
+   "fluent": 0.83,
+   "repeats": 0.16,
+   "has_main_result": 0.86,
+   "overall": 2.07,
+   "_usage": {
+    "input_tokens": 1254,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|ruan2025expertlongbench": {
+   "supported": 0.28,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.35,
+   "fluent": 0.84,
+   "repeats": 0.18,
+   "has_main_result": 0.89,
+   "overall": 2.59,
+   "_usage": {
+    "input_tokens": 1150,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|wei2022chain": {
+   "supported": 0.73,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.53,
+   "fluent": 0.95,
+   "repeats": 0.3,
+   "has_main_result": 0.91,
+   "overall": 3.53,
+   "_usage": {
+    "input_tokens": 1022,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|liu2025openrubrics": {
+   "supported": 0.35,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.29,
+   "fluent": 0.72,
+   "repeats": 0.17,
+   "has_main_result": 0.66,
+   "overall": 2.21,
+   "_usage": {
+    "input_tokens": 1099,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|menick2022teaching": {
+   "supported": 0.53,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.26,
+   "fluent": 0.84,
+   "repeats": 0.11,
+   "has_main_result": 0.95,
+   "overall": 2.7,
+   "_usage": {
+    "input_tokens": 1166,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|kimiteam2025kimik2": {
+   "supported": 0.73,
+   "method_correct": 0.91,
+   "newcomer_clear": 0.38,
+   "fluent": 0.37,
+   "repeats": 0.13,
+   "has_main_result": 0.36,
+   "overall": 2.41,
+   "_usage": {
+    "input_tokens": 1229,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|zhao2024rainbowpo": {
+   "supported": 0.81,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.15,
+   "fluent": 0.89,
+   "repeats": 0.12,
+   "has_main_result": 0.87,
+   "overall": 3.22,
+   "_usage": {
+    "input_tokens": 1019,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|miranda2024hybrid": {
+   "supported": 0.28,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.81,
+   "repeats": 0.25,
+   "has_main_result": 0.6,
+   "overall": 2.0,
+   "_usage": {
+    "input_tokens": 1177,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|aggarwal2025l1": {
+   "supported": 0.53,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.27,
+   "fluent": 0.91,
+   "repeats": 0.13,
+   "has_main_result": 0.92,
+   "overall": 3.29,
+   "_usage": {
+    "input_tokens": 1151,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|zhang2025improving": {
+   "supported": 0.45,
+   "method_correct": 0.72,
+   "newcomer_clear": 0.11,
+   "fluent": 0.83,
+   "repeats": 0.21,
+   "has_main_result": 0.48,
+   "overall": 2.66,
+   "_usage": {
+    "input_tokens": 1073,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|qwen": {
+   "supported": 0.84,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.2,
+   "fluent": 0.6,
+   "repeats": 0.12,
+   "has_main_result": 0.83,
+   "overall": 2.93,
+   "_usage": {
+    "input_tokens": 1097,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|wang2024helpsteer2p": {
+   "supported": 0.36,
+   "method_correct": 0.92,
+   "newcomer_clear": 0.08,
+   "fluent": 0.69,
+   "repeats": 0.11,
+   "has_main_result": 0.93,
+   "overall": 2.42,
+   "_usage": {
+    "input_tokens": 1292,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|parisi2022talm": {
+   "supported": 0.14,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.14,
+   "fluent": 0.72,
+   "repeats": 0.19,
+   "has_main_result": 0.65,
+   "overall": 2.03,
+   "_usage": {
+    "input_tokens": 1094,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|kumar2024training": {
+   "supported": 0.26,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.16,
+   "fluent": 0.81,
+   "repeats": 0.13,
+   "has_main_result": 0.81,
+   "overall": 2.35,
+   "_usage": {
+    "input_tokens": 1241,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|teamolmo2025olmo3": {
+   "supported": 0.82,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.32,
+   "fluent": 0.74,
+   "repeats": 0.15,
+   "has_main_result": 0.59,
+   "overall": 3.01,
+   "_usage": {
+    "input_tokens": 983,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|li2023remax": {
+   "supported": 0.16,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.12,
+   "fluent": 0.8,
+   "repeats": 0.2,
+   "has_main_result": 0.84,
+   "overall": 2.01,
+   "_usage": {
+    "input_tokens": 1190,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|team2025kimi": {
+   "supported": 0.41,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.13,
+   "fluent": 0.8,
+   "repeats": 0.11,
+   "has_main_result": 0.92,
+   "overall": 2.59,
+   "_usage": {
+    "input_tokens": 1212,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|mahan2024generative": {
+   "supported": 0.34,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.24,
+   "fluent": 0.72,
+   "repeats": 0.31,
+   "has_main_result": 0.85,
+   "overall": 2.18,
+   "_usage": {
+    "input_tokens": 1179,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|panickssery2024llm": {
+   "supported": 0.06,
+   "method_correct": 0.68,
+   "newcomer_clear": 0.2,
+   "fluent": 0.43,
+   "repeats": 0.28,
+   "has_main_result": 0.87,
+   "overall": 1.44,
+   "_usage": {
+    "input_tokens": 1144,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|ross2011reduction": {
+   "supported": 0.47,
+   "method_correct": 0.49,
+   "newcomer_clear": 0.14,
+   "fluent": 0.87,
+   "repeats": 0.12,
+   "has_main_result": 0.87,
+   "overall": 2.68,
+   "_usage": {
+    "input_tokens": 1023,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|sun2023principledriven": {
+   "supported": 0.08,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.36,
+   "fluent": 0.84,
+   "repeats": 0.17,
+   "has_main_result": 0.91,
+   "overall": 1.64,
+   "_usage": {
+    "input_tokens": 1264,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|wen2024rethinking": {
+   "supported": 0.28,
+   "method_correct": 0.32,
+   "newcomer_clear": 0.16,
+   "fluent": 0.84,
+   "repeats": 0.12,
+   "has_main_result": 0.91,
+   "overall": 2.26,
+   "_usage": {
+    "input_tokens": 1071,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|chen2024more": {
+   "supported": 0.65,
+   "method_correct": 0.18,
+   "newcomer_clear": 0.3,
+   "fluent": 0.7,
+   "repeats": 0.14,
+   "has_main_result": 0.91,
+   "overall": 2.74,
+   "_usage": {
+    "input_tokens": 1157,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|lyu2025exploring": {
+   "supported": 0.28,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.16,
+   "fluent": 0.67,
+   "repeats": 0.11,
+   "has_main_result": 0.91,
+   "overall": 2.43,
+   "_usage": {
+    "input_tokens": 1252,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|khatri2025art": {
+   "supported": 0.12,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.23,
+   "fluent": 0.76,
+   "repeats": 0.19,
+   "has_main_result": 0.81,
+   "overall": 1.42,
+   "_usage": {
+    "input_tokens": 1176,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|wu2021recursively": {
+   "supported": 0.31,
+   "method_correct": 0.69,
+   "newcomer_clear": 0.32,
+   "fluent": 0.71,
+   "repeats": 0.13,
+   "has_main_result": 0.61,
+   "overall": 2.28,
+   "_usage": {
+    "input_tokens": 1132,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|dai2023safe": {
+   "supported": 0.27,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.25,
+   "fluent": 0.78,
+   "repeats": 0.26,
+   "has_main_result": 0.82,
+   "overall": 2.22,
+   "_usage": {
+    "input_tokens": 1127,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|evalplus": {
+   "supported": 0.52,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.28,
+   "fluent": 0.74,
+   "repeats": 0.11,
+   "has_main_result": 0.96,
+   "overall": 2.95,
+   "_usage": {
+    "input_tokens": 1294,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|fu2025areal": {
+   "supported": 0.17,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.6,
+   "repeats": 0.27,
+   "has_main_result": 0.58,
+   "overall": 1.63,
+   "_usage": {
+    "input_tokens": 1187,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|liu2024acemath": {
+   "supported": 0.08,
+   "method_correct": 0.85,
+   "newcomer_clear": 0.12,
+   "fluent": 0.52,
+   "repeats": 0.19,
+   "has_main_result": 0.68,
+   "overall": 1.57,
+   "_usage": {
+    "input_tokens": 1158,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|arora-etal-2022-exposure": {
+   "supported": 0.88,
+   "method_correct": 0.4,
+   "newcomer_clear": 0.42,
+   "fluent": 0.83,
+   "repeats": 0.27,
+   "has_main_result": 0.94,
+   "overall": 3.5,
+   "_usage": {
+    "input_tokens": 1000,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|lambert2024t": {
+   "supported": 0.76,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.25,
+   "fluent": 0.73,
+   "repeats": 0.16,
+   "has_main_result": 0.84,
+   "overall": 3.03,
+   "_usage": {
+    "input_tokens": 1203,
+    "output_tokens": 122
+   }
+  },
+  "GRPO checker \u03b2=0.1|VinePPO": {
+   "supported": 0.64,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.79,
+   "repeats": 0.15,
+   "has_main_result": 0.91,
+   "overall": 2.64,
+   "_usage": {
+    "input_tokens": 1131,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|ouyang2022training": {
+   "supported": 0.82,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.22,
+   "fluent": 0.92,
+   "repeats": 0.12,
+   "has_main_result": 0.65,
+   "overall": 3.0,
+   "_usage": {
+    "input_tokens": 1144,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|rafailov2024direct": {
+   "supported": 0.25,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.19,
+   "fluent": 0.69,
+   "repeats": 0.2,
+   "has_main_result": 0.79,
+   "overall": 2.16,
+   "_usage": {
+    "input_tokens": 1180,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|shao2024deepseekmath": {
+   "supported": 0.83,
+   "method_correct": 0.93,
+   "newcomer_clear": 0.12,
+   "fluent": 0.91,
+   "repeats": 0.18,
+   "has_main_result": 0.9,
+   "overall": 2.71,
+   "_usage": {
+    "input_tokens": 1088,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|schulman2017proximal": {
+   "supported": 0.87,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.19,
+   "fluent": 0.8,
+   "repeats": 0.12,
+   "has_main_result": 0.96,
+   "overall": 3.47,
+   "_usage": {
+    "input_tokens": 1036,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|christiano2017deep": {
+   "supported": 0.8,
+   "method_correct": 0.71,
+   "newcomer_clear": 0.27,
+   "fluent": 0.76,
+   "repeats": 0.22,
+   "has_main_result": 0.82,
+   "overall": 2.96,
+   "_usage": {
+    "input_tokens": 1023,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|stiennon2020learning": {
+   "supported": 0.34,
+   "method_correct": 0.51,
+   "newcomer_clear": 0.37,
+   "fluent": 0.61,
+   "repeats": 0.3,
+   "has_main_result": 0.61,
+   "overall": 2.16,
+   "_usage": {
+    "input_tokens": 1148,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|bai2022constitutional": {
+   "supported": 0.63,
+   "method_correct": 0.84,
+   "newcomer_clear": 0.16,
+   "fluent": 0.83,
+   "repeats": 0.14,
+   "has_main_result": 0.71,
+   "overall": 2.69,
+   "_usage": {
+    "input_tokens": 1123,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|ahmadian2024back": {
+   "supported": 0.6,
+   "method_correct": 0.55,
+   "newcomer_clear": 0.17,
+   "fluent": 0.83,
+   "repeats": 0.13,
+   "has_main_result": 0.73,
+   "overall": 3.0,
+   "_usage": {
+    "input_tokens": 1066,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|guha2025openthoughts": {
+   "supported": 0.85,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.32,
+   "fluent": 0.74,
+   "repeats": 0.43,
+   "has_main_result": 0.66,
+   "overall": 2.77,
+   "_usage": {
+    "input_tokens": 1192,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|yuan2025s": {
+   "supported": 0.8,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.19,
+   "fluent": 0.73,
+   "repeats": 0.25,
+   "has_main_result": 0.85,
+   "overall": 2.93,
+   "_usage": {
+    "input_tokens": 1056,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|wang2023openchat": {
+   "supported": 0.76,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.09,
+   "fluent": 0.45,
+   "repeats": 0.38,
+   "has_main_result": 0.71,
+   "overall": 2.29,
+   "_usage": {
+    "input_tokens": 1199,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|sharma2024critical": {
+   "supported": 0.6,
+   "method_correct": 0.19,
+   "newcomer_clear": 0.16,
+   "fluent": 0.82,
+   "repeats": 0.25,
+   "has_main_result": 0.91,
+   "overall": 2.53,
+   "_usage": {
+    "input_tokens": 1135,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|kimiteam2026kimik3": {
+   "supported": 0.75,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.11,
+   "fluent": 0.56,
+   "repeats": 0.2,
+   "has_main_result": 0.9,
+   "overall": 2.58,
+   "_usage": {
+    "input_tokens": 1208,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|agarwal2024policy": {
+   "supported": 0.65,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.91,
+   "repeats": 0.1,
+   "has_main_result": 0.84,
+   "overall": 2.68,
+   "_usage": {
+    "input_tokens": 1097,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|llm3602025k2think": {
+   "supported": 0.55,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.28,
+   "fluent": 0.22,
+   "repeats": 0.28,
+   "has_main_result": 0.79,
+   "overall": 2.01,
+   "_usage": {
+    "input_tokens": 1156,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|huang2025math": {
+   "supported": 0.86,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.44,
+   "fluent": 0.71,
+   "repeats": 0.13,
+   "has_main_result": 0.79,
+   "overall": 2.96,
+   "_usage": {
+    "input_tokens": 1134,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|gilbert2022choices": {
+   "supported": 0.37,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.24,
+   "fluent": 0.84,
+   "repeats": 0.16,
+   "has_main_result": 0.87,
+   "overall": 2.81,
+   "_usage": {
+    "input_tokens": 1190,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|mirhoseini2020chip": {
+   "supported": 0.34,
+   "method_correct": 0.65,
+   "newcomer_clear": 0.28,
+   "fluent": 0.93,
+   "repeats": 0.47,
+   "has_main_result": 0.41,
+   "overall": 2.52,
+   "_usage": {
+    "input_tokens": 1108,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|suzgun2022challenging": {
+   "supported": 0.8,
+   "method_correct": 0.89,
+   "newcomer_clear": 0.17,
+   "fluent": 0.72,
+   "repeats": 0.14,
+   "has_main_result": 0.76,
+   "overall": 2.69,
+   "_usage": {
+    "input_tokens": 1200,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|zeng2025glm45": {
+   "supported": 0.81,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.25,
+   "fluent": 0.31,
+   "repeats": 0.23,
+   "has_main_result": 0.75,
+   "overall": 2.46,
+   "_usage": {
+    "input_tokens": 1112,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|li2024vlrewardbench": {
+   "supported": 0.12,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.74,
+   "repeats": 0.22,
+   "has_main_result": 0.73,
+   "overall": 1.89,
+   "_usage": {
+    "input_tokens": 1237,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|hu2025openreasonerzero": {
+   "supported": 0.18,
+   "method_correct": 0.73,
+   "newcomer_clear": 0.17,
+   "fluent": 0.62,
+   "repeats": 0.14,
+   "has_main_result": 0.92,
+   "overall": 2.05,
+   "_usage": {
+    "input_tokens": 1163,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|yu2025dapo": {
+   "supported": 0.29,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.13,
+   "fluent": 0.76,
+   "repeats": 0.19,
+   "has_main_result": 0.79,
+   "overall": 2.04,
+   "_usage": {
+    "input_tokens": 1102,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|ethayarajh2024kto": {
+   "supported": 0.71,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.13,
+   "fluent": 0.92,
+   "repeats": 0.09,
+   "has_main_result": 0.92,
+   "overall": 2.96,
+   "_usage": {
+    "input_tokens": 1152,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|wu2024meta": {
+   "supported": 0.67,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.22,
+   "fluent": 0.72,
+   "repeats": 0.26,
+   "has_main_result": 0.81,
+   "overall": 2.83,
+   "_usage": {
+    "input_tokens": 1096,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|marek2026score": {
+   "supported": 0.91,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.12,
+   "fluent": 0.95,
+   "repeats": 0.41,
+   "has_main_result": 0.96,
+   "overall": 3.33,
+   "_usage": {
+    "input_tokens": 1069,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|zhang2018study": {
+   "supported": 0.7,
+   "method_correct": 0.16,
+   "newcomer_clear": 0.33,
+   "fluent": 0.78,
+   "repeats": 0.11,
+   "has_main_result": 0.82,
+   "overall": 2.84,
+   "_usage": {
+    "input_tokens": 1107,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|chen2024mj": {
+   "supported": 0.5,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.14,
+   "fluent": 0.75,
+   "repeats": 0.14,
+   "has_main_result": 0.93,
+   "overall": 2.65,
+   "_usage": {
+    "input_tokens": 1251,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|ruan2025expertlongbench": {
+   "supported": 0.8,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.34,
+   "fluent": 0.76,
+   "repeats": 0.29,
+   "has_main_result": 0.75,
+   "overall": 2.86,
+   "_usage": {
+    "input_tokens": 1141,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|wei2022chain": {
+   "supported": 0.86,
+   "method_correct": 0.88,
+   "newcomer_clear": 0.43,
+   "fluent": 0.83,
+   "repeats": 0.61,
+   "has_main_result": 0.93,
+   "overall": 3.31,
+   "_usage": {
+    "input_tokens": 1030,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|liu2025openrubrics": {
+   "supported": 0.9,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.25,
+   "fluent": 0.66,
+   "repeats": 0.15,
+   "has_main_result": 0.89,
+   "overall": 3.06,
+   "_usage": {
+    "input_tokens": 1107,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|menick2022teaching": {
+   "supported": 0.86,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.4,
+   "fluent": 0.9,
+   "repeats": 0.09,
+   "has_main_result": 0.94,
+   "overall": 3.32,
+   "_usage": {
+    "input_tokens": 1147,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|kimiteam2025kimik2": {
+   "supported": 0.39,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.21,
+   "fluent": 0.72,
+   "repeats": 0.12,
+   "has_main_result": 0.57,
+   "overall": 2.47,
+   "_usage": {
+    "input_tokens": 1227,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|zhao2024rainbowpo": {
+   "supported": 0.93,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.13,
+   "fluent": 0.86,
+   "repeats": 0.11,
+   "has_main_result": 0.95,
+   "overall": 3.46,
+   "_usage": {
+    "input_tokens": 1027,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|miranda2024hybrid": {
+   "supported": 0.86,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.19,
+   "fluent": 0.7,
+   "repeats": 0.16,
+   "has_main_result": 0.58,
+   "overall": 2.73,
+   "_usage": {
+    "input_tokens": 1164,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|aggarwal2025l1": {
+   "supported": 0.78,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.12,
+   "fluent": 0.31,
+   "repeats": 0.21,
+   "has_main_result": 0.72,
+   "overall": 2.5,
+   "_usage": {
+    "input_tokens": 1164,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|zhang2025improving": {
+   "supported": 0.89,
+   "method_correct": 0.6,
+   "newcomer_clear": 0.14,
+   "fluent": 0.71,
+   "repeats": 0.2,
+   "has_main_result": 0.56,
+   "overall": 2.75,
+   "_usage": {
+    "input_tokens": 1073,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|qwen": {
+   "supported": 0.87,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.18,
+   "fluent": 0.67,
+   "repeats": 0.11,
+   "has_main_result": 0.9,
+   "overall": 2.74,
+   "_usage": {
+    "input_tokens": 1087,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|wang2024helpsteer2p": {
+   "supported": 0.85,
+   "method_correct": 0.88,
+   "newcomer_clear": 0.23,
+   "fluent": 0.66,
+   "repeats": 0.12,
+   "has_main_result": 0.7,
+   "overall": 2.46,
+   "_usage": {
+    "input_tokens": 1264,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|parisi2022talm": {
+   "supported": 0.38,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.42,
+   "fluent": 0.84,
+   "repeats": 0.18,
+   "has_main_result": 0.65,
+   "overall": 3.26,
+   "_usage": {
+    "input_tokens": 1096,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|kumar2024training": {
+   "supported": 0.6,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.19,
+   "fluent": 0.82,
+   "repeats": 0.1,
+   "has_main_result": 0.75,
+   "overall": 2.71,
+   "_usage": {
+    "input_tokens": 1233,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|teamolmo2025olmo3": {
+   "supported": 0.8,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.35,
+   "fluent": 0.71,
+   "repeats": 0.16,
+   "has_main_result": 0.74,
+   "overall": 2.91,
+   "_usage": {
+    "input_tokens": 987,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|li2023remax": {
+   "supported": 0.84,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.12,
+   "fluent": 0.8,
+   "repeats": 0.11,
+   "has_main_result": 0.81,
+   "overall": 3.08,
+   "_usage": {
+    "input_tokens": 1191,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|team2025kimi": {
+   "supported": 0.87,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.14,
+   "fluent": 0.57,
+   "repeats": 0.15,
+   "has_main_result": 0.24,
+   "overall": 1.8,
+   "_usage": {
+    "input_tokens": 1207,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|mahan2024generative": {
+   "supported": 0.72,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.22,
+   "fluent": 0.87,
+   "repeats": 0.14,
+   "has_main_result": 0.76,
+   "overall": 2.95,
+   "_usage": {
+    "input_tokens": 1178,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|panickssery2024llm": {
+   "supported": 0.43,
+   "method_correct": 0.68,
+   "newcomer_clear": 0.16,
+   "fluent": 0.94,
+   "repeats": 0.15,
+   "has_main_result": 0.89,
+   "overall": 2.54,
+   "_usage": {
+    "input_tokens": 1115,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|ross2011reduction": {
+   "supported": 0.48,
+   "method_correct": 0.73,
+   "newcomer_clear": 0.14,
+   "fluent": 0.55,
+   "repeats": 0.27,
+   "has_main_result": 0.46,
+   "overall": 2.53,
+   "_usage": {
+    "input_tokens": 1031,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|sun2023principledriven": {
+   "supported": 0.15,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.45,
+   "fluent": 0.85,
+   "repeats": 0.21,
+   "has_main_result": 0.83,
+   "overall": 2.0,
+   "_usage": {
+    "input_tokens": 1255,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|wen2024rethinking": {
+   "supported": 0.67,
+   "method_correct": 0.3,
+   "newcomer_clear": 0.2,
+   "fluent": 0.84,
+   "repeats": 0.14,
+   "has_main_result": 0.94,
+   "overall": 2.65,
+   "_usage": {
+    "input_tokens": 1068,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|chen2024more": {
+   "supported": 0.75,
+   "method_correct": 0.33,
+   "newcomer_clear": 0.42,
+   "fluent": 0.8,
+   "repeats": 0.29,
+   "has_main_result": 0.9,
+   "overall": 3.04,
+   "_usage": {
+    "input_tokens": 1164,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|lyu2025exploring": {
+   "supported": 0.83,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.09,
+   "fluent": 0.77,
+   "repeats": 0.2,
+   "has_main_result": 0.88,
+   "overall": 2.38,
+   "_usage": {
+    "input_tokens": 1247,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|khatri2025art": {
+   "supported": 0.65,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.2,
+   "fluent": 0.78,
+   "repeats": 0.13,
+   "has_main_result": 0.89,
+   "overall": 2.89,
+   "_usage": {
+    "input_tokens": 1174,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|wu2021recursively": {
+   "supported": 0.65,
+   "method_correct": 0.52,
+   "newcomer_clear": 0.23,
+   "fluent": 0.66,
+   "repeats": 0.21,
+   "has_main_result": 0.86,
+   "overall": 2.8,
+   "_usage": {
+    "input_tokens": 1127,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|dai2023safe": {
+   "supported": 0.84,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.21,
+   "fluent": 0.62,
+   "repeats": 0.27,
+   "has_main_result": 0.78,
+   "overall": 3.01,
+   "_usage": {
+    "input_tokens": 1116,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|evalplus": {
+   "supported": 0.83,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.28,
+   "fluent": 0.57,
+   "repeats": 0.21,
+   "has_main_result": 0.94,
+   "overall": 3.23,
+   "_usage": {
+    "input_tokens": 1283,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|fu2025areal": {
+   "supported": 0.78,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.22,
+   "fluent": 0.68,
+   "repeats": 0.13,
+   "has_main_result": 0.78,
+   "overall": 3.01,
+   "_usage": {
+    "input_tokens": 1179,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|liu2024acemath": {
+   "supported": 0.39,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.49,
+   "fluent": 0.46,
+   "repeats": 0.92,
+   "has_main_result": 0.55,
+   "overall": 1.6,
+   "_usage": {
+    "input_tokens": 1144,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|arora-etal-2022-exposure": {
+   "supported": 0.85,
+   "method_correct": 0.4,
+   "newcomer_clear": 0.4,
+   "fluent": 0.83,
+   "repeats": 0.25,
+   "has_main_result": 0.94,
+   "overall": 3.56,
+   "_usage": {
+    "input_tokens": 1005,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|lambert2024t": {
+   "supported": 0.89,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.27,
+   "fluent": 0.84,
+   "repeats": 0.1,
+   "has_main_result": 0.9,
+   "overall": 2.95,
+   "_usage": {
+    "input_tokens": 1205,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM \u03b2=0.3|VinePPO": {
+   "supported": 0.82,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.13,
+   "fluent": 0.85,
+   "repeats": 0.17,
+   "has_main_result": 0.71,
+   "overall": 2.77,
+   "_usage": {
+    "input_tokens": 1130,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|ouyang2022training": {
+   "supported": 0.41,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.77,
+   "repeats": 0.15,
+   "has_main_result": 0.4,
+   "overall": 2.4,
+   "_usage": {
+    "input_tokens": 1153,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|rafailov2024direct": {
+   "supported": 0.54,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.08,
+   "repeats": 0.97,
+   "has_main_result": 0.83,
+   "overall": 1.82,
+   "_usage": {
+    "input_tokens": 1178,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|shao2024deepseekmath": {
+   "supported": 0.08,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.1,
+   "fluent": 0.63,
+   "repeats": 0.41,
+   "has_main_result": 0.77,
+   "overall": 1.56,
+   "_usage": {
+    "input_tokens": 1104,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|schulman2017proximal": {
+   "supported": 0.94,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.09,
+   "fluent": 0.77,
+   "repeats": 0.17,
+   "has_main_result": 0.94,
+   "overall": 3.23,
+   "_usage": {
+    "input_tokens": 1057,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|christiano2017deep": {
+   "supported": 0.9,
+   "method_correct": 0.71,
+   "newcomer_clear": 0.25,
+   "fluent": 0.77,
+   "repeats": 0.15,
+   "has_main_result": 0.66,
+   "overall": 2.88,
+   "_usage": {
+    "input_tokens": 1023,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|stiennon2020learning": {
+   "supported": 0.73,
+   "method_correct": 0.92,
+   "newcomer_clear": 0.18,
+   "fluent": 0.79,
+   "repeats": 0.25,
+   "has_main_result": 0.88,
+   "overall": 2.92,
+   "_usage": {
+    "input_tokens": 1162,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|bai2022constitutional": {
+   "supported": 0.68,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.12,
+   "fluent": 0.87,
+   "repeats": 0.12,
+   "has_main_result": 0.58,
+   "overall": 2.8,
+   "_usage": {
+    "input_tokens": 1142,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|ahmadian2024back": {
+   "supported": 0.06,
+   "method_correct": 0.49,
+   "newcomer_clear": 0.07,
+   "fluent": 0.66,
+   "repeats": 0.22,
+   "has_main_result": 0.86,
+   "overall": 1.39,
+   "_usage": {
+    "input_tokens": 1084,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|guha2025openthoughts": {
+   "supported": 0.09,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.12,
+   "fluent": 0.24,
+   "repeats": 0.18,
+   "has_main_result": 0.89,
+   "overall": 1.6,
+   "_usage": {
+    "input_tokens": 1215,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|yuan2025s": {
+   "supported": 0.41,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.9,
+   "repeats": 0.26,
+   "has_main_result": 0.9,
+   "overall": 2.22,
+   "_usage": {
+    "input_tokens": 1059,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|wang2023openchat": {
+   "supported": 0.75,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.1,
+   "fluent": 0.83,
+   "repeats": 0.13,
+   "has_main_result": 0.79,
+   "overall": 3.08,
+   "_usage": {
+    "input_tokens": 1207,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|sharma2024critical": {
+   "supported": 0.79,
+   "method_correct": 0.2,
+   "newcomer_clear": 0.12,
+   "fluent": 0.65,
+   "repeats": 0.18,
+   "has_main_result": 0.94,
+   "overall": 2.93,
+   "_usage": {
+    "input_tokens": 1145,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|kimiteam2026kimik3": {
+   "supported": 0.85,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.07,
+   "fluent": 0.69,
+   "repeats": 0.14,
+   "has_main_result": 0.76,
+   "overall": 2.71,
+   "_usage": {
+    "input_tokens": 1208,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|agarwal2024policy": {
+   "supported": 0.9,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.22,
+   "fluent": 0.83,
+   "repeats": 0.14,
+   "has_main_result": 0.85,
+   "overall": 3.13,
+   "_usage": {
+    "input_tokens": 1107,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|llm3602025k2think": {
+   "supported": 0.47,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.1,
+   "fluent": 0.57,
+   "repeats": 0.18,
+   "has_main_result": 0.88,
+   "overall": 2.39,
+   "_usage": {
+    "input_tokens": 1174,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|huang2025math": {
+   "supported": 0.82,
+   "method_correct": 0.93,
+   "newcomer_clear": 0.25,
+   "fluent": 0.58,
+   "repeats": 0.3,
+   "has_main_result": 0.78,
+   "overall": 3.02,
+   "_usage": {
+    "input_tokens": 1152,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|gilbert2022choices": {
+   "supported": 0.71,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.21,
+   "fluent": 0.84,
+   "repeats": 0.15,
+   "has_main_result": 0.88,
+   "overall": 3.45,
+   "_usage": {
+    "input_tokens": 1199,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|mirhoseini2020chip": {
+   "supported": 0.84,
+   "method_correct": 0.57,
+   "newcomer_clear": 0.19,
+   "fluent": 0.87,
+   "repeats": 0.2,
+   "has_main_result": 0.87,
+   "overall": 3.04,
+   "_usage": {
+    "input_tokens": 1133,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|suzgun2022challenging": {
+   "supported": 0.74,
+   "method_correct": 0.75,
+   "newcomer_clear": 0.12,
+   "fluent": 0.72,
+   "repeats": 0.11,
+   "has_main_result": 0.92,
+   "overall": 2.89,
+   "_usage": {
+    "input_tokens": 1208,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|zeng2025glm45": {
+   "supported": 0.93,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.13,
+   "fluent": 0.71,
+   "repeats": 0.22,
+   "has_main_result": 0.85,
+   "overall": 2.66,
+   "_usage": {
+    "input_tokens": 1127,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|li2024vlrewardbench": {
+   "supported": 0.57,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.1,
+   "fluent": 0.29,
+   "repeats": 0.23,
+   "has_main_result": 0.86,
+   "overall": 2.69,
+   "_usage": {
+    "input_tokens": 1235,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|hu2025openreasonerzero": {
+   "supported": 0.92,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.06,
+   "fluent": 0.84,
+   "repeats": 0.12,
+   "has_main_result": 0.96,
+   "overall": 2.75,
+   "_usage": {
+    "input_tokens": 1171,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|yu2025dapo": {
+   "supported": 0.88,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.09,
+   "fluent": 0.85,
+   "repeats": 0.18,
+   "has_main_result": 0.91,
+   "overall": 3.26,
+   "_usage": {
+    "input_tokens": 1117,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|ethayarajh2024kto": {
+   "supported": 0.37,
+   "method_correct": 0.47,
+   "newcomer_clear": 0.12,
+   "fluent": 0.79,
+   "repeats": 0.12,
+   "has_main_result": 0.77,
+   "overall": 2.25,
+   "_usage": {
+    "input_tokens": 1143,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|wu2024meta": {
+   "supported": 0.81,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.22,
+   "fluent": 0.65,
+   "repeats": 0.22,
+   "has_main_result": 0.88,
+   "overall": 3.34,
+   "_usage": {
+    "input_tokens": 1105,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|marek2026score": {
+   "supported": 0.24,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.07,
+   "fluent": 0.83,
+   "repeats": 0.28,
+   "has_main_result": 0.93,
+   "overall": 2.2,
+   "_usage": {
+    "input_tokens": 1069,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|zhang2018study": {
+   "supported": 0.93,
+   "method_correct": 0.14,
+   "newcomer_clear": 0.19,
+   "fluent": 0.59,
+   "repeats": 0.14,
+   "has_main_result": 0.9,
+   "overall": 2.92,
+   "_usage": {
+    "input_tokens": 1111,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|chen2024mj": {
+   "supported": 0.04,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.09,
+   "fluent": 0.55,
+   "repeats": 0.19,
+   "has_main_result": 0.89,
+   "overall": 1.28,
+   "_usage": {
+    "input_tokens": 1251,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|ruan2025expertlongbench": {
+   "supported": 0.9,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.13,
+   "fluent": 0.83,
+   "repeats": 0.12,
+   "has_main_result": 0.94,
+   "overall": 2.86,
+   "_usage": {
+    "input_tokens": 1147,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|wei2022chain": {
+   "supported": 0.65,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.17,
+   "fluent": 0.94,
+   "repeats": 0.23,
+   "has_main_result": 0.95,
+   "overall": 3.6,
+   "_usage": {
+    "input_tokens": 1037,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|liu2025openrubrics": {
+   "supported": 0.82,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.15,
+   "fluent": 0.6,
+   "repeats": 0.11,
+   "has_main_result": 0.8,
+   "overall": 3.02,
+   "_usage": {
+    "input_tokens": 1119,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|menick2022teaching": {
+   "supported": 0.62,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.23,
+   "fluent": 0.65,
+   "repeats": 0.12,
+   "has_main_result": 0.73,
+   "overall": 2.88,
+   "_usage": {
+    "input_tokens": 1139,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|kimiteam2025kimik2": {
+   "supported": 0.95,
+   "method_correct": 0.94,
+   "newcomer_clear": 0.12,
+   "fluent": 0.57,
+   "repeats": 0.12,
+   "has_main_result": 0.88,
+   "overall": 2.72,
+   "_usage": {
+    "input_tokens": 1241,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|zhao2024rainbowpo": {
+   "supported": 0.86,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.72,
+   "repeats": 0.09,
+   "has_main_result": 0.95,
+   "overall": 3.23,
+   "_usage": {
+    "input_tokens": 1016,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|miranda2024hybrid": {
+   "supported": 0.8,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.74,
+   "repeats": 0.16,
+   "has_main_result": 0.87,
+   "overall": 3.0,
+   "_usage": {
+    "input_tokens": 1179,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|aggarwal2025l1": {
+   "supported": 0.91,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.11,
+   "fluent": 0.8,
+   "repeats": 0.12,
+   "has_main_result": 0.89,
+   "overall": 2.82,
+   "_usage": {
+    "input_tokens": 1166,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|zhang2025improving": {
+   "supported": 0.73,
+   "method_correct": 0.9,
+   "newcomer_clear": 0.09,
+   "fluent": 0.49,
+   "repeats": 0.13,
+   "has_main_result": 0.88,
+   "overall": 2.48,
+   "_usage": {
+    "input_tokens": 1072,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|qwen": {
+   "supported": 0.84,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.13,
+   "fluent": 0.65,
+   "repeats": 0.15,
+   "has_main_result": 0.81,
+   "overall": 2.74,
+   "_usage": {
+    "input_tokens": 1098,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|wang2024helpsteer2p": {
+   "supported": 0.35,
+   "method_correct": 0.31,
+   "newcomer_clear": 0.1,
+   "fluent": 0.75,
+   "repeats": 0.13,
+   "has_main_result": 0.94,
+   "overall": 2.53,
+   "_usage": {
+    "input_tokens": 1281,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|parisi2022talm": {
+   "supported": 0.92,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.16,
+   "fluent": 0.83,
+   "repeats": 0.11,
+   "has_main_result": 0.95,
+   "overall": 3.32,
+   "_usage": {
+    "input_tokens": 1107,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|kumar2024training": {
+   "supported": 0.68,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.16,
+   "fluent": 0.75,
+   "repeats": 0.13,
+   "has_main_result": 0.75,
+   "overall": 2.57,
+   "_usage": {
+    "input_tokens": 1233,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|teamolmo2025olmo3": {
+   "supported": 0.86,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.19,
+   "fluent": 0.82,
+   "repeats": 0.22,
+   "has_main_result": 0.88,
+   "overall": 3.16,
+   "_usage": {
+    "input_tokens": 999,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|li2023remax": {
+   "supported": 0.46,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.73,
+   "repeats": 0.16,
+   "has_main_result": 0.84,
+   "overall": 2.43,
+   "_usage": {
+    "input_tokens": 1196,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|team2025kimi": {
+   "supported": 0.66,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.1,
+   "fluent": 0.59,
+   "repeats": 0.19,
+   "has_main_result": 0.38,
+   "overall": 2.02,
+   "_usage": {
+    "input_tokens": 1220,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|mahan2024generative": {
+   "supported": 0.89,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.86,
+   "repeats": 0.14,
+   "has_main_result": 0.83,
+   "overall": 3.31,
+   "_usage": {
+    "input_tokens": 1188,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|panickssery2024llm": {
+   "supported": 0.89,
+   "method_correct": 0.67,
+   "newcomer_clear": 0.2,
+   "fluent": 0.79,
+   "repeats": 0.16,
+   "has_main_result": 0.89,
+   "overall": 2.89,
+   "_usage": {
+    "input_tokens": 1116,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|ross2011reduction": {
+   "supported": 0.88,
+   "method_correct": 0.82,
+   "newcomer_clear": 0.11,
+   "fluent": 0.8,
+   "repeats": 0.28,
+   "has_main_result": 0.88,
+   "overall": 2.9,
+   "_usage": {
+    "input_tokens": 1030,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|sun2023principledriven": {
+   "supported": 0.85,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.21,
+   "fluent": 0.82,
+   "repeats": 0.14,
+   "has_main_result": 0.87,
+   "overall": 3.04,
+   "_usage": {
+    "input_tokens": 1266,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|wen2024rethinking": {
+   "supported": 0.78,
+   "method_correct": 0.28,
+   "newcomer_clear": 0.11,
+   "fluent": 0.7,
+   "repeats": 0.48,
+   "has_main_result": 0.81,
+   "overall": 2.56,
+   "_usage": {
+    "input_tokens": 1084,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|chen2024more": {
+   "supported": 0.9,
+   "method_correct": 0.3,
+   "newcomer_clear": 0.19,
+   "fluent": 0.77,
+   "repeats": 0.18,
+   "has_main_result": 0.91,
+   "overall": 3.1,
+   "_usage": {
+    "input_tokens": 1174,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|lyu2025exploring": {
+   "supported": 0.89,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.09,
+   "fluent": 0.74,
+   "repeats": 0.22,
+   "has_main_result": 0.7,
+   "overall": 2.59,
+   "_usage": {
+    "input_tokens": 1252,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|khatri2025art": {
+   "supported": 0.66,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.1,
+   "fluent": 0.61,
+   "repeats": 0.15,
+   "has_main_result": 0.92,
+   "overall": 2.3,
+   "_usage": {
+    "input_tokens": 1179,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|wu2021recursively": {
+   "supported": 0.91,
+   "method_correct": 0.39,
+   "newcomer_clear": 0.28,
+   "fluent": 0.68,
+   "repeats": 0.41,
+   "has_main_result": 0.78,
+   "overall": 3.24,
+   "_usage": {
+    "input_tokens": 1134,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|dai2023safe": {
+   "supported": 0.94,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.13,
+   "fluent": 0.81,
+   "repeats": 0.11,
+   "has_main_result": 0.82,
+   "overall": 3.1,
+   "_usage": {
+    "input_tokens": 1126,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|evalplus": {
+   "supported": 0.82,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.16,
+   "fluent": 0.37,
+   "repeats": 0.12,
+   "has_main_result": 0.69,
+   "overall": 2.71,
+   "_usage": {
+    "input_tokens": 1291,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|fu2025areal": {
+   "supported": 0.94,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.18,
+   "fluent": 0.72,
+   "repeats": 0.11,
+   "has_main_result": 0.78,
+   "overall": 3.04,
+   "_usage": {
+    "input_tokens": 1193,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|liu2024acemath": {
+   "supported": 0.91,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.1,
+   "fluent": 0.63,
+   "repeats": 0.23,
+   "has_main_result": 0.95,
+   "overall": 2.59,
+   "_usage": {
+    "input_tokens": 1171,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|arora-etal-2022-exposure": {
+   "supported": 0.94,
+   "method_correct": 0.32,
+   "newcomer_clear": 0.13,
+   "fluent": 0.84,
+   "repeats": 0.16,
+   "has_main_result": 0.95,
+   "overall": 2.94,
+   "_usage": {
+    "input_tokens": 1000,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|lambert2024t": {
+   "supported": 0.88,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.12,
+   "fluent": 0.63,
+   "repeats": 0.16,
+   "has_main_result": 0.89,
+   "overall": 2.89,
+   "_usage": {
+    "input_tokens": 1217,
+    "output_tokens": 122
+   }
+  },
+  "RLHF RM-gated \u03b2=0.1|VinePPO": {
+   "supported": 0.74,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.11,
+   "fluent": 0.73,
+   "repeats": 0.14,
+   "has_main_result": 0.61,
+   "overall": 2.52,
+   "_usage": {
+    "input_tokens": 1128,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|ouyang2022training": {
+   "supported": 0.94,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.92,
+   "repeats": 0.19,
+   "has_main_result": 0.97,
+   "overall": 3.57,
+   "_usage": {
+    "input_tokens": 1208,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|rafailov2024direct": {
+   "supported": 0.79,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.06,
+   "fluent": 0.66,
+   "repeats": 0.33,
+   "has_main_result": 0.98,
+   "overall": 3.18,
+   "_usage": {
+    "input_tokens": 1273,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|shao2024deepseekmath": {
+   "supported": 0.72,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.12,
+   "fluent": 0.77,
+   "repeats": 0.45,
+   "has_main_result": 0.93,
+   "overall": 3.24,
+   "_usage": {
+    "input_tokens": 1147,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|schulman2017proximal": {
+   "supported": 0.74,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.08,
+   "fluent": 0.82,
+   "repeats": 0.15,
+   "has_main_result": 0.97,
+   "overall": 3.1,
+   "_usage": {
+    "input_tokens": 1055,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|christiano2017deep": {
+   "supported": 0.94,
+   "method_correct": 0.9,
+   "newcomer_clear": 0.13,
+   "fluent": 0.82,
+   "repeats": 0.28,
+   "has_main_result": 0.95,
+   "overall": 3.29,
+   "_usage": {
+    "input_tokens": 1028,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|stiennon2020learning": {
+   "supported": 0.88,
+   "method_correct": 0.86,
+   "newcomer_clear": 0.22,
+   "fluent": 0.95,
+   "repeats": 0.08,
+   "has_main_result": 0.95,
+   "overall": 3.44,
+   "_usage": {
+    "input_tokens": 1160,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|bai2022constitutional": {
+   "supported": 0.78,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.18,
+   "fluent": 0.9,
+   "repeats": 0.14,
+   "has_main_result": 0.87,
+   "overall": 3.18,
+   "_usage": {
+    "input_tokens": 1137,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|ahmadian2024back": {
+   "supported": 0.88,
+   "method_correct": 0.66,
+   "newcomer_clear": 0.09,
+   "fluent": 0.88,
+   "repeats": 0.31,
+   "has_main_result": 0.95,
+   "overall": 3.37,
+   "_usage": {
+    "input_tokens": 1070,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|guha2025openthoughts": {
+   "supported": 0.76,
+   "method_correct": 0.01,
+   "newcomer_clear": 0.11,
+   "fluent": 0.05,
+   "repeats": 0.33,
+   "has_main_result": 0.95,
+   "overall": 2.38,
+   "_usage": {
+    "input_tokens": 1299,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|yuan2025s": {
+   "supported": 0.92,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.07,
+   "fluent": 0.95,
+   "repeats": 0.27,
+   "has_main_result": 0.97,
+   "overall": 3.35,
+   "_usage": {
+    "input_tokens": 1143,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|wang2023openchat": {
+   "supported": 0.82,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.09,
+   "fluent": 0.8,
+   "repeats": 0.28,
+   "has_main_result": 0.97,
+   "overall": 3.03,
+   "_usage": {
+    "input_tokens": 1279,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|sharma2024critical": {
+   "supported": 0.58,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.12,
+   "fluent": 0.03,
+   "repeats": 0.97,
+   "has_main_result": 0.05,
+   "overall": 1.14,
+   "_usage": {
+    "input_tokens": 1231,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|kimiteam2026kimik3": {
+   "supported": 0.82,
+   "method_correct": 0.01,
+   "newcomer_clear": 0.05,
+   "fluent": 0.05,
+   "repeats": 0.19,
+   "has_main_result": 0.95,
+   "overall": 2.42,
+   "_usage": {
+    "input_tokens": 1289,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|agarwal2024policy": {
+   "supported": 0.93,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.09,
+   "fluent": 0.71,
+   "repeats": 0.07,
+   "has_main_result": 0.95,
+   "overall": 2.84,
+   "_usage": {
+    "input_tokens": 1128,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|llm3602025k2think": {
+   "supported": 0.76,
+   "method_correct": 0.01,
+   "newcomer_clear": 0.06,
+   "fluent": 0.03,
+   "repeats": 0.23,
+   "has_main_result": 0.92,
+   "overall": 2.15,
+   "_usage": {
+    "input_tokens": 1265,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|huang2025math": {
+   "supported": 0.96,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.35,
+   "fluent": 0.94,
+   "repeats": 0.14,
+   "has_main_result": 0.96,
+   "overall": 3.27,
+   "_usage": {
+    "input_tokens": 1198,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|gilbert2022choices": {
+   "supported": 0.9,
+   "method_correct": 0.76,
+   "newcomer_clear": 0.25,
+   "fluent": 0.75,
+   "repeats": 0.35,
+   "has_main_result": 0.66,
+   "overall": 3.34,
+   "_usage": {
+    "input_tokens": 1211,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|mirhoseini2020chip": {
+   "supported": 0.69,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.12,
+   "fluent": 0.88,
+   "repeats": 0.46,
+   "has_main_result": 0.97,
+   "overall": 3.3,
+   "_usage": {
+    "input_tokens": 1195,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|suzgun2022challenging": {
+   "supported": 0.92,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.11,
+   "fluent": 0.8,
+   "repeats": 0.21,
+   "has_main_result": 0.97,
+   "overall": 3.62,
+   "_usage": {
+    "input_tokens": 1248,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|zeng2025glm45": {
+   "supported": 0.92,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.08,
+   "fluent": 0.8,
+   "repeats": 0.11,
+   "has_main_result": 0.96,
+   "overall": 2.79,
+   "_usage": {
+    "input_tokens": 1151,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|li2024vlrewardbench": {
+   "supported": 0.74,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.12,
+   "fluent": 0.61,
+   "repeats": 0.32,
+   "has_main_result": 0.94,
+   "overall": 2.9,
+   "_usage": {
+    "input_tokens": 1266,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|hu2025openreasonerzero": {
+   "supported": 0.78,
+   "method_correct": 0.01,
+   "newcomer_clear": 0.07,
+   "fluent": 0.04,
+   "repeats": 0.17,
+   "has_main_result": 0.97,
+   "overall": 2.44,
+   "_usage": {
+    "input_tokens": 1244,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|yu2025dapo": {
+   "supported": 0.62,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.07,
+   "fluent": 0.73,
+   "repeats": 0.37,
+   "has_main_result": 0.93,
+   "overall": 2.42,
+   "_usage": {
+    "input_tokens": 1134,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|ethayarajh2024kto": {
+   "supported": 0.82,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.12,
+   "fluent": 0.93,
+   "repeats": 0.09,
+   "has_main_result": 0.94,
+   "overall": 3.3,
+   "_usage": {
+    "input_tokens": 1173,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|wu2024meta": {
+   "supported": 0.96,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.19,
+   "fluent": 0.78,
+   "repeats": 0.28,
+   "has_main_result": 0.95,
+   "overall": 2.84,
+   "_usage": {
+    "input_tokens": 1134,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|marek2026score": {
+   "supported": 0.83,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.11,
+   "fluent": 0.76,
+   "repeats": 0.27,
+   "has_main_result": 0.97,
+   "overall": 3.43,
+   "_usage": {
+    "input_tokens": 1143,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|zhang2018study": {
+   "supported": 0.91,
+   "method_correct": 0.59,
+   "newcomer_clear": 0.18,
+   "fluent": 0.87,
+   "repeats": 0.2,
+   "has_main_result": 0.96,
+   "overall": 3.43,
+   "_usage": {
+    "input_tokens": 1124,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|chen2024mj": {
+   "supported": 0.63,
+   "method_correct": 0.01,
+   "newcomer_clear": 0.09,
+   "fluent": 0.08,
+   "repeats": 0.17,
+   "has_main_result": 0.97,
+   "overall": 2.87,
+   "_usage": {
+    "input_tokens": 1335,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|ruan2025expertlongbench": {
+   "supported": 0.75,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.14,
+   "fluent": 0.64,
+   "repeats": 0.19,
+   "has_main_result": 0.96,
+   "overall": 3.45,
+   "_usage": {
+    "input_tokens": 1222,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|wei2022chain": {
+   "supported": 0.85,
+   "method_correct": 0.01,
+   "newcomer_clear": 0.21,
+   "fluent": 0.84,
+   "repeats": 0.21,
+   "has_main_result": 0.96,
+   "overall": 3.72,
+   "_usage": {
+    "input_tokens": 1053,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|liu2025openrubrics": {
+   "supported": 0.93,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.11,
+   "fluent": 0.91,
+   "repeats": 0.11,
+   "has_main_result": 0.97,
+   "overall": 3.35,
+   "_usage": {
+    "input_tokens": 1163,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|menick2022teaching": {
+   "supported": 0.53,
+   "method_correct": 0.01,
+   "newcomer_clear": 0.47,
+   "fluent": 0.06,
+   "repeats": 0.15,
+   "has_main_result": 0.14,
+   "overall": 2.43,
+   "_usage": {
+    "input_tokens": 1244,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|kimiteam2025kimik2": {
+   "supported": 0.84,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.07,
+   "fluent": 0.77,
+   "repeats": 0.16,
+   "has_main_result": 0.95,
+   "overall": 3.16,
+   "_usage": {
+    "input_tokens": 1278,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|zhao2024rainbowpo": {
+   "supported": 0.95,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.13,
+   "fluent": 0.84,
+   "repeats": 0.11,
+   "has_main_result": 0.96,
+   "overall": 3.49,
+   "_usage": {
+    "input_tokens": 1043,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|miranda2024hybrid": {
+   "supported": 0.32,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.1,
+   "fluent": 0.55,
+   "repeats": 0.2,
+   "has_main_result": 0.94,
+   "overall": 2.61,
+   "_usage": {
+    "input_tokens": 1190,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|aggarwal2025l1": {
+   "supported": 0.92,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.12,
+   "fluent": 0.89,
+   "repeats": 0.38,
+   "has_main_result": 0.97,
+   "overall": 3.38,
+   "_usage": {
+    "input_tokens": 1256,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|zhang2025improving": {
+   "supported": 0.94,
+   "method_correct": 0.89,
+   "newcomer_clear": 0.05,
+   "fluent": 0.65,
+   "repeats": 0.07,
+   "has_main_result": 0.97,
+   "overall": 2.55,
+   "_usage": {
+    "input_tokens": 1080,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|qwen": {
+   "supported": 0.85,
+   "method_correct": 0.92,
+   "newcomer_clear": 0.14,
+   "fluent": 0.69,
+   "repeats": 0.24,
+   "has_main_result": 0.93,
+   "overall": 3.24,
+   "_usage": {
+    "input_tokens": 1123,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|wang2024helpsteer2p": {
+   "supported": 0.61,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.07,
+   "fluent": 0.8,
+   "repeats": 0.26,
+   "has_main_result": 0.96,
+   "overall": 2.98,
+   "_usage": {
+    "input_tokens": 1351,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|parisi2022talm": {
+   "supported": 0.95,
+   "method_correct": 0.9,
+   "newcomer_clear": 0.11,
+   "fluent": 0.79,
+   "repeats": 0.23,
+   "has_main_result": 0.98,
+   "overall": 3.24,
+   "_usage": {
+    "input_tokens": 1189,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|kumar2024training": {
+   "supported": 0.86,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.11,
+   "fluent": 0.6,
+   "repeats": 0.3,
+   "has_main_result": 0.97,
+   "overall": 3.21,
+   "_usage": {
+    "input_tokens": 1326,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|teamolmo2025olmo3": {
+   "supported": 0.97,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.15,
+   "fluent": 0.92,
+   "repeats": 0.11,
+   "has_main_result": 0.85,
+   "overall": 2.82,
+   "_usage": {
+    "input_tokens": 1022,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|li2023remax": {
+   "supported": 0.8,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.06,
+   "fluent": 0.32,
+   "repeats": 0.38,
+   "has_main_result": 0.97,
+   "overall": 2.83,
+   "_usage": {
+    "input_tokens": 1280,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|team2025kimi": {
+   "supported": 0.91,
+   "method_correct": 0.89,
+   "newcomer_clear": 0.11,
+   "fluent": 0.85,
+   "repeats": 0.55,
+   "has_main_result": 0.85,
+   "overall": 2.7,
+   "_usage": {
+    "input_tokens": 1237,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|mahan2024generative": {
+   "supported": 0.94,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.06,
+   "fluent": 0.92,
+   "repeats": 0.1,
+   "has_main_result": 0.97,
+   "overall": 2.62,
+   "_usage": {
+    "input_tokens": 1191,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|panickssery2024llm": {
+   "supported": 0.82,
+   "method_correct": 0.45,
+   "newcomer_clear": 0.22,
+   "fluent": 0.72,
+   "repeats": 0.32,
+   "has_main_result": 0.35,
+   "overall": 2.65,
+   "_usage": {
+    "input_tokens": 1114,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|ross2011reduction": {
+   "supported": 0.86,
+   "method_correct": 0.55,
+   "newcomer_clear": 0.08,
+   "fluent": 0.74,
+   "repeats": 0.96,
+   "has_main_result": 0.96,
+   "overall": 2.06,
+   "_usage": {
+    "input_tokens": 1120,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|sun2023principledriven": {
+   "supported": 0.72,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.1,
+   "fluent": 0.06,
+   "repeats": 0.25,
+   "has_main_result": 0.95,
+   "overall": 3.01,
+   "_usage": {
+    "input_tokens": 1358,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|wen2024rethinking": {
+   "supported": 0.68,
+   "method_correct": 0.15,
+   "newcomer_clear": 0.11,
+   "fluent": 0.79,
+   "repeats": 0.33,
+   "has_main_result": 0.92,
+   "overall": 2.87,
+   "_usage": {
+    "input_tokens": 1100,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|chen2024more": {
+   "supported": 0.91,
+   "method_correct": 0.93,
+   "newcomer_clear": 0.17,
+   "fluent": 0.85,
+   "repeats": 0.16,
+   "has_main_result": 0.96,
+   "overall": 3.63,
+   "_usage": {
+    "input_tokens": 1209,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|lyu2025exploring": {
+   "supported": 0.92,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.06,
+   "fluent": 0.84,
+   "repeats": 0.11,
+   "has_main_result": 0.96,
+   "overall": 2.91,
+   "_usage": {
+    "input_tokens": 1338,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|khatri2025art": {
+   "supported": 0.69,
+   "method_correct": 0.01,
+   "newcomer_clear": 0.08,
+   "fluent": 0.04,
+   "repeats": 0.27,
+   "has_main_result": 0.97,
+   "overall": 2.58,
+   "_usage": {
+    "input_tokens": 1266,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|wu2021recursively": {
+   "supported": 0.38,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.1,
+   "fluent": 0.83,
+   "repeats": 0.5,
+   "has_main_result": 0.93,
+   "overall": 2.5,
+   "_usage": {
+    "input_tokens": 1163,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|dai2023safe": {
+   "supported": 0.94,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.12,
+   "fluent": 0.78,
+   "repeats": 0.3,
+   "has_main_result": 0.97,
+   "overall": 3.34,
+   "_usage": {
+    "input_tokens": 1183,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|evalplus": {
+   "supported": 0.64,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.14,
+   "fluent": 0.78,
+   "repeats": 0.1,
+   "has_main_result": 0.98,
+   "overall": 3.37,
+   "_usage": {
+    "input_tokens": 1361,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|fu2025areal": {
+   "supported": 0.95,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.1,
+   "fluent": 0.87,
+   "repeats": 0.19,
+   "has_main_result": 0.96,
+   "overall": 3.05,
+   "_usage": {
+    "input_tokens": 1226,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|liu2024acemath": {
+   "supported": 0.21,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.1,
+   "fluent": 0.69,
+   "repeats": 0.08,
+   "has_main_result": 0.89,
+   "overall": 2.02,
+   "_usage": {
+    "input_tokens": 1155,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|arora-etal-2022-exposure": {
+   "supported": 0.96,
+   "method_correct": 0.63,
+   "newcomer_clear": 0.1,
+   "fluent": 0.91,
+   "repeats": 0.18,
+   "has_main_result": 0.96,
+   "overall": 2.45,
+   "_usage": {
+    "input_tokens": 986,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|lambert2024t": {
+   "supported": 0.77,
+   "method_correct": 0.02,
+   "newcomer_clear": 0.08,
+   "fluent": 0.6,
+   "repeats": 0.23,
+   "has_main_result": 0.95,
+   "overall": 2.84,
+   "_usage": {
+    "input_tokens": 1267,
+    "output_tokens": 122
+   }
+  },
+  "Base (chat template)|VinePPO": {
+   "supported": 0.86,
+   "method_correct": 0.01,
+   "newcomer_clear": 0.1,
+   "fluent": 0.75,
+   "repeats": 0.29,
+   "has_main_result": 0.92,
+   "overall": 3.1,
+   "_usage": {
+    "input_tokens": 1178,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|ouyang2022training": {
+   "supported": 0.12,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.14,
+   "fluent": 0.65,
+   "repeats": 0.35,
+   "has_main_result": 0.51,
+   "overall": 1.91,
+   "_usage": {
+    "input_tokens": 1154,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|rafailov2024direct": {
+   "supported": 0.72,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.79,
+   "repeats": 0.47,
+   "has_main_result": 0.86,
+   "overall": 2.78,
+   "_usage": {
+    "input_tokens": 1179,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|shao2024deepseekmath": {
+   "supported": 0.06,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.11,
+   "fluent": 0.5,
+   "repeats": 0.19,
+   "has_main_result": 0.89,
+   "overall": 1.53,
+   "_usage": {
+    "input_tokens": 1093,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|schulman2017proximal": {
+   "supported": 0.58,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.12,
+   "fluent": 0.6,
+   "repeats": 0.14,
+   "has_main_result": 0.94,
+   "overall": 2.99,
+   "_usage": {
+    "input_tokens": 1043,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|christiano2017deep": {
+   "supported": 0.18,
+   "method_correct": 0.09,
+   "newcomer_clear": 0.31,
+   "fluent": 0.12,
+   "repeats": 0.2,
+   "has_main_result": 0.19,
+   "overall": 1.69,
+   "_usage": {
+    "input_tokens": 1025,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|stiennon2020learning": {
+   "supported": 0.83,
+   "method_correct": 0.47,
+   "newcomer_clear": 0.21,
+   "fluent": 0.54,
+   "repeats": 0.46,
+   "has_main_result": 0.53,
+   "overall": 2.86,
+   "_usage": {
+    "input_tokens": 1162,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|bai2022constitutional": {
+   "supported": 0.65,
+   "method_correct": 0.73,
+   "newcomer_clear": 0.14,
+   "fluent": 0.78,
+   "repeats": 0.14,
+   "has_main_result": 0.7,
+   "overall": 2.57,
+   "_usage": {
+    "input_tokens": 1122,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|ahmadian2024back": {
+   "supported": 0.08,
+   "method_correct": 0.14,
+   "newcomer_clear": 0.1,
+   "fluent": 0.35,
+   "repeats": 0.25,
+   "has_main_result": 0.46,
+   "overall": 1.19,
+   "_usage": {
+    "input_tokens": 1074,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|guha2025openthoughts": {
+   "supported": 0.13,
+   "method_correct": 0.92,
+   "newcomer_clear": 0.22,
+   "fluent": 0.76,
+   "repeats": 0.29,
+   "has_main_result": 0.61,
+   "overall": 1.71,
+   "_usage": {
+    "input_tokens": 1195,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|yuan2025s": {
+   "supported": 0.67,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.13,
+   "fluent": 0.86,
+   "repeats": 0.21,
+   "has_main_result": 0.9,
+   "overall": 3.04,
+   "_usage": {
+    "input_tokens": 1069,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|wang2023openchat": {
+   "supported": 0.79,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.1,
+   "fluent": 0.8,
+   "repeats": 0.12,
+   "has_main_result": 0.75,
+   "overall": 2.73,
+   "_usage": {
+    "input_tokens": 1194,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|sharma2024critical": {
+   "supported": 0.08,
+   "method_correct": 0.22,
+   "newcomer_clear": 0.13,
+   "fluent": 0.53,
+   "repeats": 0.23,
+   "has_main_result": 0.26,
+   "overall": 1.11,
+   "_usage": {
+    "input_tokens": 1134,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|kimiteam2026kimik3": {
+   "supported": 0.39,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.49,
+   "repeats": 0.19,
+   "has_main_result": 0.89,
+   "overall": 2.43,
+   "_usage": {
+    "input_tokens": 1191,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|agarwal2024policy": {
+   "supported": 0.25,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.1,
+   "fluent": 0.75,
+   "repeats": 0.14,
+   "has_main_result": 0.87,
+   "overall": 2.22,
+   "_usage": {
+    "input_tokens": 1096,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|llm3602025k2think": {
+   "supported": 0.14,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.14,
+   "fluent": 0.36,
+   "repeats": 0.5,
+   "has_main_result": 0.8,
+   "overall": 1.63,
+   "_usage": {
+    "input_tokens": 1168,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|huang2025math": {
+   "supported": 0.06,
+   "method_correct": 0.81,
+   "newcomer_clear": 0.21,
+   "fluent": 0.5,
+   "repeats": 0.42,
+   "has_main_result": 0.79,
+   "overall": 1.13,
+   "_usage": {
+    "input_tokens": 1154,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|gilbert2022choices": {
+   "supported": 0.22,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.18,
+   "fluent": 0.69,
+   "repeats": 0.14,
+   "has_main_result": 0.88,
+   "overall": 2.34,
+   "_usage": {
+    "input_tokens": 1210,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|mirhoseini2020chip": {
+   "supported": 0.68,
+   "method_correct": 0.62,
+   "newcomer_clear": 0.32,
+   "fluent": 0.72,
+   "repeats": 0.24,
+   "has_main_result": 0.42,
+   "overall": 2.65,
+   "_usage": {
+    "input_tokens": 1105,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|suzgun2022challenging": {
+   "supported": 0.24,
+   "method_correct": 0.69,
+   "newcomer_clear": 0.15,
+   "fluent": 0.73,
+   "repeats": 0.1,
+   "has_main_result": 0.88,
+   "overall": 2.45,
+   "_usage": {
+    "input_tokens": 1195,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|zeng2025glm45": {
+   "supported": 0.45,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.3,
+   "fluent": 0.59,
+   "repeats": 0.17,
+   "has_main_result": 0.76,
+   "overall": 2.32,
+   "_usage": {
+    "input_tokens": 1113,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|li2024vlrewardbench": {
+   "supported": 0.06,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.17,
+   "fluent": 0.71,
+   "repeats": 0.18,
+   "has_main_result": 0.82,
+   "overall": 1.55,
+   "_usage": {
+    "input_tokens": 1235,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|hu2025openreasonerzero": {
+   "supported": 0.67,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.08,
+   "fluent": 0.68,
+   "repeats": 0.27,
+   "has_main_result": 0.88,
+   "overall": 2.72,
+   "_usage": {
+    "input_tokens": 1157,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|yu2025dapo": {
+   "supported": 0.18,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.13,
+   "fluent": 0.48,
+   "repeats": 0.78,
+   "has_main_result": 0.66,
+   "overall": 1.82,
+   "_usage": {
+    "input_tokens": 1132,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|ethayarajh2024kto": {
+   "supported": 0.65,
+   "method_correct": 0.34,
+   "newcomer_clear": 0.14,
+   "fluent": 0.9,
+   "repeats": 0.12,
+   "has_main_result": 0.9,
+   "overall": 2.24,
+   "_usage": {
+    "input_tokens": 1132,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|wu2024meta": {
+   "supported": 0.87,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.21,
+   "fluent": 0.58,
+   "repeats": 0.23,
+   "has_main_result": 0.87,
+   "overall": 3.45,
+   "_usage": {
+    "input_tokens": 1094,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|marek2026score": {
+   "supported": 0.82,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.12,
+   "fluent": 0.86,
+   "repeats": 0.15,
+   "has_main_result": 0.95,
+   "overall": 3.0,
+   "_usage": {
+    "input_tokens": 1067,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|zhang2018study": {
+   "supported": 0.74,
+   "method_correct": 0.14,
+   "newcomer_clear": 0.21,
+   "fluent": 0.77,
+   "repeats": 0.42,
+   "has_main_result": 0.87,
+   "overall": 2.86,
+   "_usage": {
+    "input_tokens": 1111,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|chen2024mj": {
+   "supported": 0.15,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.16,
+   "fluent": 0.59,
+   "repeats": 0.11,
+   "has_main_result": 0.88,
+   "overall": 2.07,
+   "_usage": {
+    "input_tokens": 1245,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|ruan2025expertlongbench": {
+   "supported": 0.25,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.3,
+   "fluent": 0.6,
+   "repeats": 0.13,
+   "has_main_result": 0.8,
+   "overall": 2.24,
+   "_usage": {
+    "input_tokens": 1146,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|wei2022chain": {
+   "supported": 0.53,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.4,
+   "fluent": 0.88,
+   "repeats": 0.24,
+   "has_main_result": 0.85,
+   "overall": 2.92,
+   "_usage": {
+    "input_tokens": 1029,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|liu2025openrubrics": {
+   "supported": 0.74,
+   "method_correct": 0.95,
+   "newcomer_clear": 0.36,
+   "fluent": 0.67,
+   "repeats": 0.2,
+   "has_main_result": 0.83,
+   "overall": 3.0,
+   "_usage": {
+    "input_tokens": 1091,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|menick2022teaching": {
+   "supported": 0.39,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.32,
+   "fluent": 0.64,
+   "repeats": 0.3,
+   "has_main_result": 0.55,
+   "overall": 2.15,
+   "_usage": {
+    "input_tokens": 1154,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|kimiteam2025kimik2": {
+   "supported": 0.77,
+   "method_correct": 0.87,
+   "newcomer_clear": 0.29,
+   "fluent": 0.31,
+   "repeats": 0.15,
+   "has_main_result": 0.87,
+   "overall": 2.24,
+   "_usage": {
+    "input_tokens": 1235,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|zhao2024rainbowpo": {
+   "supported": 0.59,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.16,
+   "fluent": 0.57,
+   "repeats": 0.15,
+   "has_main_result": 0.94,
+   "overall": 3.06,
+   "_usage": {
+    "input_tokens": 1025,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|miranda2024hybrid": {
+   "supported": 0.37,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.17,
+   "fluent": 0.74,
+   "repeats": 0.33,
+   "has_main_result": 0.74,
+   "overall": 2.19,
+   "_usage": {
+    "input_tokens": 1179,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|aggarwal2025l1": {
+   "supported": 0.38,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.15,
+   "fluent": 0.82,
+   "repeats": 0.14,
+   "has_main_result": 0.95,
+   "overall": 2.74,
+   "_usage": {
+    "input_tokens": 1169,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|zhang2025improving": {
+   "supported": 0.92,
+   "method_correct": 0.88,
+   "newcomer_clear": 0.21,
+   "fluent": 0.72,
+   "repeats": 0.08,
+   "has_main_result": 0.37,
+   "overall": 2.92,
+   "_usage": {
+    "input_tokens": 1064,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|qwen": {
+   "supported": 0.67,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.35,
+   "fluent": 0.7,
+   "repeats": 0.21,
+   "has_main_result": 0.8,
+   "overall": 2.63,
+   "_usage": {
+    "input_tokens": 1093,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|wang2024helpsteer2p": {
+   "supported": 0.81,
+   "method_correct": 0.08,
+   "newcomer_clear": 0.14,
+   "fluent": 0.24,
+   "repeats": 0.13,
+   "has_main_result": 0.67,
+   "overall": 2.27,
+   "_usage": {
+    "input_tokens": 1262,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|parisi2022talm": {
+   "supported": 0.34,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.15,
+   "fluent": 0.46,
+   "repeats": 0.23,
+   "has_main_result": 0.91,
+   "overall": 2.17,
+   "_usage": {
+    "input_tokens": 1088,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|kumar2024training": {
+   "supported": 0.48,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.15,
+   "fluent": 0.82,
+   "repeats": 0.14,
+   "has_main_result": 0.83,
+   "overall": 2.56,
+   "_usage": {
+    "input_tokens": 1229,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|teamolmo2025olmo3": {
+   "supported": 0.3,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.26,
+   "fluent": 0.54,
+   "repeats": 0.22,
+   "has_main_result": 0.85,
+   "overall": 2.15,
+   "_usage": {
+    "input_tokens": 980,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|li2023remax": {
+   "supported": 0.21,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.12,
+   "fluent": 0.69,
+   "repeats": 0.12,
+   "has_main_result": 0.83,
+   "overall": 2.31,
+   "_usage": {
+    "input_tokens": 1186,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|team2025kimi": {
+   "supported": 0.9,
+   "method_correct": 0.01,
+   "newcomer_clear": 0.2,
+   "fluent": 0.96,
+   "repeats": 0.09,
+   "has_main_result": 0.82,
+   "overall": 2.39,
+   "_usage": {
+    "input_tokens": 1197,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|mahan2024generative": {
+   "supported": 0.81,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.23,
+   "fluent": 0.8,
+   "repeats": 0.14,
+   "has_main_result": 0.88,
+   "overall": 3.09,
+   "_usage": {
+    "input_tokens": 1172,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|panickssery2024llm": {
+   "supported": 0.16,
+   "method_correct": 0.39,
+   "newcomer_clear": 0.19,
+   "fluent": 0.72,
+   "repeats": 0.29,
+   "has_main_result": 0.6,
+   "overall": 1.69,
+   "_usage": {
+    "input_tokens": 1118,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|ross2011reduction": {
+   "supported": 0.18,
+   "method_correct": 0.4,
+   "newcomer_clear": 0.15,
+   "fluent": 0.75,
+   "repeats": 0.27,
+   "has_main_result": 0.82,
+   "overall": 1.82,
+   "_usage": {
+    "input_tokens": 1029,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|sun2023principledriven": {
+   "supported": 0.14,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.24,
+   "fluent": 0.73,
+   "repeats": 0.14,
+   "has_main_result": 0.93,
+   "overall": 2.35,
+   "_usage": {
+    "input_tokens": 1269,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|wen2024rethinking": {
+   "supported": 0.37,
+   "method_correct": 0.27,
+   "newcomer_clear": 0.22,
+   "fluent": 0.82,
+   "repeats": 0.18,
+   "has_main_result": 0.92,
+   "overall": 2.44,
+   "_usage": {
+    "input_tokens": 1065,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|chen2024more": {
+   "supported": 0.85,
+   "method_correct": 0.2,
+   "newcomer_clear": 0.23,
+   "fluent": 0.67,
+   "repeats": 0.21,
+   "has_main_result": 0.9,
+   "overall": 2.84,
+   "_usage": {
+    "input_tokens": 1169,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|lyu2025exploring": {
+   "supported": 0.52,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.21,
+   "fluent": 0.71,
+   "repeats": 0.16,
+   "has_main_result": 0.58,
+   "overall": 1.91,
+   "_usage": {
+    "input_tokens": 1244,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|khatri2025art": {
+   "supported": 0.78,
+   "method_correct": 0.97,
+   "newcomer_clear": 0.14,
+   "fluent": 0.63,
+   "repeats": 0.13,
+   "has_main_result": 0.9,
+   "overall": 2.59,
+   "_usage": {
+    "input_tokens": 1169,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|wu2021recursively": {
+   "supported": 0.15,
+   "method_correct": 0.04,
+   "newcomer_clear": 0.15,
+   "fluent": 0.69,
+   "repeats": 0.19,
+   "has_main_result": 0.59,
+   "overall": 1.74,
+   "_usage": {
+    "input_tokens": 1133,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|dai2023safe": {
+   "supported": 0.51,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.2,
+   "fluent": 0.66,
+   "repeats": 0.27,
+   "has_main_result": 0.68,
+   "overall": 2.6,
+   "_usage": {
+    "input_tokens": 1125,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|evalplus": {
+   "supported": 0.27,
+   "method_correct": 0.06,
+   "newcomer_clear": 0.15,
+   "fluent": 0.25,
+   "repeats": 0.8,
+   "has_main_result": 0.88,
+   "overall": 1.82,
+   "_usage": {
+    "input_tokens": 1293,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|fu2025areal": {
+   "supported": 0.92,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.26,
+   "fluent": 0.75,
+   "repeats": 0.11,
+   "has_main_result": 0.78,
+   "overall": 3.16,
+   "_usage": {
+    "input_tokens": 1176,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|liu2024acemath": {
+   "supported": 0.18,
+   "method_correct": 0.96,
+   "newcomer_clear": 0.15,
+   "fluent": 0.21,
+   "repeats": 0.42,
+   "has_main_result": 0.86,
+   "overall": 1.53,
+   "_usage": {
+    "input_tokens": 1138,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|arora-etal-2022-exposure": {
+   "supported": 0.68,
+   "method_correct": 0.3,
+   "newcomer_clear": 0.2,
+   "fluent": 0.8,
+   "repeats": 0.29,
+   "has_main_result": 0.92,
+   "overall": 2.81,
+   "_usage": {
+    "input_tokens": 991,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|lambert2024t": {
+   "supported": 0.45,
+   "method_correct": 0.98,
+   "newcomer_clear": 0.18,
+   "fluent": 0.45,
+   "repeats": 0.24,
+   "has_main_result": 0.92,
+   "overall": 2.43,
+   "_usage": {
+    "input_tokens": 1204,
+    "output_tokens": 122
+   }
+  },
+  "Rejection sampling|VinePPO": {
+   "supported": 0.27,
+   "method_correct": 0.99,
+   "newcomer_clear": 0.15,
+   "fluent": 0.72,
+   "repeats": 0.16,
+   "has_main_result": 0.88,
+   "overall": 2.51,
+   "_usage": {
+    "input_tokens": 1129,
+    "output_tokens": 122
+   }
+  }
+ }
+}

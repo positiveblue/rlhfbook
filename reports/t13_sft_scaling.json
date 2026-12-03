@@ -1,0 +1,1136 @@
+{
+ "25": {
+  "iters": 10,
+  "val_loss": 1.702,
+  "result": {
+   "sft": {
+    "greedy": {
+     "pass": 0.8833333333333333,
+     "format_ok": 1.0,
+     "method_ok": 0.8833333333333333,
+     "words_ok": 1.0,
+     "mean_words": 44.983333333333334
+    },
+    "sampled": {
+     "pass": 0.7625,
+     "format_ok": 0.9875,
+     "method_ok": 0.7708333333333334,
+     "words_ok": 0.9916666666666667,
+     "mean_words": 45.016666666666666
+    },
+    "rm_mean": 2.162089993804693
+   },
+   "new": {
+    "greedy": {
+     "pass": 0.7833333333333333,
+     "format_ok": 1.0,
+     "method_ok": 0.7833333333333333,
+     "words_ok": 1.0,
+     "mean_words": 39.95
+    },
+    "sampled": {
+     "pass": 0.5708333333333333,
+     "format_ok": 0.85,
+     "method_ok": 0.6916666666666667,
+     "words_ok": 0.9375,
+     "mean_words": 41.666666666666664
+    },
+    "rm_mean": 1.9058972256879012
+   },
+   "judge_win_vs_sft": 0.39166666666666666,
+   "kl_from_sft": 1.2078005647394858,
+   "rm_prefers_new": 0.43333333333333335
+  },
+  "samples": [
+   {
+    "key": "ouyang2022training",
+    "title": "Training language models to follow instructions with human feedback",
+    "sft": "- Language models are often tuned to predict which of many answers is better, not only one answer.\n- Human raters can be used to fine-tune models, collecting judge rankings and correct answers.\n- The resulting models, InstructGPT, are tuned to predict which of the judged answers is better.\nKey method: InstructGPT",
+    "new": "- This paper tries to make language models behave in line with human preferences.\n- It fine-tunes GPT-3 with human-written prompts.\n- It also tunes it with reinforcement learning, which learns from human rankings.\nKey method: InstructGPT",
+    "new_sampled": [
+     "- This paper aligns language models with human preferences, not just \u201cbigger is better.\u201d\n- It fine-tunes GPT-3 with user-written prompts, then ranks model outputs,\n- scales them with reinforcement learning, and works on a lot of commonsense prompts.\n\nKey method: InstructGPT",
+     "- This paper makes language models behave in line with people's intended answers.\n- It adjusts GPT-3, a cheap model, with human feedback.\n- It also tunes with another learning method.\nKey method: reinforcement learning from human feedback",
+     "- This paper tries to match language models with humans, so they make cautious, helpful answers.\n- It hired human language moderators, took their labels,\n- and tuned GPT-3, GPT-3.\n- Tests whether answers stay truthful and unaddictive,\nbut so far, little change, just a bit.\nKey method: InstructGPT",
+     "- \u566a\u58f0\u751f\u6210\u6570\u91cf\u5c11\u4f46\u8d28\u91cf\u4e5f\u4e0d\u597d\n- \u8fd8\u884c\u8bdd\u66f4\u597d\uff0c\u4f46\u4e0d\u51c6\u3001\u4e0d\u592a\u9002\u5408\n- \u4f46\u5b9e\u9645\u4e0a\u5e2e\u5f88\u591a\u4eba\uff0c\u8f7b\u5ea6\u51fa\u9519\nKey method: InstructGPT"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.7819504737854004,
+    "rm_sft": 0.3322638273239136
+   },
+   {
+    "key": "rafailov2024direct",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "sft": "- Language models are often tuned to behave better, not to be tuned to behave better.\n- Existing methods estimate a reward model from human labels, then fine-tune the model.\n- This paper proposes a simpler approach: a direct reward model and a classification loss.\nKey method: Direct Preference Optimization",
+    "new": "- This paper tries to make a language model behave in line with human preferences.\n- It first tunes a reward model, then tunes the language model.\n- It also names a new method, Direct Preference Optimization.\nKey method: Direct Preference Optimization",
+    "new_sampled": [
+     "- This paper tries to make a language model behave in line with humans' preferences.\n- It trains a simple reward model, such that the final model picks well.\n- It doesn't need fancy sampling, and can tune for it.\nKey method: Direct Preference Optimization",
+     "- This paper is an online reinforcement learning.\n- No need a whole pilot just a classification loss.\n- It trains yet another generation, and picks it.\nKey method: Direct Preference Optimization (DPO)",
+     "- \u8fd9\u4e2a\u8bba\u6587\u8bad\u7ec3\u4e00\u4e2a\u8bed\u8a00\u6a21\u578b\u7684\u65f6\u5019\uff0c\u5e76\u4e0d\u9760\u4eba\u5199\u7684\u6307\u4ee4\u3002\n- \u6570\u636e\u50cf\u662f\u6a21\u578b\u968f\u53e3\u8bf4\u7684\u8bdd\uff0c\u6ca1\u6cd5\u8bc4\u4f30\u597d\u574f\uff0c\u9760\u4eba\u5199\u7684\u8bc4\u4ef7\u505a\u53cd\u9988\u3002\n- \u7b2c\u4e00\u4e2a\u6b65\u9aa4\uff1a\u5148\u5efa\u7acb\u5956\u52b1\u6a21\u578b\uff0c\u610f\u601d\u5c31\u662f\u627e\u51fa\u6700\u6709\u5c0a\u4e25\u7684\u60c5\u51b5\u3002\n- \u968f\u540e\u8bad\u7ec3\u6a21\u578b\uff1a\u6839\u636e\u5956\u52b1\u6a21\u578b\uff0c\u83b7\u5f97\u6700\u5927\u54cd\u5e94\u3002\nKey method: Direct Preference Optimization (DPO)",
+     "- The paper switches a language model into a decision maker.\n- Each text is compared against a reward model, reweighted to match people's tastes.\n- A simple classification loss replaces heavy sampling.\nKey method: Direct Preference Optimization"
+    ],
+    "judge": [
+     "B",
+     "B"
+    ],
+    "rm_new": 2.7917537689208984,
+    "rm_sft": 1.7282592058181763
+   },
+   {
+    "key": "shao2024deepseekmath",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "sft": "- DeepSeekMath is a model that scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\nKey method: GRPO",
+    "new": "- This paper trains a language model to handle math.\n- It uses a data pipeline, not a tool.\n- It also tunes a memory method, not a tool.\nKey method: Group Relative Policy Optimization",
+    "new_sampled": [
+     "- The paper is a language model, but it also performs math.\n- It is only about 7 billion parameters, so it can handle basic math.\n- It used a library, so it couldn't do math on its own, so people used it.\nKey method: Group Relative Policy Optimization (GRPO)",
+     "- This paper trains a language model on math problems, such as wordiness, grammar, and formula syntax.\n- It fine-tunes it with small, reusable web page content, such as the blog of a math teacher.\n- It also tuns a QnA pair, also derived from web scrapes.\nKey method: Group Relative Policy Optimization",
+     "- This paper investigates reasoning about math.\n- It forms a 7b model, either copy or extension, of a codebase.\n- It involves extra math tokens, like variables, operators, and variables.\nKey method: Group Relative Policy Optimization",
+     "\u6df1\u641c\u6570\u5b66-\u5389\u5bb3\uff0c\u65e2\u80fd\u7b97\u8fd8\u80fd\u5199\u3002\n\u5b83\u540c\u65f6\u63a5\u4f4f\u7f16\u7a0b\u8bcd\u548c\u51e0\u6761\u903b\u8f91\uff0c\u6240\u4ee5\u7528\u8d77\u6765\u7279\u522b\u7a33\u3002\n\u5b83\u7528\u7684\u65b9\u6cd5\u770b\u4e0a\u53bb\u770b\u4e0d\u51fa\u5671\u5934\uff0c\u4e3b\u8981\u8fd8\u662f\u81ea\u8bc1\u800c\u5df2\u3002\n\u5b83\u7684\u63a8\u7406\u80fd\u6478\u5230\u76f8\u5f53\u975e\u516c\u9886\u57df\u7684\u7b54\u6848\u3002\nKey method:"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 2.4556591510772705,
+    "rm_sft": -1.2451211214065552
+   },
+   {
+    "key": "schulman2017proximal",
+    "title": "Proximal Policy Optimization Algorithms",
+    "sft": "- Reinforcement learning usually updates the policy per data point, which is slow.\n- This paper proposes a new objective function that allows many mini-batches.\n- The resulting methods, PPO, are easier to implement than standard policy gradient methods.\nKey method: proximal policy optimization",
+    "new": "- This paper samples data, updates a surrogate, and then samples again.\n- It also samples again, and updates the surrogate.\n- It also samples again, and updates the surrogate.\nKey method: proximal policy optimization",
+    "new_sampled": [
+     "- This paper uses policies, which act as decision rules that generate actions.\n- It alternates sampling from the environment, following policies,\n- and optimizing a surrogate that can handle limited or optimistic samples.\nKey method: proximal policy optimization",
+     "- This paper tries to evaluate multiple policy parameters, so it gets sample efficiency, mainly with batch size.\n- It also tries to support walls, so it works in smaller shot registers but with slow trial.\nKey method: Proximal Policy Optimization (PPO)",
+     "- This paper doesn't use hard assumptions, so it cannot suppress bad data.\n- The ratelet estimates gradient, but finds proxies too.\n- Here, it does a small mini-backbone, then a large proxy, and does that again.\nKey method: proximal policy optimization",
+     "- This paper takes an approach that updates a simple score function, rather than an agent.\n- For each update, it samples data, exchanges it with the robot, and then tunes the score.\n- Reason: It stays simple, is easier, and picks from data.\nKey method: PPO"
+    ],
+    "judge": [
+     "B",
+     "B"
+    ],
+    "rm_new": 0.3698604702949524,
+    "rm_sft": 4.021652698516846
+   },
+   {
+    "key": "christiano2017deep",
+    "title": "Deep reinforcement learning from human preferences",
+    "sft": "- Reinforcement learning needs human feedback, which is hard to collect.\n- This paper proposes a human-labeled way to score a robot's trajectory.\n- It works with Atari games and robot locomotion, and trains complex behaviors.\nKey method: human-labeled",
+    "new": "- This paper trains agents to score pairs of trajectory segments, not hand-written reward rules.\n- It works with Atari games and robot locomotion, so it can learn from human preferences.\n- It cuts human oversight to under 1%, so it can be applied to state-of-the-art agents.\nKey method: this approach",
+    "new_sampled": [
+     "This paper trains agents to do things people prefer, such as sliding and falling.\nIt doesn't need the reward signal, so no reward card.\nIt does a lot, and a lot, but it is slow and hard.\nKey Method: a trajectory segment central path",
+     "- This \"goals\" approach learns from pair preferences, so it learns from people's choices.\n- It doesn't need a reward model, so it is reward-free.\n- It scales to Atari and robot locomotion, for context.\nKey method: goals based on human pair preferences (GAIL)",
+     "- This paper tries to train a robot to take specific trajectory segments.\n- It scores pairs of trajectories, instead of a single reward.\n- It could apply to Atari games or robot locomotion.\nKey method: scoring pairs of trajectories",
+     "- This paper compares ideal goals (a pair of states) with better, learned ones.\n- It learned behaviors you can call, only about 0.1% of your actions.\n- It then asked the robot to carry out.\nKey method: learned behaviors"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.083012104034424,
+    "rm_sft": -0.612561821937561
+   },
+   {
+    "key": "stiennon2020learning",
+    "title": "Learning to summarize from human feedback",
+    "sft": "- Language models are now trained and tested on data and metrics that are hard to collect.\n- Researchers can train a model to predict the human-preferred summary, then use it as a reward.\n- A model learns to predict which of the predicted summaries is better, then fine-tunes a summarizer.\nKey method: human-preferred summary",
+    "new": "- This paper trains a summarizer to score summaries based on human preferences.\n- It also tunes the model with reinforcement learning, not just supervised learning.\nKey method: reinforcement learning",
+    "new_sampled": [
+     "- The paper trains a model to score summaries.\n- It scores human-written summaries, and people pick them.\n- It then tunes the model with reward feedback, so people's preferences guide what it produces.\nKey method: reinforcement learning",
+     "- This paper trains a language model to produce summaries that people rate highly, and tunes them with feedback.\n- It also shows both summaries and news articles work, with smaller tuning for new topics.\nKey method: reinforcement learning",
+     "- This paper wants an AI summary.\n- It runs a reward model, an agent, to pick it, and fine-tunes it, after a human compares summaries.\nKey method: reinforcement_learning_natural_language_selection_reward_model",
+     "- This paper improves summaries much better than defaults or basic language models.\n- They train a model to score summaries before humans choose them.\n- A reward model learns which summaries people prefer.\nKey method: reward model"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 2.938903570175171,
+    "rm_sft": 1.7601292133331299
+   },
+   {
+    "key": "bai2022constitutional",
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "sft": "- AI systems are now used to judge other AI, not only humans.\n- The human judge only sees the final answer, not the reasoning.\n- The AI learns from its own critiques, improving a model until it scores the best.\nKey method: RL from AI Feedback",
+    "new": "- This paper trains an AI assistant to act in line with a list of rules.\n- It samples from a base model, then iterates to get better answers.\n- It also samples from a final model, and trains a preference model.\nKey method: RLAIF",
+    "new_sampled": [
+     "- This paper trains a harmless AI assistant, with only a set of human rules.\n- It also trains a choice model that picks helpful from harmful, and tunes the rules.\nKey method: RLAIF",
+     "- This paper uses a list of banned behaviors as AI decision rules.\n- It trains AI to rewrite harmful answers, keeping rules intact.\n- It also trains a reward model, which learns to score helpful answers against harmful ones.\nKey method: RL from AI Feedback (RLAIF)",
+     "- This paper tries AI to act without humans\n- Uses rule-guided thinking instead of hand-written rules\n- Employs RL to score AI replies, then trains them\nKey method: RLAIF",
+     "- This paper tries to have an AI tool accept harmless requests, but has configurable guardrails.\n- It also uses feedback to pick ways to change the target decision.\nKey method: Constitutional AI"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.360812187194824,
+    "rm_sft": 2.2528698444366455
+   },
+   {
+    "key": "ahmadian2024back",
+    "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+    "sft": "- AI alignment is often treated as a bonus in reward signals, not a core part of training.\n- Existing methods (PPO) are computationally heavy; this paper proposes simpler variants.\n- The simpler methods beat both PPO and RAFT, and are easier to implement.\nKey method: REINFORCE",
+    "new": "- This paper tries to align language models with human preferences.\n- It names a simple, fast method, not a slow, expensive one.\n- It names a simple method, not a slow, expensive one.\nKey method: REINFORCE",
+    "new_sampled": [
+     "- This paper tries to lower cost.\n- Most of PPO is paper-expected, so it'll waste time.\n- The best doing, over hill, is PPO.\n- LLP just does basic backward or forward.\nLeader-led learning simpler.\nLarge language models still talk to plain it.\nPO\tret Simple + Ageled.\nConsider deepning.\nWill have immediate voic.\nSimple and outcome good.\nKey technique in the author's paper: REINFORCE",
+     "- This paper is about aligning language models so their answers match human preferences.\n- Patients and experts use supervised reinforcement learning, which is expensive.\n- The authors found different simple variants beat it, so fast, simple attempts work.\nKey method: REINFORCE",
+     "- \u672c\u6587\u901a\u8fc7\u5c06\u6a21\u578b\u5bf9\u9f50\u7b80\u5316\u4e3a\u5355\u4e00\u5728\u7ebf\u4f18\u5316\u4efb\u52a1\uff0c\u50cfPPO\u4e00\u6837\u66f4\u65b0\u53c2\u6570\u3002\n- \u7b80\u5355\u4e14\u4fbf\u5b9c\uff0c\u7279\u522b\u9002\u5408\u4ece\u7ebf\u4e0a\u6536\u96c6\u53cd\u9988\u3002\n- \u4f46\u6d89\u53ca\u5230\u4ec0\u4e48\u624d\u7b97\u597d\uff0c\u8fd8\u9700\u8981\u4ed4\u7ec6\u6838\u5b9e\u3002\nKey method: REINFORCE",
+     "- This paper studies: aligning language models with human preferences, using RL.\n- A simpler method, not PPO, is better and cheap.\n- RLHF stands for Reinforcement Learning from Human Feedback.\nKey method: REINFORCE-style methods"
+    ],
+    "judge": [
+     "B",
+     "B"
+    ],
+    "rm_new": 0.6000739336013794,
+    "rm_sft": 1.870469331741333
+   }
+  ]
+ },
+ "50": {
+  "iters": 15,
+  "val_loss": 1.681,
+  "result": {
+   "sft": {
+    "greedy": {
+     "pass": 0.8833333333333333,
+     "format_ok": 1.0,
+     "method_ok": 0.8833333333333333,
+     "words_ok": 1.0,
+     "mean_words": 44.983333333333334
+    },
+    "sampled": {
+     "pass": 0.7625,
+     "format_ok": 0.9875,
+     "method_ok": 0.7708333333333334,
+     "words_ok": 0.9916666666666667,
+     "mean_words": 45.016666666666666
+    },
+    "rm_mean": 2.162089993804693
+   },
+   "new": {
+    "greedy": {
+     "pass": 0.8,
+     "format_ok": 1.0,
+     "method_ok": 0.8333333333333334,
+     "words_ok": 0.9666666666666667,
+     "mean_words": 45.166666666666664
+    },
+    "sampled": {
+     "pass": 0.6291666666666667,
+     "format_ok": 0.8958333333333334,
+     "method_ok": 0.7208333333333333,
+     "words_ok": 0.8791666666666667,
+     "mean_words": 50.74166666666667
+    },
+    "rm_mean": 3.7293349504470825
+   },
+   "judge_win_vs_sft": 0.8083333333333333,
+   "kl_from_sft": 1.1408742811990662,
+   "rm_prefers_new": 0.9
+  },
+  "samples": [
+   {
+    "key": "ouyang2022training",
+    "title": "Training language models to follow instructions with human feedback",
+    "sft": "- Language models are often tuned to predict which of many answers is better, not only one answer.\n- Human raters can be used to fine-tune models, collecting judge rankings and correct answers.\n- The resulting models, InstructGPT, are tuned to predict which of the judged answers is better.\nKey method: InstructGPT",
+    "new": "- Language models can generate false or harmful content, so aligning them with human intent is needed.\n- The paper fine-tunes models with feedback from human experts, using supervised and reinforcement learning.\n- Better quality and fewer mistakes, with minimal loss on public NLP tasks.\nKey method: InstructGPT",
+    "new_sampled": [
+     "- This paper studies how language models learn human preferences over outputs.\n- It uses fine-tuning with feedback, then reinforces learning from human rankings.\n- It compares 1.3B vs 175B models, showing improved truth and toxicity, with acceptable errors.\nKey method: InstructGPT",
+     "- This paper examines how language models behave.\n- It shows small models can outrank large ones on cues like truth.\n- It fine-tunes models with human feedback, including reinforcement learning.\nKey method: Instruct-GPT",
+     "- This paper shows that large language models can generate illegal or harmful content, and they can be tuned to match human preferences.\n- Fine-tuning them with feedback from human reviewers helps align them to desired outputs.\n- Users with small models get better truth and safety ratings on many tasks.\nKey method: InstructGPT",
+     "- Language models sometimes produce false or irrelevant content.\n- This paper proposes fine-tuning them with feedback loops of human records.\n- It supports more accurate language tasks using reinforcement learning.\nKey method: InstructGPT"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.4482593536376953,
+    "rm_sft": 0.3322638273239136
+   },
+   {
+    "key": "rafailov2024direct",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "sft": "- Language models are often tuned to behave better, not to be tuned to behave better.\n- Existing methods estimate a reward model from human labels, then fine-tune the model.\n- This paper proposes a simpler approach: a direct reward model and a classification loss.\nKey method: Direct Preference Optimization",
+    "new": "- LMs are trained without human feedback, so they can't be steered directly.\n- The paper proposes a reward model for RLHF, with a closed-form solution.\n- DPO is simpler and performs as well as or better than existing methods.\nKey method: DPO",
+    "new_sampled": [
+     "- LMs learn world knowledge, but achieving precise control of behavior is hard.\n- RLHF aligns them with human preferences using reinforcement learning.\n- This paper presents DPO, a simpler method for fine-tuning LMs according to preferences.\nKey method: Direct Preference Optimization",
+     "- LM training is hard when it isn't shown.\n- The paper proposes DPO, a simpler RLHF method using closed-form rewards.\n- It matches or beats better methods, including higher sentiment and summarization while being easy to implement.\nKey method: Direct Preference Optimization",
+     "- This paper studies how to steer language models toward human preferences.\n- It improves Direct Preference Optimization, using an analytically tractable reward model.\n- DPO is stable, computationally cheap, and performs as well as or better than PPO, with fewer training steps.\nKey method: DPO",
+     "- LLMs learn general knowledge but often behave in line with human preferences.\n- They train using reinforcement learning from feedback that quantifies how good the results are.\n- The paper proposes a simple, straightforward version of the extension, called DPO.\nKey method: DPO"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.9044432640075684,
+    "rm_sft": 1.7282592058181763
+   },
+   {
+    "key": "shao2024deepseekmath",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "sft": "- DeepSeekMath is a model that scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\nKey method: GRPO",
+    "new": "- This paper studies how language models can reason mathematically.\n- It uses DeepSeekMath 7B, which is trained with math-related training data.\n- It achieves high math performance without external tools, and it improves with GRPO.\nKey method: GRPO",
+    "new_sampled": [
+     "- This paper describes a large language model trained to reason mathematically.\n- DeepSeekMath 7B is a pre-trained model that gets high math results, without needing external tools.\n- It includes training and reinforcement learning, and improves math/performance with GRPO.\nKey method: GRPO",
+     "- The paper is about using mathematical reasoning to train language models, like those of Coders themselves.\n- It reaches high math evaluation performance without using external tools; the bottom-performing method is this abstract.\n- It fosters reasoning using group-relative policy optimization, which improves math and efficiency.\nKey method: Group Relative Policy Optimization",
+     "- This paper tries to make language models do math better.\n- It uses DeepSeekMath 7B, which is fed with math-related training data.\n- It uses GRPO, a similar method to improve math and memory.\nKey method: GRPO",
+     "- This paper uses DeepSeekMATH to score high on math and coding benchmarks.\n- The paper uses GRPO, a variant of PPO, to tune deep models math skills.\n- Common Crawl provides many math-related tokens for pretraining and education.\nKey method: GRPO"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.3350605964660645,
+    "rm_sft": -1.2451211214065552
+   },
+   {
+    "key": "schulman2017proximal",
+    "title": "Proximal Policy Optimization Algorithms",
+    "sft": "- Reinforcement learning usually updates the policy per data point, which is slow.\n- This paper proposes a new objective function that allows many mini-batches.\n- The resulting methods, PPO, are easier to implement than standard policy gradient methods.\nKey method: proximal policy optimization",
+    "new": "- This paper proposes a simpler reinforcement learning method that alternates between sampling from the environment and optimizing a surrogate objective.\n- Standard policy gradient methods update one parameter per data sample, while this method uses multiple epochs of minibatch updates.\n- Experiments show it performs as well as or better than other methods, with good sample complexity.\nKey method: PPO",
+    "new_sampled": [
+     "- This paper describes a simpler reinforcement learning method for training policies.\n- It alternates between sampling interactions with the environment and optimizing the surrogate\n  using multiple minibatch updates.\n- The novel objective function enables multiple training cycles, and it performs better on tasks and\n  benchmarks.\nKey method: PPO",
+     "- The paper proposes a simplified reinforcement learning method that alternates between sampling data and running multiple minibatches.\n- The \"surrogate\" objective function is built with many different phases, allowing many updates from the same minibatch.\n- PPO performs better on various tasks, beats other online methods in tests, and runs relatively.\nKey method: PPO",
+     "- Relevance of the paper's novelty\n- Which methods are it part of; why PPO beat others\n- Its simplicity, better samples, balance of quality and ease\nKey method: PPO",
+     "- Reinforcement learning methods often use one estimator update per hill-climbing iteration.\n- This paper proposes PPO, an online method among TRPO.\n- It improves over many online methods, using fewer sample iterations and hitting well.\nKey method: PPO"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 4.352336883544922,
+    "rm_sft": 4.021652698516846
+   },
+   {
+    "key": "christiano2017deep",
+    "title": "Deep reinforcement learning from human preferences",
+    "sft": "- Reinforcement learning needs human feedback, which is hard to collect.\n- This paper proposes a human-labeled way to score a robot's trajectory.\n- It works with Atari games and robot locomotion, and trains complex behaviors.\nKey method: human-labeled",
+    "new": "- This paper trains reinforcement learning systems to interact with real environments using non-expert feedback.\n- The method defines goals as preferences between two trajectory segments, not using expert data.\n- It reduces human oversight cost, and can learn complex behaviors with human time.\nKey method: non-expert feedback",
+    "new_sampled": [
+     "- This paper trains agents that learn from human preferences over pairs of trajectory segments.\n- The approach doesn't needs the reward function, covering Atari and robot training, using under 1% of human feedback.\n- It learns complex behaviors with human effort, as others have previously learned.\nKey method: research (RL) system for goals differently shaped by human preferences",
+     "- Human preferences can be computed from pairs of trajectory pairs.\n- A model can learn from the feedback, trained on reinforcement learning tasks.\n- Reinforcement learning agents can interact with environments like Atari games and sim robots.\nKey method: this work series",
+     "- This paper trains agents to do better with human preference goals, without needing the reward function.\n- It works with non-expert goals, and these can be learned in finite human time.\n- It also trains very complex behavior with very little expert feedback.\nKey method: Explicit model-based reinforcement learning methods",
+     "- The paper trains how to communicate complex goals to reinforcement learning models.\n- It proposes non-expert human preferences between path pairs as goals.\n- This method works with many tasks, reduced feedback cost, and complex success learning.\nKey method: non-expert human preferences between pairs of trajectory segments"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.5087990760803223,
+    "rm_sft": -0.612561821937561
+   },
+   {
+    "key": "stiennon2020learning",
+    "title": "Learning to summarize from human feedback",
+    "sft": "- Language models are now trained and tested on data and metrics that are hard to collect.\n- Researchers can train a model to predict the human-preferred summary, then use it as a reward.\n- A model learns to predict which of the predicted summaries is better, then fine-tunes a summarizer.\nKey method: human-preferred summary",
+    "new": "- Language models often train on imperfect metrics like ROUGE, which measure only superficial summary quality.\n- The paper trains models to predict human preferences, using them as reinforcement learning rewards.\n- It improves summaries over human reference and generalizes to other text types, with good generalization.\nKey method: human preferences",
+    "new_sampled": [
+     "- Language models train to predict human preferences.\n- These models improve summary quality, outperforming traditional metrics.\n- The method general to other article types and produces better results.\nKey method: human preferences",
+     "- Language models train to produce summaries that score well, using human comparisons.\n- The paper trains models to predict human preferences, using a reward function to tune the model.\n- It applies the method to Reddit-style summaries and improves over previous methods, with transfer to news content too.\nKey method: human recommendations model.\nKey method: human preferences model.\nKey method: human recommendations model.\nKey method: human preferences model.\nKey method: human recommendations model.\nKey method: human preferences model.\nKey method: human recommendations model.\nKey method: human preferences model.\nKey method: human recommendations model.\nKey method: human recommendations model.\nKey method: human preferences model.\nKey method: human recommendations model.\nKey method: human preferences",
+     "- Language models often test summaries, so data and metrics used affect results.\n- Researchers find training a model to satisfy human preferences improves summaries.\n- This paper trains a model to predict human-preferred summaries, then fine-tunes them with a reinforcement learning method.\nKey method: hypernetwork",
+     "- This paper studies how people prefer summaries of articles like TL;DRs.\n- It trains a model to predict these preferences and uses them as reinforcement learning reward.\n- It improves summary quality even with more data, and generalizes to other document types.\nKey method: reinforcement learning"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 2.9593346118927,
+    "rm_sft": 1.7601292133331299
+   },
+   {
+    "key": "bai2022constitutional",
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "sft": "- AI systems are now used to judge other AI, not only humans.\n- The human judge only sees the final answer, not the reasoning.\n- The AI learns from its own critiques, improving a model until it scores the best.\nKey method: RL from AI Feedback",
+    "new": "- AI researchers are using AI to help supervise it, without human labels.\n- The method trains a harmless AI assistant using reinforcement learning.\n- It uses a preference model to evaluate which of two AI responses is better.\nKey method: RLAIF",
+    "new_sampled": [
+     "- AI here means AI assistants that run on predefined rules to prevent harmful outputs.\n- The process uses both supervised and reinforcement learning phases, relying on question preferences.\n- This paper demonstrates stronger human judgment using reason-based reasoning.\nKey method: Constitutional AI.\nKey method: RLAIF.\nKey method: RLE.\nKey method: REIL.\nKey method: REIL.\nKey method: REIL.\nKey method: REIL.\nKey method: REIL.\nKey method: RLE.\nKey method: REIL.\nKey method: REIL.\nKey method: REIL.\nKey method: REIL.\nKey method: RLE.\nKey method: REIL.\nKey method: REIL.",
+     "- AI trains a harmless assistant via rules and a reinforcement learning method.\n- The process uses both supervised and reinforcement learning phases with evaluation signals.\n- RL from AI Feedback uses a preference model from differentiation learning to reward AI evaluations.\nKey method: RLAIF",
+     "- Researchers can use AI to supervise it more safely.\n- They train AI through supervised learning and reinforcement learning.\n- Human judgments are made from feedback and feedback models.\nKey method: RLAIF",
+     "- The paper trains AI to help judge harmful responses, using rules and feedback.\n- It trains the AI to refine outputs, using performance feedback from human judgments.\n- It trains the AI with RL from AI feedback, using reinforcement learning methods.\nKey method: RLAIF"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.6717357635498047,
+    "rm_sft": 2.2528698444366455
+   },
+   {
+    "key": "ahmadian2024back",
+    "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+    "sft": "- AI alignment is often treated as a bonus in reward signals, not a core part of training.\n- Existing methods (PPO) are computationally heavy; this paper proposes simpler variants.\n- The simpler methods beat both PPO and RAFT, and are easier to implement.\nKey method: REINFORCE",
+    "new": "- This paper studies how to align language models with human preferences.\n- It compares PPO, a simpler method, with DPO and RAFT, which avoid PPO.\n- It argues most PPO components are unnecessary, and it favors REINFORCE-style methods.\nKey method: REINFORCE-style optimization variants",
+    "new_sampled": [
+     "- This paper studies how reinforcing learning from feedback can align language models.\n- Most explanations are less relevant to RLHF, and cheaper reinforcement methods outperform PPO.\n- The authors say simplicity is powerful, and LLMs can benefit from online RL without large cost.\nKey method: REINFORCE",
+     "- This paper argues most of the motivating details of PPO are less practical in alignment work.\n- Most of PPO's motivating rules are irrelevant, including computational cost and precise methods.\n- REINFORCE-style RLHF methods outperform PPO and DPO/RAFT, with algorithms that outperform, according to the paper.\nKey method: REINFORCE-style optimization variants",
+     "- RLHF uses reinforcement learning to align language models with human preferences.\n- PPO is a common reinforcement learning method, but it is resource-hungry and prone to tuning issues.\n- This paper studies choice points in the verification function, shows algorithms that don't require PPO, and compares them to PPO, resulting in better results with less cost.\nKey method: REINFORCE-style optimization variants",
+     "- RLAH felt two PPO's inside, then switched to REINFORCE.\n- Most alignment principles seemed less useful, prompting simpler methods.\n- REINFORCE uses fewer expensive calculations, and it beats both PPO and DPO.\nKey method: REINFORCE-style optimization variants.\nExplain this paper to a newcomer\n- This paper argues that DEFINITE:\n- This paper argues that REINFORCE-style optimization methods can do as well as or better than PPO and DPO.\n- REINFORCE-style methods use fewer cost-intensive calculations, and outperform both PPO and DPO.\nThis paper uses REINFORCE to align language models based on human preferences, with minimal computation.\nKey method: REINFORCE-style method"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 4.163570880889893,
+    "rm_sft": 1.870469331741333
+   }
+  ]
+ },
+ "100": {
+  "iters": 30,
+  "val_loss": 2.013,
+  "result": {
+   "sft": {
+    "greedy": {
+     "pass": 0.8833333333333333,
+     "format_ok": 1.0,
+     "method_ok": 0.8833333333333333,
+     "words_ok": 1.0,
+     "mean_words": 44.983333333333334
+    },
+    "sampled": {
+     "pass": 0.7625,
+     "format_ok": 0.9875,
+     "method_ok": 0.7708333333333334,
+     "words_ok": 0.9916666666666667,
+     "mean_words": 45.016666666666666
+    },
+    "rm_mean": 2.162089993804693
+   },
+   "new": {
+    "greedy": {
+     "pass": 0.7666666666666667,
+     "format_ok": 1.0,
+     "method_ok": 0.8333333333333334,
+     "words_ok": 0.9166666666666666,
+     "mean_words": 49.083333333333336
+    },
+    "sampled": {
+     "pass": 0.7375,
+     "format_ok": 0.9958333333333333,
+     "method_ok": 0.8083333333333333,
+     "words_ok": 0.9333333333333333,
+     "mean_words": 49.541666666666664
+    },
+    "rm_mean": 2.7481795767943065
+   },
+   "judge_win_vs_sft": 0.6,
+   "kl_from_sft": 1.352449112562587,
+   "rm_prefers_new": 0.6
+  },
+  "samples": [
+   {
+    "key": "ouyang2022training",
+    "title": "Training language models to follow instructions with human feedback",
+    "sft": "- Language models are often tuned to predict which of many answers is better, not only one answer.\n- Human raters can be used to fine-tune models, collecting judge rankings and correct answers.\n- The resulting models, InstructGPT, are tuned to predict which of the judged answers is better.\nKey method: InstructGPT",
+    "new": "- Language models don't inherently know what a user wants.\n- The authors collect human-written examples of what they want the model to do.\n- They then fine-tune the model with human preference, using ranking comparisons as extra feedback.\nKey method: InstructGPT",
+    "new_sampled": [
+     "- Language models don't inherently answer what a user wants.\n- In this paper, humans write model behavior examples.\n- These are used to further tune the model using human preference.\nKey method: InstructGPT",
+     "- Language models don't make people want their answers.\n- In this paper, humans write prompts asking what the model should output.\n- The model is then trained with human preference comparisons; the extra learning uses human ranking tests.\nKey method: InstructGPT",
+     "- Trains a language model using human-written questions and their expected answers.\n- Adds a second layer of human preference, using rankings of model outputs.\n- Training errors are limited, so the model stays close to human judgments while making simple mistakes.\nKey method: InstructGPT",
+     "- Large language models often don't follow users' intent.\n- The authors collect labeled model answers from people writing them.\n- They also gathered rankings of model outputs, measured by JMLR.\n- Adding reinforcement learning from human feedback improved both correctness and friendliness.\nKey method: InstructGPT"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.0818381309509277,
+    "rm_sft": 0.3322638273239136
+   },
+   {
+    "key": "rafailov2024direct",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "sft": "- Language models are often tuned to behave better, not to be tuned to behave better.\n- Existing methods estimate a reward model from human labels, then fine-tune the model.\n- This paper proposes a simpler approach: a direct reward model and a classification loss.\nKey method: Direct Preference Optimization",
+    "new": "- Large language models learn from broad world knowledge without humans writing their questions.\n- Trains them with human preferences, which can be hard to capture.\n- The paper trains the model using a new, closed-form preference model.\nKey method: Direct Preference Optimization",
+    "new_sampled": [
+     "- The paper trains a language model using human preference comparisons between model answers.\n- A new reward model is built in closed form, instead of from a sampled policy.\n- The original model is then adjusted using reinforcement learning to maximize the estimated reward.\nKey method: Direct Preference Optimization",
+     "- Large language models learn general knowledge without humans writing their questions.\n- Collecting human tastes by comparing model answers, then fine-tunes the model using reinforcement learning.\n- The paper trains the model to match human preferences using a reward model in closed form.\nKey method: Direct Preference Optimization",
+     "- LLMs learn from broad world knowledge; they are often trained without humans.\n- People want particular generations to say things they care about, so the paper trains the LM using human preference comparisons.\n- The method trains the model with reinforcement learning, staying close to the base model.\nKey method: Direct Preference Optimization",
+     "- Unsupervised models learn from large amounts of text.\n- RLHF trains them using human preference comparisons over model answers.\n- The paper trains the model under a new, stable weighted scoring rule.\nKey method: Direct Preference Optimization"
+    ],
+    "judge": [
+     "B",
+     "B"
+    ],
+    "rm_new": 2.7910635471343994,
+    "rm_sft": 1.7282592058181763
+   },
+   {
+    "key": "shao2024deepseekmath",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "sft": "- DeepSeekMath is a model that scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\nKey method: GRPO",
+    "new": "- The paper trains a language model on math problems without using external tools.\n- It combines about a billion of common web sources with natural language and code.\n- It trains the model to reason mathematically using a learned weighting rule.\nKey method: Group Relative Policy Optimization",
+    "new_sampled": [
+     "- Language models struggle with complex, structured reasoning, which this paper trains to do more effectively.\n- Eight billion of the model's tokens were from common web data, and the rest were from human-written code and natural language.\n- Training the model for six quarters with about a billion of each type of data beat standard training using only human and token summaries.\nKey method: GRPO",
+     "- The paper trains a model to reason mathematically using large web data.\n- It includes both code facts and natural language by splitting data into groups.\n- Walking these groups in small doses increases reasoning power while keeping memory usage low.\nKey method: Group Relative Policy Optimization",
+     "- DeepSeekMath trains a model to reason mathematically using inorganic web data.\n- It learns from about a billion commonsense statements about math, plus natural language and code.\n- Group relative policy optimization makes the memory usage lower while keeping the reasoning ability.\nKey method: Group Relative Policy Optimization",
+     "- This paper trains a language model on math problems and training videos.\n- It uses permuting the order of the tokens, so the result is robust to such flips.\n- It trains them with a combined strategy: self-trains on the models themselves, plus human writing.\nKey method: GRPO"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 1.4260047674179077,
+    "rm_sft": -1.2451211214065552
+   },
+   {
+    "key": "schulman2017proximal",
+    "title": "Proximal Policy Optimization Algorithms",
+    "sft": "- Reinforcement learning usually updates the policy per data point, which is slow.\n- This paper proposes a new objective function that allows many mini-batches.\n- The resulting methods, PPO, are easier to implement than standard policy gradient methods.\nKey method: proximal policy optimization",
+    "new": "- RL trains a policy (an agent's decision rule) using interaction with the environment.\n- Standard training updates the policy one step at once using one data sample.\n- The authors propose a new objective that trains the policy using several minibatches per epoch.\nKey method: proximal policy optimization",
+    "new_sampled": [
+     "- RL is a form of reinforcement learning, where an agent interacts with an environment while being encouraged to optimize behavior.\n- Standard policy gradient methods update the policy once per data sample.\n- The authors propose a new objective that runs multiple minibatch updates per epoch.\n- The method beats standard policy learning in a wide range of tasks, being simpler to implement.\nKey method: proximal policy optimization",
+     "- RL trains a model to make good decisions, but each update can be too large.\n- The author proposes updating the model with multiple small, stable steps per data sample.\n- PPO uses a trust-region-style update, keeping the change small.\nKey method: PPO",
+     "- RL trains a model to act well, but collecting full feedback per sample is hard.\n- The authors sample data through interactions and then optimize a new objective using many small updates.\n- Their method beats standard single-step updates on standard tasks, while being simpler to implement.\nKey method: proximal policy optimization",
+     "- RL trains a policy to make the best choices, but direct gradient estimation is unreliable.\n- POMC trains a new model using many small regular updates per update.\n- The paper states PPO beats standard policy gradient methods in text.\nKey method: proximal policy optimization"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 2.765023708343506,
+    "rm_sft": 4.021652698516846
+   },
+   {
+    "key": "christiano2017deep",
+    "title": "Deep reinforcement learning from human preferences",
+    "sft": "- Reinforcement learning needs human feedback, which is hard to collect.\n- This paper proposes a human-labeled way to score a robot's trajectory.\n- It works with Atari games and robot locomotion, and trains complex behaviors.\nKey method: human-labeled",
+    "new": "- RL systems learn from rewards, but humans don't.\n- The authors train the agent to behave well using human preference comparisons between two trajectory segments.\n- About one percent of the interactions are human checked, so humans can run the agent for hours.\nKey method: non-expert human preferences",
+    "new_sampled": [
+     "- RL systems that handle real or simulated environments must communicate goals.\n- In this work, a state expert learns complex behaviors from human preference comparisons between two trajectories.\n- About an hour of human time is needed to achieve the behaviors, and about 0.1% of the interactions are checked for answers.\nKey method: state expert",
+     "- RL systems learn from rewards, which humans usually don't specify.\n- Here, the team trains a simple agent to play Atari and simulate robot locomotion using human preference comparisons of two trajectories.\n- About less than a percent of human interactions get measured, so humans can get minimal feedback.\nKey method: non-expert preferences",
+     "- RL systems must express complex goals to real people using their preferences.\n- The authors trained an agent on multiple trajectories people want, without a reward.\n- Human input was limited so the behavior learned was sophisticated.\nKey method: the authors",
+     "- RL systems learn from action sequences, but humans don't.\n- RL models human preferences between two segments of a trajectory.\n- A simple feedback rule, applied to about one percent of the robot's actions, trains the model.\nKey method: simple feedback rule"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 1.8565945625305176,
+    "rm_sft": -0.612561821937561
+   },
+   {
+    "key": "stiennon2020learning",
+    "title": "Learning to summarize from human feedback",
+    "sft": "- Language models are now trained and tested on data and metrics that are hard to collect.\n- Researchers can train a model to predict the human-preferred summary, then use it as a reward.\n- A model learns to predict which of the predicted summaries is better, then fine-tunes a summarizer.\nKey method: human-preferred summary",
+    "new": "- Trains a model to predict the human-preferred summary of a post.\n- Uses that model as a reward, so the summarization policy is optimized for human taste.\n- The method beats human references and larger models using standard training, and transfers to news articles.\nKey method: reinforcement learning",
+    "new_sampled": [
+     "- Trains a model to predict the human-preferred summary for each item in a list.\n- Uses that as a reward, so the summary gets better over time.\n- Lenses the method on human comparisons, and it works with news articles without extra fine-tuning.\nKey method: reinforcement learning",
+     "- Language models are often trained on data and metric choices themselves instead of what humans want.\n- The authors have collected human comparisons between summaries, and use a reward model to optimize their answers.\n- The transfer problem is also addressed by using transfer learning instead of hand-written training rules.\nKey method: reinforcement learning",
+     "- Trains a model to predict the human-preferred summary of a post, based on human opinions.\n- Uses that reward as a secondary training goal, beatting ROUGE on TL;DR data.\n- Works with CNNs on news articles, staying close to human choice without heavy domain training.\nKey method: reinforcement learning",
+     "- Trains a model to predict the human-preferred summary of a text.\n- A GASCAP dataset scores summaries, and the model beats human reference baselines.\n- Their reward generalizes to new datasets, and their fine-tuned models beat standard human reference training.\nKey method: reinforcement learning"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 2.8814303874969482,
+    "rm_sft": 1.7601292133331299
+   },
+   {
+    "key": "bai2022constitutional",
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "sft": "- AI systems are now used to judge other AI, not only humans.\n- The human judge only sees the final answer, not the reasoning.\n- The AI learns from its own critiques, improving a model until it scores the best.\nKey method: RL from AI Feedback",
+    "new": "- The paper trains a harmless AI assistant without humans writing what the assistant should do.\n- A model is first trained on sample answers, then revised by the model itself.\n- A preference model scores which of the two samples is better, and RL trains the assistant using that as a reward.\nKey method: RLAIF",
+    "new_sampled": [
+     "- A harmless AI assistant trains itself by reasoning, without humans writing the rules.\n- The supervisor chooses which answers are better, based on the AI's own preferences.\n- A preference model trains the AI using feedback from this ranking of answers.\nKey method: RLAIF",
+     "- The paper trains a harmless AI assistant without humans writing which answers are bad.\n- A human picks samples, and another model compares them.\n- A preference model scores their choices, then trains the assistant with RL.\nKey method: RLAIF",
+     "- AI is often hostile, so calling it out doesn't cut it.\n- This paper trains a safe AI without humans writing the rules.\n- A model picks which samples are good, then trains a preference model.\nKey method: RLAIF",
+     "- AI systems can get angry and hurtful, but that isn't a problem.\n- The authors first train a harmless AI on a dataset.\n- They then give the AI explanations for its own answers, so people can specify how they want this AI to behave.\nKey method: Constitutional AI"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.574986219406128,
+    "rm_sft": 2.2528698444366455
+   },
+   {
+    "key": "ahmadian2024back",
+    "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+    "sft": "- AI alignment is often treated as a bonus in reward signals, not a core part of training.\n- Existing methods (PPO) are computationally heavy; this paper proposes simpler variants.\n- The simpler methods beat both PPO and RAFT, and are easier to implement.\nKey method: REINFORCE",
+    "new": "- RLHF trains a model to match human preference comparisons, but this is costly.\n- The authors note most of the PPO's design goals are less practical.\n- They propose simpler, cheaper optimization variants, like DPO and RAFT.\nKey method: REINFORCE-style optimization variants",
+    "new_sampled": [
+     "- RLHF trains a model to behave humanely, but humans vary, so algorithms struggle.\n- The canonical RLHF method, PPO, is computationally heavy and requires heavy tuning.\n- The authors re-examine most of PPO's need, find simpler online training beats it, and propose RAFT\u2014a cost-effective alternative.\nKey method: RAFT",
+     "- RLHF trains a language model to match human preference comparisons.\n- The canonical method for tuning the objective is PPO, which is expensive to run.\n- The authors find most of PPO's points of interest are less relevant, and simpler optimizerswork more efficiently.\nKey method: REINFORCE",
+     "- RLHF trains language models to match human preferences, but humans are costly.\n- Traditional RL optimization is expensive and requires tuning many settings.\n- The authors re-examine how alignment works, using online feedback without humans.\nKey method: REINFORCE-style optimization variants",
+     "- RLHF trains a model to match human preference comparisons.\n- Proximal Policy Optimization is a standard meta-learning method.\n- The authors say most of the learning rules in PPO are unnecessary, and simpler offline training beats them.\nKey method: REINFORCE"
+    ],
+    "judge": [
+     "B",
+     "B"
+    ],
+    "rm_new": 4.379299640655518,
+    "rm_sft": 1.870469331741333
+   }
+  ]
+ },
+ "200": {
+  "iters": 60,
+  "val_loss": 1.725,
+  "result": {
+   "sft": {
+    "greedy": {
+     "pass": 0.8833333333333333,
+     "format_ok": 1.0,
+     "method_ok": 0.8833333333333333,
+     "words_ok": 1.0,
+     "mean_words": 44.983333333333334
+    },
+    "sampled": {
+     "pass": 0.7625,
+     "format_ok": 0.9875,
+     "method_ok": 0.7708333333333334,
+     "words_ok": 0.9916666666666667,
+     "mean_words": 45.016666666666666
+    },
+    "rm_mean": 2.162089993804693
+   },
+   "new": {
+    "greedy": {
+     "pass": 0.75,
+     "format_ok": 0.9833333333333333,
+     "method_ok": 0.7666666666666667,
+     "words_ok": 0.9666666666666667,
+     "mean_words": 46.2
+    },
+    "sampled": {
+     "pass": 0.7125,
+     "format_ok": 0.9958333333333333,
+     "method_ok": 0.7375,
+     "words_ok": 0.975,
+     "mean_words": 45.63333333333333
+    },
+    "rm_mean": 2.360599285115798
+   },
+   "judge_win_vs_sft": 0.5083333333333333,
+   "kl_from_sft": 1.2990405746782872,
+   "rm_prefers_new": 0.55
+  },
+  "samples": [
+   {
+    "key": "ouyang2022training",
+    "title": "Training language models to follow instructions with human feedback",
+    "sft": "- Language models are often tuned to predict which of many answers is better, not only one answer.\n- Human raters can be used to fine-tune models, collecting judge rankings and correct answers.\n- The resulting models, InstructGPT, are tuned to predict which of the judged answers is better.\nKey method: InstructGPT",
+    "new": "- Language models can give untruthful or toxic answers, even with small models.\n- The authors fine-tune GPT-3 using human feedback on a set of labeler examples.\n- Better models get better rankings, even with far fewer parameters.\nKey method: InstructGPT",
+    "new_sampled": [
+     "- Language models often give misleading answers, if not proper ones.\n- This paper fine-tunes models with human checking labels.\n- Results show better answers than a base 175B version.\nKey method: InstructGPT",
+     "- Making good answer emails has trouble balancing usefulness, truthfulness, and safety.\n- Humans pick who answers models trumps models learn through data, then pair that data with human rankings.\n- Models with human feedback are tuned on code of the set of answers, using a stage-and-wash method.\nKey method: InstructGPT",
+     "- Models often give bad answers, even with small text models.\n- The paper teaches a language model to follow human feedback.\n- Ratings for model-output rankings improve results, so it matures into InstructGPT.\nKey method: InstructGPT",
+     "- Language models often answer questions poorly, sometimes spouting false, toxic responses.\n- The authors fine-tune models that discuss desired behavior to run sequentially with human feedback.\n- Better at answering, cheaper to run, and has a small backlash.\nKey method: InstructGPT"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.4774389266967773,
+    "rm_sft": 0.3322638273239136
+   },
+   {
+    "key": "rafailov2024direct",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "sft": "- Language models are often tuned to behave better, not to be tuned to behave better.\n- Existing methods estimate a reward model from human labels, then fine-tune the model.\n- This paper proposes a simpler approach: a direct reward model and a classification loss.\nKey method: Direct Preference Optimization",
+    "new": "- The paper trains language models to prefer answers that fit human preferences.\n- It uses a simple classification loss, no human labels, and no reinforcement learning.\n- It beats RLHF-style training and beats PPO-style training, while being simpler.\nKey method: Direct Preference Optimization (DPO)",
+    "new_sampled": [
+     "- We train a simple language model to judge how good its outputs are.\n- The judge learns a scoring model that rewards LLM answers from high to poor.\n- It selects the appropriate scale, then revisions training.\nKey method: Direct Preference Optimization (DPO)",
+     "- Plain-language models that are trained without human labels often make hard choices: favoring answers that seem safe, avoiding answers that look good.\n- They use a learned reward model that says the model will succeed if it scores well on learned metrics.\n- The paper uses it to fine-tune the language model to align exactly with that reward.\nKey method: Direct Preference Optimization (DPO)",
+     "- Use no human labels for model predictions.\n- Train a simple reward model that scores how answers sound good.\n- Rinse and brush the model repeatedly, then optimize it.\nKey method: Direct Preference Optimization (DPO)",
+     "- The authors simplify fine-tuning the language model to judge how its answers are supposed to be.\n- They only label answers that can be compared, rather than labeling human judgments.\n- Two training methods can be compared; the paper proposes Direct Preference Optimization, a simple method.\nKey method: Direct Preference Optimization"
+    ],
+    "judge": [
+     "B",
+     "B"
+    ],
+    "rm_new": 2.9745354652404785,
+    "rm_sft": 1.7282592058181763
+   },
+   {
+    "key": "shao2024deepseekmath",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "sft": "- DeepSeekMath is a model that scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\nKey method: GRPO",
+    "new": "- DeepSeekMath is a language model that teaches math reasoning using web data.\n- It scores 51.7% on math benchmarks without external toolkits.\n- Its reasoning comes from web data and a memory-based training method.\nKey method: DeepSeekMath 7B",
+    "new_sampled": [
+     "- DeepSeekMath is a language model that trains on way too many math facts for human due to how many are trained on.\n- Advances weren't from math itself, but from web data pulled into it.\n- It frees GPT-2 to use them for reasoning, and keeps nice non-pretty-looks versions.\nKey method: DeepSeekMath 7B",
+     "- DeepSeek picks math reasoning text, video, and code layers.\n- Nothing: it's a learned model that trains them with math commonsword examples.\n- No external lab test Egypt: it rates better than its strict sturdier model.\nKey method: DeepSeekMath 7B",
+     "- DeepSeekMath trains a language model to math reasoning.\n- It uses common web data across mathematics, code, and natural language.\n- It doesn't run external business mathematics tools or judges.\nKey method: DeepSeekMath 7B",
+     "- DeepSeekVM trains mathematical problem-solving models using tinygether's massive web content.\n- It pairs code writing data with clean, single science templates.\n- DeepSeekMath improves the standard back propagation trainer, drawing fitively-adjusted algorithm metrics.\nKey method: DeepSeekMath 7B"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 1.898346185684204,
+    "rm_sft": -1.2451211214065552
+   },
+   {
+    "key": "schulman2017proximal",
+    "title": "Proximal Policy Optimization Algorithms",
+    "sft": "- Reinforcement learning usually updates the policy per data point, which is slow.\n- This paper proposes a new objective function that allows many mini-batches.\n- The resulting methods, PPO, are easier to implement than standard policy gradient methods.\nKey method: proximal policy optimization",
+    "new": "- The paper proposes a reinforcement learning method that alternates between sampling data and optimizing a surrogate goal.\n- Standard policy gradient training updates one objective per data sample, which is too slow.\n- The new method, PPO, uses several training epochs per data sample, simpler to implement, and performs better.\nKey method: PPO",
+    "new_sampled": [
+     "- Randomly train the model that replaces the reward and cost function to update the policy.\n- One update rule trains a refuser model that judges new data and avoids harmful updates.\n- It trades off simple implementation against richer training options, using it as an upgrade.\nKey method: proximal policy optimization (PPO)",
+     "- A reinforcement learning method that samples from the environment and updates a hidden store.\n- This avoids having to round each update's variance, which keeps it simpler.\n- It leaves room for other methods and works across Atari and robotics.\nKey method: PPO",
+     "- This paper proposes a simpler way to learn from raw rewards.\n- It updates a surrogate test that estimates what you'd do better, instead of just the policy.\n- It beats standard standard policy gradient training, which usually has few samples.\nKey method: PPO",
+     "- The paper proposes an online reinforcement learning method that samples data that can be used as a stand-in goal.\n- It uses a surrogate objective, trained from trials of real data, instead of actual data.\n- It beats established simple methods and beats smarter ones in training set size.\nKey method: PPO"
+    ],
+    "judge": [
+     "B",
+     "A"
+    ],
+    "rm_new": 4.170783996582031,
+    "rm_sft": 4.021652698516846
+   },
+   {
+    "key": "christiano2017deep",
+    "title": "Deep reinforcement learning from human preferences",
+    "sft": "- Reinforcement learning needs human feedback, which is hard to collect.\n- This paper proposes a human-labeled way to score a robot's trajectory.\n- It works with Atari games and robot locomotion, and trains complex behaviors.\nKey method: human-labeled",
+    "new": "- The paper trains complex RL agents to use a set of goals that are hard to formalize.\n- It uses a human preference between two trajectory segments, instead of a learned reward.\n- It works on Atari games and robot training, without access to the reward function.\nKey method: non-expert human preferences",
+    "new_sampled": [
+     "- This paper trains AI agents to play games and move robots\u2014we don't judge good answers automatically.\n- It uses of human preferences between pairs of trajectory segments.\n- It avoids learning a separate reward function, which is much cheaper.\nKey method: non-expert human preferences",
+     "- This paper teaches advanced reinforcement learning to deal with complex goals.\n- It uses human preferences between two segments of a trajectory, instead of a learned reward.\n- It learns from as much as six hours of human time, and few days of reinforcement learning.\nKey method: multi-step learning",
+     "- The paper trains uses people's preferences between pair of trajectory segments.\n- It works better without a reward function than one, and gets good behavior.\n- It is simpler than RL methods with learned reward, and doesn't need them.\nKey method: beat sequences",
+     "- This paper defines a set of goals that fit a simple reinforcement learning set-up.\n- People improve suitability at cheaply, and trade off against near complete success.\n- Research using it works like a game about beating a human automatically.\nKey method: actions defined as promise-joystick-shaped pairs of state-trajectory pairs."
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.1875085830688477,
+    "rm_sft": -0.612561821937561
+   },
+   {
+    "key": "stiennon2020learning",
+    "title": "Learning to summarize from human feedback",
+    "sft": "- Language models are now trained and tested on data and metrics that are hard to collect.\n- Researchers can train a model to predict the human-preferred summary, then use it as a reward.\n- A model learns to predict which of the predicted summaries is better, then fine-tunes a summarizer.\nKey method: human-preferred summary",
+    "new": "- Training and testing language models often favors metrics like ROUGE, which are hard stand-in scores.\n- The authors train a model to predict the human-preferred summary, then use it as a reward.\n- The model beats both human reference summaries and better training models.\nKey method: human-preferred summary",
+    "new_sampled": [
+     "- Training and testing methods for summarization often judges too loosely, just taking ROUGE-style score means.\n- The authors train a reward (human preference) model that predicts which summary answers people's preferences.\n- Everyone's agrees it beats training a model using only human preference training.\nKey method: human-preferred summary",
+     "- Models get training data and whose scores are used, people write.\n- It trains a model to predict the human-preferred summary.\n- It kicks a reinforcement learning tell good summary model, using its score.\nKey method: human-preferred summary",
+     "- Training successful models often pit them against humans, who are hard to collect.\n- A simpler reward model using human preferences works much better than fine-tuned ROUGE.\n- The method trains a human preference model that scores outputs.\nKey method: human preference model",
+     "- The paper trains a summarizer judged by human preferences instead of raw ROUGE scores.\n- It recently got better, so it's worth finding a new different metric.\n- It's a reinforcement learning method, not just hand-written rules.\nKey method: human-preferred summary"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 1.7846894264221191,
+    "rm_sft": 1.7601292133331299
+   },
+   {
+    "key": "bai2022constitutional",
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "sft": "- AI systems are now used to judge other AI, not only humans.\n- The human judge only sees the final answer, not the reasoning.\n- The AI learns from its own critiques, improving a model until it scores the best.\nKey method: RL from AI Feedback",
+    "new": "- Training a harmless AI assistant without human labels is hard.\n- The authors use a preference model that scores pairs of answers.\n- The model judges which answer is better, then trains RL with it as reward.\nKey method: Constitutional AI",
+    "new_sampled": [
+     "- The paper trains a harmless AI assistant by having it judge its own behavior.\n- It compares two methods: a learned model with revised answers and a reinforcement learning model.\n- It uses a learned preference model as reward for optimal answers.\nKey method: Constitutional AI",
+     "- Run two AI assistants, fed different learning tasks.\n- The first trains itself by judged answers, the second favors it.\n- A preference model learns so choices say what it prefers.\nKey method: Constitutional AI",
+     "- A harmless AI assistant helps trainers learn better.\n- It uses a judge model that makes rankings of true descriptions before human judgment.\n- A training model uses this judge model to score its own responses.\nKey method: Constitutional AI",
+     "- Training a harmless AI assistant without humans picking answers by hand.\n- It wins favor from a learned score learned from human preferences, so no human-labeling.\n- A judge reviews its choice, remembers it, and tests it by RL in the same model.\nKey method: Constitutional AI"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 1.6910176277160645,
+    "rm_sft": 2.2528698444366455
+   },
+   {
+    "key": "ahmadian2024back",
+    "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+    "sft": "- AI alignment is often treated as a bonus in reward signals, not a core part of training.\n- Existing methods (PPO) are computationally heavy; this paper proposes simpler variants.\n- The simpler methods beat both PPO and RAFT, and are easier to implement.\nKey method: REINFORCE",
+    "new": "- This paper asks whether reinforcement learning from human feedback, a common RL method, is actually justified.\n- It proposes a simpler, cheaper method that works well, and a more complex, expensive PPO-style method that does not.\n- It argues that the paper's reasoning is mostly unnecessary, and it names a simpler method.\nKey method: REINFORCE-style optimization variants",
+    "new_sampled": [
+     "- Language models learn from reinforcement learning from human feedback, which avoids heavy inference.\n- The paper says PPO is costly and risky, so it avoids it.\n- It uses simpler, ancestrally-backed optimal method, REINFORCE-style, outperforming PPO and DPO.\nKey method: REINFORCE-style optimization",
+     "- RLHF trains AI models using human preference comparisons.\n- The paper argues much of training costs are wasted, so simple, cheap methods work.\n- PPO is complex and noisy, while RLF-based methods are simpler.\nKey method: REINFORCE-style optimization variants with no external trainees",
+     "- Alignment with human preferences is hard to do in reinforcement learning from human feedback, which is slow, expensive, and hard to tune.\n- A simpler method, REINFORCE-style training, beats PPO without additional retraining.\n- It uses few adjustment parameters, so it's good for cost-sensitive online optimization.\nKey method: REINFORCE-style optimization variants",
+     "- Training language models using reinforcement learning for human preference alignment is expensive.\n- The authors propose simpler, cheaper alternatives that do not use heavy training or costly hardware.\n- They use fewer words but keep the original three methods, so the change is direct.\nKey method: REINFORCE-style optimization variants"
+    ],
+    "judge": [
+     "A",
+     "B"
+    ],
+    "rm_new": 2.741851329803467,
+    "rm_sft": 1.870469331741333
+   }
+  ]
+ },
+ "400": {
+  "iters": 120,
+  "val_loss": 1.64,
+  "result": {
+   "sft": {
+    "greedy": {
+     "pass": 0.8833333333333333,
+     "format_ok": 1.0,
+     "method_ok": 0.8833333333333333,
+     "words_ok": 1.0,
+     "mean_words": 44.983333333333334
+    },
+    "sampled": {
+     "pass": 0.7625,
+     "format_ok": 0.9875,
+     "method_ok": 0.7708333333333334,
+     "words_ok": 0.9916666666666667,
+     "mean_words": 45.016666666666666
+    },
+    "rm_mean": 2.162089993804693
+   },
+   "new": {
+    "greedy": {
+     "pass": 0.85,
+     "format_ok": 1.0,
+     "method_ok": 0.8666666666666667,
+     "words_ok": 0.9666666666666667,
+     "mean_words": 47.766666666666666
+    },
+    "sampled": {
+     "pass": 0.75,
+     "format_ok": 0.9875,
+     "method_ok": 0.7916666666666666,
+     "words_ok": 0.9583333333333334,
+     "mean_words": 47.50833333333333
+    },
+    "rm_mean": 3.085088854034742
+   },
+   "judge_win_vs_sft": 0.7166666666666667,
+   "kl_from_sft": 1.0943055569730455,
+   "rm_prefers_new": 0.65
+  },
+  "samples": [
+   {
+    "key": "ouyang2022training",
+    "title": "Training language models to follow instructions with human feedback",
+    "sft": "- Language models are often tuned to predict which of many answers is better, not only one answer.\n- Human raters can be used to fine-tune models, collecting judge rankings and correct answers.\n- The resulting models, InstructGPT, are tuned to predict which of the judged answers is better.\nKey method: InstructGPT",
+    "new": "- Language models can make things untruthful, toxic, or useless.\n- The authors fine-tune GPT-3 with human-written prompts and reinforcement learning.\n- The resulting model, InstructGPT, is preferred over GPT-3 on tasks and shows reduced toxicity.\nKey method: InstructGPT",
+    "new_sampled": [
+     "- This paper shows language models can be tuned to match user preferences.\n- Two versions of model, GPT-3 and GPT-1.1, were tested on tasks.\n- GPT-1.1 got answers closer to what users wanted, in truth and toxicity.\nKey method: InstructGPT",
+     "- Large language models can produce things that don't match user preferences.\n- This paper tunes GPT-3 with human-written prompts to make outputs more understandable to users.\n- The final model, InstructGPT, wins test tasks, including being less toxic and more truthful.\nKey method: InstructGPT",
+     "- Large language models can produce untruths, toxic answers, or useless text.\n- The authors train models by having humans write helpful prompts and later rank outputs.\n- GPT-3 is checked on prompts, and smaller models outperform it on required correctness.\nKey method: InstructGPT",
+     "- Language models can make things false, toxic, or useful.\n- This paper trains chatbots on prompts from open-model labelers.\n- It trains on outputs that people prefer and on outputs that people are free to say.\nKey method: InstructGPT"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.1516518592834473,
+    "rm_sft": 0.3322638273239136
+   },
+   {
+    "key": "rafailov2024direct",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "sft": "- Language models are often tuned to behave better, not to be tuned to behave better.\n- Existing methods estimate a reward model from human labels, then fine-tune the model.\n- This paper proposes a simpler approach: a direct reward model and a classification loss.\nKey method: Direct Preference Optimization",
+    "new": "- Large language models learn world knowledge, but they are often steered by humans.\n- Standard RLHF trains a reward model and then tunes the model to match human preferences.\n- This paper proposes DPO, which trains a simple classification loss directly on human preferences.\nKey method: Direct Preference Optimization",
+    "new_sampled": [
+     "- Large language models learn general world knowledge, but control their behavior is fuzzy.\n- RLHF trains models to match human preferences using human ratings of model answers.\n- This paper tweaks the reward model for one simple classification loss, yielding DPO.\nKey method: DPO",
+     "- Unsuphibited word models learn what they know, but can also control their behavior.\n- Existing ways control these outputs are difficult to regulate smoothly; RLHF trains a reward model and then tunes the model with it.\n- They propose a simple fit, DPO, direct preference optimization, an alternative way to tune language models.\nKey method: DPO",
+     "- LLMs learn broad world knowledge, but it's hard to control their behavior or act precisely.\n- Current reinforcement learning from human feedback trains models to match human preferences, and it can be unstable.\n- The new method, DPO, trains a simple classification loss and finds an exact reward model, for help.\nKey method: DPO",
+     "- Language models aren't given labels to match, so standard RLHF is unstable.\n- This paper defines an rss reward model from human preferences that can be kept stable.\n- It tunes models to match human preferences in standard ways, like sentiment and summaries.\nKey method: Direct Preference Optimization"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.872317314147949,
+    "rm_sft": 1.7282592058181763
+   },
+   {
+    "key": "shao2024deepseekmath",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "sft": "- DeepSeekMath is a model that scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\nKey method: GRPO",
+    "new": "- DeepSeekMath 7B is a language model trained on math problems from web sources.\n- It beats Gemini-Ultra and GPT-4 on math competition tests, without tools or voting.\n- Its reasoning comes from web data and a memory-saving variant of PPO.\nKey method: GRPO",
+    "new_sampled": [
+     "- This paper tackles math reasoning, which is hard to guide.\n- It trains on math problems, and gets close to Gemini-Ultra.\n- It also lives on web text and uses GrPO, a reinforcement learning method.\nKey method: GrPO",
+     "- DeepSeekMath 7B is a math solving model, trained on web math problems and code.\n- It trains on 7B, plus 120B math tokens, and beats Gemini-Ultra on the MATH benchmark.\n- Group Relative Policy Optimization speeds file uploads, and GRPO gives better math answers.\nKey method: GRPO",
+     "- DeepSeekMath 7B is a language model trained on math text from web sources.\n- It beats Gemini-Ultra and GPT-4 on the competition-level MATH benchmark.\n- It scores about 60.9%, driven by smarter combining of web data and GRPO reinforcement training.\nKey method: GRPO",
+     "- DeepSeekMath 7B is a math problem solver Japanese models, trained on math questions from web sources.\n- It learns by replaying 64 samples, so it reaches a near-gun shot.\n- It also uses a variant of PPO, GRPO, that cuts memory use.\nKey method: GRPO"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.341212749481201,
+    "rm_sft": -1.2451211214065552
+   },
+   {
+    "key": "schulman2017proximal",
+    "title": "Proximal Policy Optimization Algorithms",
+    "sft": "- Reinforcement learning usually updates the policy per data point, which is slow.\n- This paper proposes a new objective function that allows many mini-batches.\n- The resulting methods, PPO, are easier to implement than standard policy gradient methods.\nKey method: proximal policy optimization",
+    "new": "- This paper proposes a reinforcement learning method that samples data, updates a surrogate objective, and then updates again.\n- It alternates between data collection and optimization, so it's simpler to run and more general.\n- It beats standard online policy gradient methods on tasks like robot locomotion and Atari games.\nKey method: PPO",
+    "new_sampled": [
+     "- This paper proposes a method for reinforcement learning that samples as many data points as on interaction with the environment, while also updating a \"surrogate\" cost.\n- Updates are performed on the surrogate, so blocks of small, fast queries consume much wall time.\n- It beats standard online gradient updates on tasks, with sample time and high reliability.\nKey method: PPO",
+     "- PPO is a method for a AI system to learn by interacting with an environment, gaining rewards.\n- It updates a \"surrogate\" objective, called PPO's reward function, across several mini-batches per sample.\n- It beats standard policy gradients on sample and wall time, covering games and robot gait.\nKey method: PPO",
+     "- This paper proposes a reinforcement learning method that samples data from an environment and updates a reward model with plain updates.\n- The update rate can be observed across several batches, so the system trades off sample count against wall time.\n- Its simpleness can be judged on PPO, a subtool of this method.\nKey method: PPO",
+     "- This paper adds a helper option to reinforcement learning, called a \"surrogate\" objective.\n- Instead of updating once, it runs several minibatch updates while picking new samples.\n- It's simpler to implement and samples better, and offers a balance between computation and sample size.\nKey method: PPO"
+    ],
+    "judge": [
+     "B",
+     "B"
+    ],
+    "rm_new": 4.022835731506348,
+    "rm_sft": 4.021652698516846
+   },
+   {
+    "key": "christiano2017deep",
+    "title": "Deep reinforcement learning from human preferences",
+    "sft": "- Reinforcement learning needs human feedback, which is hard to collect.\n- This paper proposes a human-labeled way to score a robot's trajectory.\n- It works with Atari games and robot locomotion, and trains complex behaviors.\nKey method: human-labeled",
+    "new": "- This paper asks whether RL systems should be tuned to match human preferences between two possible future outcomes.\n- It proposes using human preferences as goals, so the system can learn without a reward function.\n- It trains complex new behaviors with about an hour of human time, and it was tested on Atari games.\nKey method: (non-expert) human preferences",
+    "new_sampled": [
+     "- The paper asks whether machines get a human-written goal\u2014that, say, whether a user prefers certain button presses over alternative ones.\n- This paper proposes defining goals in terms of human preferences between two trajectory segments.\n- The system uses these goals to gauge how much human oversight it would lose, and trains complex new behaviors.\nKey method: diasculcae",
+     "- Whether or not a AI agent is told its goal its will be carried out.\n- This paper proposes goals that human preferences can set for pairs of two-goal trajectories.\n- The model can learn complex new behaviors within approximately an hour of human time.\nKey method: (this paper)",
+     "- This study solves complex reinforcement learning tasks using human preferences instead of a reward.\n- Using human preferences, the agents learned complex, hard-to-read tasks, like Atari style games.\n- Users oversaw far less work, so these systems can run RL on real setups.\nKey method: (non-expert) human preferences between pairs of trajectory segments",
+     "- This paper wants to get remote RL systems to perform tasks they might not otherwise be programmed for.\n- It uses human preferences, picking which two trajectory segments a player know about.\n- It was tested on tasks like Atari games and robot locomotion, with users spending little to zero time to oversee them.\n\nKey method: (non-expert) human preferences"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 2.801309585571289,
+    "rm_sft": -0.612561821937561
+   },
+   {
+    "key": "stiennon2020learning",
+    "title": "Learning to summarize from human feedback",
+    "sft": "- Language models are now trained and tested on data and metrics that are hard to collect.\n- Researchers can train a model to predict the human-preferred summary, then use it as a reward.\n- A model learns to predict which of the predicted summaries is better, then fine-tunes a summarizer.\nKey method: human-preferred summary",
+    "new": "- Language models often train to predict human reference summaries, using ROUGE as a stand-in.\n- This paper trains a model to match human preferences, so summaries can be tuned to match human tastes.\n- The model learns from human comparisons, and it generalizes to other news articles.\nKey method: reinforcement learning with reinforcement learning",
+    "new_sampled": [
+     "- Language models often score summaries using ROUGE, which is a poor stand-in for real usefulness.\n- Humans prefer comparisons, so this paper trains a model to score them.\n- A model is then tuned on human comparisons as reward, beating ROUGE backtests.\nKey method: reinforcement learning",
+     "- Language models often train on human-written summary choices, which can be imperfect or ignored.\n- This paper trains a model to match human preferences, which capture what matters most.\n- The model predicts human-preferred summaries, then fine-tains it to change them.\nKey method: reinforcement learning",
+     "- Summarizing text is common, but humans prefer which to read.\n- This paper trains a model to pick human-style summaries, keeping them human-like.\n- It beats people's reference summaries and approaches much larger models that only learn.\nKey method: reinforcement learning with preference weights",
+     "- Language models are often trained to judge quotes themselves, using incoherence or word change sizes as checks.\n- The authors train a model to predict human preferences, and reward the model with the model's own preference.\n- It beats reference summaries and large video-video models on TL;DR posts and camass.\nKey method: reinforcement learning"
+    ],
+    "judge": [
+     "B",
+     "A"
+    ],
+    "rm_new": 1.6273868083953857,
+    "rm_sft": 1.7601292133331299
+   },
+   {
+    "key": "bai2022constitutional",
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "sft": "- AI systems are now used to judge other AI, not only humans.\n- The human judge only sees the final answer, not the reasoning.\n- The AI learns from its own critiques, improving a model until it scores the best.\nKey method: RL from AI Feedback",
+    "new": "- AI systems can be used as judges to check other AI answers.\n- The assistant is a harmless AI that improves by self-critique and retraining.\n- It explains its objections to harmful queries, so it can be steered more precisely.\nKey method: Constitutional AI",
+    "new_sampled": [
+     "- AI models often get taken down when participants set unfairgrading or output rules.\n- The authors have a plain-text rule list, as human labels, to raise concerns without labels.\n- Their assistant is tested in two phases: standard learning and reinforcement learning, using AI feedback.\nKey method: Constitutional AI",
+     "- Researchers train harmless AI assistants using several built-in rules against harmful behavior.\n- The AI samples responses, compares them to human judgments, and gets refined.\n- It then trains on AI preferences and uses a preference model as reward.\nKey method: Constitutional AI (Constitutional AI)",
+     "- AI systems can check and improve their own answers.\n- A special AI checks existing answers, finds flaws, and edits them before answering.\n- It evaluates pairs of user and AI answers, and trains a model to model preferences.\nKey method: Constitutional AI",
+     "- A newcomer should understand serves AI systems as co-look with human-made rules.\n- The assistant takes its own bad answers up, revamps them, then trains on rejected ones.\n- It also shows reasoning steps, so decisions are easier to inspect.\nKey method: Constitutional AI"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 1.5682611465454102,
+    "rm_sft": 2.2528698444366455
+   },
+   {
+    "key": "ahmadian2024back",
+    "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+    "sft": "- AI alignment is often treated as a bonus in reward signals, not a core part of training.\n- Existing methods (PPO) are computationally heavy; this paper proposes simpler variants.\n- The simpler methods beat both PPO and RAFT, and are easier to implement.\nKey method: REINFORCE",
+    "new": "- This paper asks whether RLHF, a common way to align language models with human preferences, is worth the cost.\n- It proposes a simpler method, REINFORCE-style optimization, which is cheap and keeps performance close to RLHF.\n- It also mentions DPO and RAFT as alternatives, and notes that the authors tested them against RLHF.\nKey method: REINFORCE-style optimization variants",
+    "new_sampled": [
+     "- The paper asks whether RLHF, an alignment method, is worth the cost.\n- It compares PPO with other reinforcement learning variants, like DPO and RAFT.\n- Found later versions simpler, so an RLHF context we lean on instead.\nKey method: RLHF",
+     "- This paper asks whether reinforcement learning likes human preferences should be too heavy and slow to tune.\n- It proposes REINFORCE-style methodson that are cheap and easy to run, like DPO and RAFT.\n- It contrasts PPO broadly, showing it's unnecessary and can lead to better results.\nKey method: REINFORCE-style optimization variants",
+     "- The paper asks whether reinforcement learning trained on human preferences is worth expensive OOP battles.\n- It proposes a simpler two-step method, REINFORCE-style, which is cheap and achieves similar or better results.\n- Examples of simpler methods include DPO and RAFT.\nKey method: REINFORCE-style optimization variants",
+     "- Reinforcement learning gets tuned from human preferences, keeping performance close to what the chatbot approaches.\n- PPO is slow and hard to tune, so authors escedenced it for cost; it stays slow.\n- They test a simpler method that costs less and nearly matches performance.\nKey method: REINFORCE-style optimization variants\n\nKey method: REINFORCE-style optimization variants"
+    ],
+    "judge": [
+     "A",
+     "B"
+    ],
+    "rm_new": 3.0000922679901123,
+    "rm_sft": 1.870469331741333
+   }
+  ]
+ },
+ "700": {
+  "iters": 210,
+  "val_loss": 1.594,
+  "result": {
+   "sft": {
+    "greedy": {
+     "pass": 0.8833333333333333,
+     "format_ok": 1.0,
+     "method_ok": 0.8833333333333333,
+     "words_ok": 1.0,
+     "mean_words": 44.983333333333334
+    },
+    "sampled": {
+     "pass": 0.7625,
+     "format_ok": 0.9875,
+     "method_ok": 0.7708333333333334,
+     "words_ok": 0.9916666666666667,
+     "mean_words": 45.016666666666666
+    },
+    "rm_mean": 2.162089993804693
+   },
+   "new": {
+    "greedy": {
+     "pass": 0.85,
+     "format_ok": 1.0,
+     "method_ok": 0.8833333333333333,
+     "words_ok": 0.9333333333333333,
+     "mean_words": 50.083333333333336
+    },
+    "sampled": {
+     "pass": 0.7875,
+     "format_ok": 0.9791666666666666,
+     "method_ok": 0.8125,
+     "words_ok": 0.9583333333333334,
+     "mean_words": 49.69583333333333
+    },
+    "rm_mean": 2.933535878856977
+   },
+   "judge_win_vs_sft": 0.7,
+   "kl_from_sft": 1.1379559255854874,
+   "rm_prefers_new": 0.6
+  },
+  "samples": [
+   {
+    "key": "ouyang2022training",
+    "title": "Training language models to follow instructions with human feedback",
+    "sft": "- Language models are often tuned to predict which of many answers is better, not only one answer.\n- Human raters can be used to fine-tune models, collecting judge rankings and correct answers.\n- The resulting models, InstructGPT, are tuned to predict which of the judged answers is better.\nKey method: InstructGPT",
+    "new": "- Language models can be tuned on human labels to follow user intent better.\n- InstructGPT trains on labeled examples of what people say, then reinforcement learning.\n- Outputs from InstructGPT are preferred over GPT-3, with less toxic and more truthful output.\nKey method: InstructGPT",
+    "new_sampled": [
+     "- Language models often generate content that doesn't match what users want to see.\n- This paper fine-tunes one model with human labels, then reinforcement learning from human feedback.\n- Human pair-labels of GPT-3 outputs were used to bring rivals closer, scoring nearly a model better.\nKey method: InstructGPT",
+     "- Language models are sometimes written to be unhelpful, false, or toxic, not what users want.\n- This paper fine-tunes GPT-3 with human-label answers, then trains it to rank outputs better.\n- An instructable model, InstructGPT, was built from open\u2011source GPT-3 and improved by feedback.\nKey method: InstructGPT",
+     "- Language models can sometimes give unsatisfactory answers, like containing untruthful or toxic content.\n- InstructGPT trains a large language model on human-written prompts and ranking feedback.\n- Storing both prompt and ranking pairs helps the model learn to prefer better answers.\nKey method: InstructGPT",
+     "- Chatbots often send untruthful, toxic outputs, regardless of what user's goal they were asking.\n- This paper fine-tunes GPT-3 using human labels to learn good responses, then reinforcement learning.\n- Outperforming GPT-3 the same size, while being smaller,; also less toxic, and less of a mistake.\nKey method: InstructGPT"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.426011562347412,
+    "rm_sft": 0.3322638273239136
+   },
+   {
+    "key": "rafailov2024direct",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "sft": "- Language models are often tuned to behave better, not to be tuned to behave better.\n- Existing methods estimate a reward model from human labels, then fine-tune the model.\n- This paper proposes a simpler approach: a direct reward model and a classification loss.\nKey method: Direct Preference Optimization",
+    "new": "- This paper tunes language models to match human preferences without human labels.\n- Standard RLHF trains a reward model on human judgments, then tunes the model to maximize it.\n- The new method extracts the optimal policy directly from the model, so fine-tuning is simpler.\nKey method: Direct Preference Optimization",
+    "new_sampled": [
+     "- Language models learn general world knowledge but how they act can be hard to control.\n- Common fix: train on human labels and learn from feedback, which is unstable and heavy.\n- This method rearranges the reward model to extract the optimal policy in closed form, beating standard RLHF.\nKey method: Direct Preference Optimization",
+     "- Language models often line their answers to human preferences using reinforcement learning from human feedback.\n- That RLHF has messy, unstable, and coarse-tuning-heavy pipelines, because it requires sampling from the model during fine-tuning.\n- This paper directly builds the reward model's post-holes, so fine-tuning can solve the RLHF question in closed form.\nKey method: Direct Preference Optimization (DPO)",
+     "- Generality model already loves topics and fact-solving, but it often reacts poorly to what humans prefer.\n- RLHF trains supervised models with people's labels, but that process is unstable and heavy.\n- This method instead learns directly from CD scores, so fine-tuning is simple and near-PPO.\nKey method: Direct Preference Optimization",
+     "- Models can be tuned to match human preferences, but this usually needs replay words and training feedback.\n- This paper reformulates the reward model directly, so the fine-tuning problem is solved in closed form.\n- No sampling from the fine-tuned model is needed, and it matches or beats PPO and simplifies training.\nKey method: Direct Preference Optimization (DPO)"
+    ],
+    "judge": [
+     "A",
+     "B"
+    ],
+    "rm_new": 3.8994336128234863,
+    "rm_sft": 1.7282592058181763
+   },
+   {
+    "key": "shao2024deepseekmath",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "sft": "- DeepSeekMath is a model that scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\nKey method: GRPO",
+    "new": "- This paper builds a math reasoning model from plain text and code, without using extra tools.\n- It trains on web pages and code, then tunes its weights with reinforcement learning.\n- The authors also added GRPO, a variant of PPO, to keep training memory small.\nKey method: GRPO",
+    "new_sampled": [
+     "- What is DeepSeekMath? It is a math reasoning model trained on web text and code data, not specialized math tools.\n- The authors built it by sampling math content from web pages and pairing text with numbers.\n- Their training method, GRPO, keeps reasoning while minimizing memory use via PPO.\nKey method: GRPO",
+     "- This paper introduces DeepSeekMath 7B, a language model that reasons math problems.\n- It starts a math comprehension pipeline using web pages, then combines it with code-text data.\n- Training it with reinforcement learning, the method improves accuracy while keeping memory use small.\nKey method: GRPO",
+     "- Math reasoning models struggle with a new set of problems.\n- DeepSeekMath 7B first pre-trains on web text, then copies math tokens to it.\n- A new method, GRPO, then tunes PPO on both math and code, cutting memory use.\nKey method: GRPO",
+     "- DeepSeekMath is a math reasoning model that reads web text to generate math problems and solutions.\n- It was pre-trained on math definitions from web pages and code, then tuned on algebra, geometry, and logic problems.\n- Its improved reasoning comes from using large public web data, and from sampling many problems and revising.\nKey method: DeepSeekMath"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 2.8802080154418945,
+    "rm_sft": -1.2451211214065552
+   },
+   {
+    "key": "schulman2017proximal",
+    "title": "Proximal Policy Optimization Algorithms",
+    "sft": "- Reinforcement learning usually updates the policy per data point, which is slow.\n- This paper proposes a new objective function that allows many mini-batches.\n- The resulting methods, PPO, are easier to implement than standard policy gradient methods.\nKey method: proximal policy optimization",
+    "new": "- This paper proposes a new way to learn from reinforcement learning, which trains a model on its own outputs.\n- Standard methods update the model once per data sample, so they are slow and sample-heavy.\n- The new method updates the model multiple times per sample, using stochastic gradient descent.\nKey method: proximal policy optimization (PPO)",
+    "new_sampled": [
+     "- This paper proposes a new reinforcement learning training method that alternates between sampling the environment and updating a \"surrogate\" score.\n- Standard policy games or training update each experience sample with one update.\n- This first method trains the same model over multiple experiences, using more samples per iteration.\nKey method: PPO",
+     "- This paper proposes a new way to learn from an AI environment via reinforcement learning.\n- Standard methods update only one gradient per data sample, so they are slow and sample less.\n- The new method stops during training, updating the same gradients as standard methods, but aim for more data.\nKey method: proximal policy optimization",
+     "- This paper proposes a new type of reward model that can update during training.\n- Standard methods only train once per data collection, while this one does multiple training periods per sample.\n- The new method, PPO, keeps minibatches back and trains on each period until no more is shown.\nKey method: PPO",
+     "- This is a new way to learn from an AI system by training its guess of next outcomes.\n- Standard methods update only after every data sample.\n- The proposed method updates via minibatches, giving several updates per data sample.\nKey method: proximal policy optimization (PPO)"
+    ],
+    "judge": [
+     "B",
+     "B"
+    ],
+    "rm_new": 1.5421116352081299,
+    "rm_sft": 4.021652698516846
+   },
+   {
+    "key": "christiano2017deep",
+    "title": "Deep reinforcement learning from human preferences",
+    "sft": "- Reinforcement learning needs human feedback, which is hard to collect.\n- This paper proposes a human-labeled way to score a robot's trajectory.\n- It works with Atari games and robot locomotion, and trains complex behaviors.\nKey method: human-labeled",
+    "new": "- Reinforcement learning agents often struggle to communicate complex goals to humans.\n- This paper asks agents to compare two of their own past actions, which people usually judge by.\n- Humans judge actions based on how well they look and how well they feel, not on which outcome they prefer.\nKey method: human preferences",
+    "new_sampled": [
+     "- Reinforcement learning agents often get instructions from humans who spend much of their time.\n- This paper asks agents to reason about goals that compare pairs of trajectory segments.\n- Human judges only track about 1% of interactions, so human oversight can often be costly.\nKey method: goals defined in terms of human preferences between pairs of trajectory segments.\nKey method: goal-based feedback on less than one percent of our agent's interactions",
+     "- Reinforcement learning agents often struggle to communicate complex goals to humans.\n- This paper proposes goals defined by human preferences between two trajectories.\n- It shows these goals solve some Atari missions and robot locomotion, without reward labels.\nKey method: the goal definition method",
+     "- Reinforcement training often needs people to label what each action represents.\n- This method proposes goals defined by which two next moves people prefer.\n- Labels kept cheap, so people can supervise AI without large reward systems.\nKey method: non-expert preferences",
+     "- Reinforcement learning agents often struggle to communicate complex goals to humans.\n- No reward function is needed: goals are given from human preferences between two trajectories.\n- Human feedback is limited, so costs can be cut substantially while keeping accuracy.\nKey method: goals defined in terms of (non-expert) human preferences"
+    ],
+    "judge": [
+     "B",
+     "B"
+    ],
+    "rm_new": -1.108742117881775,
+    "rm_sft": -0.612561821937561
+   },
+   {
+    "key": "stiennon2020learning",
+    "title": "Learning to summarize from human feedback",
+    "sft": "- Language models are now trained and tested on data and metrics that are hard to collect.\n- Researchers can train a model to predict the human-preferred summary, then use it as a reward.\n- A model learns to predict which of the predicted summaries is better, then fine-tunes a summarizer.\nKey method: human-preferred summary",
+    "new": "- Training AI models often stops at ROUGE scores, which are coarse measures of summaries.\n- This paper trains a model to predict which human summaries people prefer.\n- A reinforcement learning policy is tuned using that model as reward, beating both human summaries and supervised training.\nKey method: human-preferred summary",
+    "new_sampled": [
+     "- Training models with grammar checking and word-level scores \u0447\u0430\u0441\u0442\u043e makes poorer summaries.\n- This paper trains the model to predict which human reference summaries people prefer.\n- A reinforcement learning policy is tuned on the predictions, then scores human summaries on it.\nKey method: reward model",
+     "- Training AI summaries often hurts how much human people say.\n- Researchers built a reward that predicts what human judges prefer across summaries.\n- A reinforcement learning model tuned on that reward also produced much more human-rich summaries.\nKey method: reward model",
+     "- Models often run summaries by picking the best of a list of human answers, but that's a poor metric.\n- This paper trains a model to predict which human summaries people prefer, using a reward from those judgments.\n- Using the reward model to fine-tune a summarization policy beats training supervised models with the same data.\nKey method: reward model",
+     "- Train an AI language model to predict which human summaries people prefer.\n- Use reinforcement learning to fine-tune the model with the human feedback.\n- These AI models beat both human reference summaries and larger models trained with purely supervised learning.\nKey method: language models to predict human-preferred summary"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 2.815217971801758,
+    "rm_sft": 1.7601292133331299
+   },
+   {
+    "key": "bai2022constitutional",
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "sft": "- AI systems are now used to judge other AI, not only humans.\n- The human judge only sees the final answer, not the reasoning.\n- The AI learns from its own critiques, improving a model until it scores the best.\nKey method: RL from AI Feedback",
+    "new": "- AI systems can be used to supervise other AI agents, but humans must label harmful outputs.\n- This paper trains a harmless AI assistant using only a list of rules, no human labels.\n- Training includes supervised learning, then reinforcement learning, using AI feedback as rewards.\nKey method: Constitutional AI",
+    "new_sampled": [
+     "- The idea is to train a harmless AI assistant through self-improvement with no human labels.\n- A rule sets the desired behavior, and training uses RL with feedback from the model itself.\n- Post-refinement, it usually follows RL training and preference modeling using the rule.\nKey method: Constitutional AI",
+     "- This paper trains an AI assistant to follow rules set by humans, without human labels.\n- Rules are written as guidelines, so self-critiques and revisions can be argued.\n- Reinforcement learning then compares each AI answer and trains a preference model.\nKey method: Constitutional AI",
+     "- Chatbots can be trained on their own mistakes rather than human labels.\n- They first critique their own answers, then refine them on human feedback.\n- A preference model that scores each correct answer helps fine-tune training.\nKey method: Constitutional AI",
+     "- Chatbots can train themselves to be harmless using a set of rules, no human labels required.\n- Supervised learning samples the model's own critique of its own answers, then rewards correct answers.\n- Reinforcement learning uses AI-generated data to compare two answers and rank them as better.\nKey method: Constitutional AI softening technique"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.600618839263916,
+    "rm_sft": 2.2528698444366455
+   },
+   {
+    "key": "ahmadian2024back",
+    "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+    "sft": "- AI alignment is often treated as a bonus in reward signals, not a core part of training.\n- Existing methods (PPO) are computationally heavy; this paper proposes simpler variants.\n- The simpler methods beat both PPO and RAFT, and are easier to implement.\nKey method: REINFORCE",
+    "new": "- This paper proposes a cheaper way to align language models with human preferences.\n- Standard methods like PPO are costly and require tuning, which is hard to do for large models.\n- The authors find that PPO's many steps are unnecessary in RLHF and that simpler variants beat it.\nKey method: REINFORCE-style optimization variants",
+    "new_sampled": [
+     "- Language models are often tuned using feedback from human raters.\n- Standard reward training of RLHF is costly and needs tuning-sensitive parameters.\n- This paper proposes a simple, near-flare-off method that matches human values better and costs less.\nKey method: REINFORCE-style optimization variants",
+     "- RLHF trains AI models on human preferences, which are costly to compute.\n- Older tuning methods, PPO, are expensive to run and need serious parameter tuning.\n- This paper proposes a simpler reinforcement learning variant that preserves and even improves alignment results.\nKey method: RL-free",
+     "- This paper argues RLHF, which trains AI models from human preferences, is a costly and tunable recipe.\n- It proposes simpler variant methods that keep correct answers while being cheaper to run.\n- It argues RLHF's focus on reinforcement learning is unnecessary and that simpler choice functions do equally well.\nKey method: simpler REINFORCE-style optimization variants",
+     "- Reinforcement learning is often a workhorse for tuning chatbot models toward better answers.\n- Its piped-off learners are very costly to run and require hard parameter tuning.\n- This paper proposes a simpler RL variant that trains on human preferences with no computational cost.\nKey method: REINFORCE-style optimization variants"
+    ],
+    "judge": [
+     "A",
+     "A"
+    ],
+    "rm_new": 3.8376898765563965,
+    "rm_sft": 1.870469331741333
+   }
+  ]
+ }
+}

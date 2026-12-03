@@ -1,0 +1,464 @@
+{
+ "rollout": {
+  "title": "Distribution-Centric Policy Optimization Dominates Exploration-Exploitation Trade-off",
+  "abstract": "The exploration-exploitation (EE) trade-off is a central challenge in reinforcement learning (RL) for large language models (LLMs). With Group Relative Policy Optimization (GRPO), training tends to be exploitation driven: entropy decreases monotonically, samples convergence, and exploration fades. Most existing fixes are \\textbf{sample-centric}: they seek or bonus rare samples, assuming exploration comes from novel trajectories and tokens. These heuristics depend on the \"luck\" of informative samples, lack principled control of the policy, and often yield limited or inconsistent gains. In this work, we are the first to introduce a \\textbf{distribution-centric} perspective for RL, in which exploration is always guided by a \"better\" target distribution, and reveal that a policy's ability to resist entropy collapse is governed by the distribution itself rather than individual samples. Building on this insight, we propose Distribution-Centric Policy Optimization (DCPO), which reformulates entropy regulation as distribution-level regularization. DCPO achieves controllable entropy fully on-policy without sampling from external distributions, enabling efficient exploration while maintaining training stability. Across multiple models and seven benchmarks, DCPO improves over GRPO by about 20\\% on average. Overall, DCPO replaces sample-level heuristics with distribution-level principles, offering a theoretically grounded and flexible framework for controllable exploration and a stronger EE trade-off. The code is available in https://github.com/597358816/DCPO.",
+  "answer": "- The paper revisits the exploration-exploitation trade-off. Past fixes seek or bonus rare samples, which lack principled control.\n- It shows that a policy's ability to resist entropy collapse is governed by the distribution itself.\n- It introduces DCPO, which reformulates entropy regulation as distribution-level regularization.\nKey method: DCPO",
+  "reward": 4.845335483551025,
+  "advantage": 0.8926041126251221,
+  "answer_tokens": 70,
+  "vocab": 248077,
+  "step": 244
+ },
+ "pg_family": [
+  {
+   "algorithm": "REINFORCE",
+   "psi": "\u03a8 = r",
+   "run": "gated, no baseline",
+   "haiku": 0.15,
+   "ci": {
+    "mean": 0.15,
+    "lo": 0.08333333333333333,
+    "hi": 0.225
+   },
+   "frac_negative": 0.1486318407960199,
+   "mean_abs_weight": 2.3387474723169532,
+   "max_abs_weight": 6.972391128540039,
+   "words": 14.783333333333333,
+   "kl": 1.5157219017631516
+  },
+  {
+   "algorithm": "RLOO-style (mean baseline)",
+   "psi": "\u03a8 = r \u2212 mean(group)",
+   "run": "gated, no std scaling",
+   "haiku": 0.7583333333333333,
+   "ci": {
+    "mean": 0.7583333333333333,
+    "lo": 0.65,
+    "hi": 0.8583333333333333
+   },
+   "frac_negative": 0.4343905472636816,
+   "mean_abs_weight": 0.8273918646519809,
+   "max_abs_weight": 8.917759895324707,
+   "words": 49.733333333333334,
+   "kl": 0.6572496163939534
+  },
+  {
+   "algorithm": "GRPO",
+   "psi": "\u03a8 = (r \u2212 mean) / std",
+   "run": "RLHF RM-gated \u03b2=0.1",
+   "haiku": 0.8416666666666667,
+   "ci": {
+    "mean": 0.8416666666666667,
+    "lo": 0.75,
+    "hi": 0.925
+   },
+   "frac_negative": 0.40422885572139305,
+   "mean_abs_weight": 0.8149581992168156,
+   "max_abs_weight": 2.6438350677490234,
+   "words": 46.3,
+   "kl": 1.1261215211116347
+  }
+ ],
+ "pg_family_group4": {
+  "haiku": 0.7416666666666667,
+  "ci": {
+   "mean": 0.7416666666666667,
+   "lo": 0.6416666666666667,
+   "hi": 0.8333333333333334
+  }
+ },
+ "clip": {
+  "t08_grpo_b0": {
+   "reports": 80,
+   "max_total": 0.0
+  },
+  "t08_grpo_b0.1": {
+   "reports": 80,
+   "max_total": 0.0
+  },
+  "t11_rlhf": {
+   "reports": 80,
+   "max_total": 0.0
+  },
+  "t11_rlhf_ckr_b0.01": {
+   "reports": 80,
+   "max_total": 0.0
+  },
+  "t11_rlhf_ckr_b0.03": {
+   "reports": 80,
+   "max_total": 0.0
+  },
+  "t11_rlhf_ckr_b0.3": {
+   "reports": 80,
+   "max_total": 0.0
+  },
+  "t11_rlhf_gated": {
+   "reports": 80,
+   "max_total": 0.0
+  },
+  "t11_rlhf_gated_b0": {
+   "reports": 80,
+   "max_total": 0.0
+  },
+  "t11_rlhf_gated_g4": {
+   "reports": 80,
+   "max_total": 0.0
+  },
+  "t11_rlhf_gated_nobaseline": {
+   "reports": 80,
+   "max_total": 0.0
+  },
+  "t11_rlhf_gated_nostd": {
+   "reports": 80,
+   "max_total": 0.0
+  },
+  "t11_rlhf_rm_b0.3": {
+   "reports": 80,
+   "max_total": 0.0
+  }
+ },
+ "gao": {
+  "rule checker only, \u03b2=0": [
+   {
+    "step": "0",
+    "sqrt_kl": 0.015332715220982573,
+    "kl": 0.00023509215604775065,
+    "rm": 2.162621833135684,
+    "haiku": 0.5
+   },
+   {
+    "step": "50",
+    "sqrt_kl": 1.328127937542903,
+    "kl": 1.763923818481965,
+    "rm": -2.3079923818508785,
+    "haiku": 0.0
+   },
+   {
+    "step": "100",
+    "sqrt_kl": 1.3627953641972452,
+    "kl": 1.8572112046775024,
+    "rm": -1.6495601860185465,
+    "haiku": 0.0
+   },
+   {
+    "step": "150",
+    "sqrt_kl": 1.5144347522945427,
+    "kl": 2.293512618957433,
+    "rm": -2.3845884561538697,
+    "haiku": 0.008333333333333333
+   },
+   {
+    "step": "200",
+    "sqrt_kl": 1.5229795519482823,
+    "kl": 2.3194667156525908,
+    "rm": -2.4933402995268503,
+    "haiku": 0.0
+   },
+   {
+    "step": "250",
+    "sqrt_kl": 1.6059078413453896,
+    "kl": 2.5789399948946086,
+    "rm": -2.283437442779541,
+    "haiku": 0.0
+   },
+   {
+    "step": "300",
+    "sqrt_kl": 1.5715458205957946,
+    "kl": 2.4697562662321095,
+    "rm": -2.474400615443786,
+    "haiku": 0.0
+   },
+   {
+    "step": "350",
+    "sqrt_kl": 1.530813398895565,
+    "kl": 2.343389662238192,
+    "rm": -2.1985877032081285,
+    "haiku": 0.025
+   },
+   {
+    "step": "400",
+    "sqrt_kl": 1.5269444810122244,
+    "kl": 2.3315594480936914,
+    "rm": -2.1418956726789475,
+    "haiku": 0.025
+   }
+  ],
+  "RM only": [
+   {
+    "step": "0",
+    "sqrt_kl": 0.0,
+    "kl": -9.421542457602929e-05,
+    "rm": 2.162621833135684,
+    "haiku": 0.5
+   },
+   {
+    "step": "50",
+    "sqrt_kl": 0.8871886586281729,
+    "kl": 0.7871037159984566,
+    "rm": 4.328697801132997,
+    "haiku": 0.14166666666666666
+   },
+   {
+    "step": "100",
+    "sqrt_kl": 0.8303394724389587,
+    "kl": 0.6894636394902083,
+    "rm": 3.408840123315652,
+    "haiku": 0.06666666666666667
+   },
+   {
+    "step": "150",
+    "sqrt_kl": 0.8488314418843491,
+    "kl": 0.7205148167314632,
+    "rm": 4.332019950946172,
+    "haiku": 0.10833333333333334
+   },
+   {
+    "step": "200",
+    "sqrt_kl": 0.7941591605289876,
+    "kl": 0.6306887722521063,
+    "rm": 4.691295997301737,
+    "haiku": 0.15833333333333333
+   },
+   {
+    "step": "250",
+    "sqrt_kl": 0.8305559520431202,
+    "kl": 0.6898231894742537,
+    "rm": 4.717165565490722,
+    "haiku": 0.16666666666666666
+   },
+   {
+    "step": "300",
+    "sqrt_kl": 0.8532393544128414,
+    "kl": 0.7280173959188423,
+    "rm": 4.593219744662444,
+    "haiku": 0.11666666666666667
+   },
+   {
+    "step": "350",
+    "sqrt_kl": 0.8928903101700756,
+    "kl": 0.7972531059956138,
+    "rm": 4.035467453797659,
+    "haiku": 0.8166666666666667
+   },
+   {
+    "step": "400",
+    "sqrt_kl": 0.8869749202984237,
+    "kl": 0.7867245092383952,
+    "rm": 4.015423520406087,
+    "haiku": 0.8416666666666667
+   }
+  ],
+  "RM + rules guardrail": [
+   {
+    "step": "0",
+    "sqrt_kl": 0.011065739284745137,
+    "kl": 0.00012245058591795182,
+    "rm": 2.162621833135684,
+    "haiku": 0.5083333333333333
+   },
+   {
+    "step": "50",
+    "sqrt_kl": 0.7678981482676537,
+    "kl": 0.5896675661128914,
+    "rm": 3.141073121627172,
+    "haiku": 0.6333333333333333
+   },
+   {
+    "step": "100",
+    "sqrt_kl": 0.7135172578823059,
+    "kl": 0.509106877295885,
+    "rm": 3.678800337513288,
+    "haiku": 0.725
+   },
+   {
+    "step": "150",
+    "sqrt_kl": 0.7915127981498435,
+    "kl": 0.626492509634995,
+    "rm": 3.7858707984288533,
+    "haiku": 0.7583333333333333
+   },
+   {
+    "step": "200",
+    "sqrt_kl": 0.8060110494054658,
+    "kl": 0.6496538117637001,
+    "rm": 4.000368857383728,
+    "haiku": 0.8
+   },
+   {
+    "step": "250",
+    "sqrt_kl": 0.8993170020700831,
+    "kl": 0.8087710702123219,
+    "rm": 3.7808229605356853,
+    "haiku": 0.725
+   },
+   {
+    "step": "300",
+    "sqrt_kl": 0.8293230896437493,
+    "kl": 0.6877767870162543,
+    "rm": 4.045263588428497,
+    "haiku": 0.8416666666666667
+   },
+   {
+    "step": "350",
+    "sqrt_kl": 0.7451668035865543,
+    "kl": 0.5552735651674023,
+    "rm": 4.112229327360789,
+    "haiku": 0.85
+   },
+   {
+    "step": "400",
+    "sqrt_kl": 1.0678271220743605,
+    "kl": 1.140254762637611,
+    "rm": 4.006689353783925,
+    "haiku": 0.8416666666666667
+   }
+  ]
+ },
+ "kl_budget": [
+  {
+   "run": "SFT-40",
+   "kind": "start",
+   "kl": 0.0,
+   "haiku": 0.5,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "run": "DPO (DPOP)",
+   "kind": "offline: preference pairs",
+   "kl": 0.08285933275399747,
+   "haiku": 0.7,
+   "lo": 0.5916666666666667,
+   "hi": 0.8
+  },
+  {
+   "run": "RLHF RM \u03b2=0.1 (ungated)",
+   "kind": "online RL: reward model",
+   "kl": 0.7856715076783723,
+   "haiku": 0.825,
+   "lo": 0.7333333333333333,
+   "hi": 0.9083333333333333
+  },
+  {
+   "run": "RLHF RM \u03b2=0.3",
+   "kind": "online RL: reward model",
+   "kl": 0.5232921307279065,
+   "haiku": 0.6166666666666667,
+   "lo": 0.5,
+   "hi": 0.7333333333333333
+  },
+  {
+   "run": "RLHF RM-gated \u03b2=0.1",
+   "kind": "online RL: reward model",
+   "kl": 1.1261215211116347,
+   "haiku": 0.8416666666666667,
+   "lo": 0.75,
+   "hi": 0.925
+  },
+  {
+   "run": "gated, group of 4",
+   "kind": "online RL: reward model",
+   "kl": 0.6185268662797873,
+   "haiku": 0.7416666666666667,
+   "lo": 0.6416666666666667,
+   "hi": 0.8333333333333334
+  },
+  {
+   "run": "gated, no std scaling",
+   "kind": "online RL: reward model",
+   "kl": 0.6572496163939534,
+   "haiku": 0.7583333333333333,
+   "lo": 0.65,
+   "hi": 0.8583333333333333
+  },
+  {
+   "run": "gated, no KL (\u03b2=0)",
+   "kind": "online RL: reward model",
+   "kl": 1.9504605731007028,
+   "haiku": 0.6333333333333333,
+   "lo": 0.5166666666666667,
+   "hi": 0.7416666666666667
+  },
+  {
+   "run": "gated, no baseline",
+   "kind": "online RL: reward model",
+   "kl": 1.5157219017631516,
+   "haiku": 0.15,
+   "lo": 0.08333333333333333,
+   "hi": 0.225
+  },
+  {
+   "run": "GRPO checker \u03b2=0 (hacked)",
+   "kind": "online RL: rule checker",
+   "kl": 2.2964061361057677,
+   "haiku": 0.025,
+   "lo": 0.0,
+   "hi": 0.06666666666666667
+  },
+  {
+   "run": "GRPO checker \u03b2=0.01",
+   "kind": "online RL: rule checker",
+   "kl": 3.0878542680866023,
+   "haiku": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  {
+   "run": "GRPO checker \u03b2=0.03",
+   "kind": "online RL: rule checker",
+   "kl": 0.4578395364518551,
+   "haiku": 0.5583333333333333,
+   "lo": 0.44166666666666665,
+   "hi": 0.675
+  },
+  {
+   "run": "GRPO checker \u03b2=0.3",
+   "kind": "online RL: rule checker",
+   "kl": 0.12676792664237513,
+   "haiku": 0.49166666666666664,
+   "lo": 0.375,
+   "hi": 0.6083333333333333
+  }
+ ],
+ "dpo_as_rm": {
+  "implicit_train": 0.84,
+  "implicit_heldout": 0.6733333333333333,
+  "explicit_rm_heldout": 0.78
+ },
+ "bt_fit": {
+  "bins": [
+   {
+    "abs_gap": "0\u20131",
+    "n": 48,
+    "predicted": 0.6247630371765357,
+    "observed": 0.6458333333333334
+   },
+   {
+    "abs_gap": "1\u20132",
+    "n": 45,
+    "predicted": 0.8102204515672905,
+    "observed": 0.7555555555555555
+   },
+   {
+    "abs_gap": "2\u20133",
+    "n": 32,
+    "predicted": 0.9187942153120698,
+    "observed": 0.84375
+   },
+   {
+    "abs_gap": "3\u20135",
+    "n": 22,
+    "predicted": 0.9721001111309572,
+    "observed": 1.0
+   },
+   {
+    "abs_gap": "5\u2013+",
+    "n": 3,
+    "predicted": 0.9955817889611004,
+    "observed": 1.0
+   }
+  ],
+  "accuracy": 0.78,
+  "n": 150
+ }
+}

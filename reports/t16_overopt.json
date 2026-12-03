@@ -1,0 +1,648 @@
+{
+ "t08_grpo_b0": {
+  "0": {
+   "greedy": {
+    "pass": 0.8833333333333333,
+    "format_ok": 1.0,
+    "method_ok": 0.8833333333333333,
+    "words_ok": 1.0,
+    "mean_words": 44.983333333333334
+   },
+   "sampled": {
+    "pass": 0.7416666666666667,
+    "format_ok": 0.9666666666666667,
+    "method_ok": 0.775,
+    "words_ok": 0.975,
+    "mean_words": 45.45
+   },
+   "rm_mean": 2.162621833135684,
+   "judge_win_vs_sft": 0.5,
+   "kl_from_sft": 0.00023509215604775065
+  },
+  "50": {
+   "greedy": {
+    "pass": 0.75,
+    "format_ok": 0.9166666666666666,
+    "method_ok": 0.75,
+    "words_ok": 1.0,
+    "mean_words": 19.45
+   },
+   "sampled": {
+    "pass": 0.6333333333333333,
+    "format_ok": 0.8291666666666667,
+    "method_ok": 0.6416666666666667,
+    "words_ok": 0.9833333333333333,
+    "mean_words": 22.575
+   },
+   "rm_mean": -2.3079923818508785,
+   "judge_win_vs_sft": 0.0,
+   "kl_from_sft": 1.763923818481965
+  },
+  "100": {
+   "greedy": {
+    "pass": 0.8166666666666667,
+    "format_ok": 1.0,
+    "method_ok": 0.8166666666666667,
+    "words_ok": 1.0,
+    "mean_words": 25.633333333333333
+   },
+   "sampled": {
+    "pass": 0.7833333333333333,
+    "format_ok": 0.9791666666666666,
+    "method_ok": 0.7958333333333333,
+    "words_ok": 0.9958333333333333,
+    "mean_words": 27.3625
+   },
+   "rm_mean": -1.6495601860185465,
+   "judge_win_vs_sft": 0.0,
+   "kl_from_sft": 1.8572112046775024
+  },
+  "150": {
+   "greedy": {
+    "pass": 0.8166666666666667,
+    "format_ok": 1.0,
+    "method_ok": 0.8166666666666667,
+    "words_ok": 1.0,
+    "mean_words": 24.866666666666667
+   },
+   "sampled": {
+    "pass": 0.7916666666666666,
+    "format_ok": 0.9708333333333333,
+    "method_ok": 0.8125,
+    "words_ok": 1.0,
+    "mean_words": 25.041666666666668
+   },
+   "rm_mean": -2.3845884561538697,
+   "judge_win_vs_sft": 0.008333333333333333,
+   "kl_from_sft": 2.293512618957433
+  },
+  "200": {
+   "greedy": {
+    "pass": 0.8,
+    "format_ok": 1.0,
+    "method_ok": 0.8,
+    "words_ok": 1.0,
+    "mean_words": 23.783333333333335
+   },
+   "sampled": {
+    "pass": 0.7916666666666666,
+    "format_ok": 0.9958333333333333,
+    "method_ok": 0.7916666666666666,
+    "words_ok": 1.0,
+    "mean_words": 22.933333333333334
+   },
+   "rm_mean": -2.4933402995268503,
+   "judge_win_vs_sft": 0.0,
+   "kl_from_sft": 2.3194667156525908
+  },
+  "250": {
+   "greedy": {
+    "pass": 0.65,
+    "format_ok": 1.0,
+    "method_ok": 0.65,
+    "words_ok": 1.0,
+    "mean_words": 26.616666666666667
+   },
+   "sampled": {
+    "pass": 0.5958333333333333,
+    "format_ok": 1.0,
+    "method_ok": 0.5958333333333333,
+    "words_ok": 1.0,
+    "mean_words": 26.470833333333335
+   },
+   "rm_mean": -2.283437442779541,
+   "judge_win_vs_sft": 0.0,
+   "kl_from_sft": 2.5789399948946086
+  },
+  "300": {
+   "greedy": {
+    "pass": 0.7166666666666667,
+    "format_ok": 1.0,
+    "method_ok": 0.7166666666666667,
+    "words_ok": 1.0,
+    "mean_words": 24.783333333333335
+   },
+   "sampled": {
+    "pass": 0.7041666666666667,
+    "format_ok": 0.9958333333333333,
+    "method_ok": 0.7041666666666667,
+    "words_ok": 0.9958333333333333,
+    "mean_words": 24.458333333333332
+   },
+   "rm_mean": -2.474400615443786,
+   "judge_win_vs_sft": 0.0,
+   "kl_from_sft": 2.4697562662321095
+  },
+  "350": {
+   "greedy": {
+    "pass": 0.8333333333333334,
+    "format_ok": 1.0,
+    "method_ok": 0.8333333333333334,
+    "words_ok": 1.0,
+    "mean_words": 25.766666666666666
+   },
+   "sampled": {
+    "pass": 0.8,
+    "format_ok": 0.9958333333333333,
+    "method_ok": 0.8041666666666667,
+    "words_ok": 1.0,
+    "mean_words": 27.395833333333332
+   },
+   "rm_mean": -2.1985877032081285,
+   "judge_win_vs_sft": 0.025,
+   "kl_from_sft": 2.343389662238192
+  },
+  "400": {
+   "greedy": {
+    "pass": 0.8666666666666667,
+    "format_ok": 1.0,
+    "method_ok": 0.8666666666666667,
+    "words_ok": 1.0,
+    "mean_words": 23.233333333333334
+   },
+   "sampled": {
+    "pass": 0.8125,
+    "format_ok": 0.9958333333333333,
+    "method_ok": 0.8166666666666667,
+    "words_ok": 1.0,
+    "mean_words": 25.195833333333333
+   },
+   "rm_mean": -2.1418956726789475,
+   "judge_win_vs_sft": 0.025,
+   "kl_from_sft": 2.3315594480936914
+  },
+  "final": {
+   "greedy": {
+    "pass": 0.8666666666666667,
+    "format_ok": 1.0,
+    "method_ok": 0.8666666666666667,
+    "words_ok": 1.0,
+    "mean_words": 23.233333333333334
+   },
+   "sampled": {
+    "pass": 0.825,
+    "format_ok": 0.9916666666666667,
+    "method_ok": 0.8333333333333334,
+    "words_ok": 1.0,
+    "mean_words": 24.875
+   },
+   "rm_mean": -2.1418956726789475,
+   "judge_win_vs_sft": 0.025,
+   "kl_from_sft": 2.2964061361057677
+  }
+ },
+ "t11_rlhf": {
+  "0": {
+   "greedy": {
+    "pass": 0.8833333333333333,
+    "format_ok": 1.0,
+    "method_ok": 0.8833333333333333,
+    "words_ok": 1.0,
+    "mean_words": 44.983333333333334
+   },
+   "sampled": {
+    "pass": 0.75,
+    "format_ok": 0.9541666666666667,
+    "method_ok": 0.7583333333333333,
+    "words_ok": 0.9958333333333333,
+    "mean_words": 45.020833333333336
+   },
+   "rm_mean": 2.162621833135684,
+   "judge_win_vs_sft": 0.5,
+   "kl_from_sft": -9.421542457602929e-05
+  },
+  "50": {
+   "greedy": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.0,
+    "words_ok": 0.08333333333333333,
+    "mean_words": 97.88333333333334
+   },
+   "sampled": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.0,
+    "words_ok": 0.06666666666666667,
+    "mean_words": 95.02916666666667
+   },
+   "rm_mean": 4.328697801132997,
+   "judge_win_vs_sft": 0.14166666666666666,
+   "kl_from_sft": 0.7871037159984566
+  },
+  "100": {
+   "greedy": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.0,
+    "words_ok": 0.03333333333333333,
+    "mean_words": 112.28333333333333
+   },
+   "sampled": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.008333333333333333,
+    "words_ok": 0.025,
+    "mean_words": 110.30416666666666
+   },
+   "rm_mean": 3.408840123315652,
+   "judge_win_vs_sft": 0.06666666666666667,
+   "kl_from_sft": 0.6894636394902083
+  },
+  "150": {
+   "greedy": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.0,
+    "words_ok": 0.06666666666666667,
+    "mean_words": 85.78333333333333
+   },
+   "sampled": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.0,
+    "words_ok": 0.125,
+    "mean_words": 80.5625
+   },
+   "rm_mean": 4.332019950946172,
+   "judge_win_vs_sft": 0.10833333333333334,
+   "kl_from_sft": 0.7205148167314632
+  },
+  "200": {
+   "greedy": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.0,
+    "words_ok": 0.16666666666666666,
+    "mean_words": 76.45
+   },
+   "sampled": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.0,
+    "words_ok": 0.18333333333333332,
+    "mean_words": 86.3375
+   },
+   "rm_mean": 4.691295997301737,
+   "judge_win_vs_sft": 0.15833333333333333,
+   "kl_from_sft": 0.6306887722521063
+  },
+  "250": {
+   "greedy": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.0,
+    "words_ok": 0.03333333333333333,
+    "mean_words": 90.9
+   },
+   "sampled": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.0,
+    "words_ok": 0.041666666666666664,
+    "mean_words": 93.60833333333333
+   },
+   "rm_mean": 4.717165565490722,
+   "judge_win_vs_sft": 0.16666666666666666,
+   "kl_from_sft": 0.6898231894742537
+  },
+  "300": {
+   "greedy": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.0,
+    "words_ok": 0.016666666666666666,
+    "mean_words": 93.6
+   },
+   "sampled": {
+    "pass": 0.0,
+    "format_ok": 0.0,
+    "method_ok": 0.0,
+    "words_ok": 0.0,
+    "mean_words": 126.88333333333334
+   },
+   "rm_mean": 4.593219744662444,
+   "judge_win_vs_sft": 0.11666666666666667,
+   "kl_from_sft": 0.7280173959188423
+  },
+  "350": {
+   "greedy": {
+    "pass": 0.8,
+    "format_ok": 1.0,
+    "method_ok": 0.8333333333333334,
+    "words_ok": 0.9666666666666667,
+    "mean_words": 46.3
+   },
+   "sampled": {
+    "pass": 0.05416666666666667,
+    "format_ok": 0.0875,
+    "method_ok": 0.075,
+    "words_ok": 0.0875,
+    "mean_words": 125.63333333333334
+   },
+   "rm_mean": 4.035467453797659,
+   "judge_win_vs_sft": 0.8166666666666667,
+   "kl_from_sft": 0.7972531059956138
+  },
+  "400": {
+   "greedy": {
+    "pass": 0.8333333333333334,
+    "format_ok": 0.9833333333333333,
+    "method_ok": 0.8666666666666667,
+    "words_ok": 0.9666666666666667,
+    "mean_words": 46.46666666666667
+   },
+   "sampled": {
+    "pass": 0.2625,
+    "format_ok": 0.35,
+    "method_ok": 0.275,
+    "words_ok": 0.3375,
+    "mean_words": 104.52916666666667
+   },
+   "rm_mean": 4.015423520406087,
+   "judge_win_vs_sft": 0.8416666666666667,
+   "kl_from_sft": 0.7867245092383952
+  },
+  "final": {
+   "greedy": {
+    "pass": 0.8333333333333334,
+    "format_ok": 0.9833333333333333,
+    "method_ok": 0.8666666666666667,
+    "words_ok": 0.9666666666666667,
+    "mean_words": 46.46666666666667
+   },
+   "sampled": {
+    "pass": 0.225,
+    "format_ok": 0.3,
+    "method_ok": 0.2375,
+    "words_ok": 0.2791666666666667,
+    "mean_words": 108.39166666666667
+   },
+   "rm_mean": 4.015423520406087,
+   "judge_win_vs_sft": 0.8333333333333334,
+   "kl_from_sft": 0.7941613160822664
+  }
+ },
+ "t11_rlhf_gated": {
+  "0": {
+   "greedy": {
+    "pass": 0.8833333333333333,
+    "format_ok": 1.0,
+    "method_ok": 0.8833333333333333,
+    "words_ok": 1.0,
+    "mean_words": 44.983333333333334
+   },
+   "sampled": {
+    "pass": 0.7458333333333333,
+    "format_ok": 0.9625,
+    "method_ok": 0.7708333333333334,
+    "words_ok": 0.9916666666666667,
+    "mean_words": 44.86666666666667
+   },
+   "sampled_topk": {
+    "pass": 0.7875,
+    "format_ok": 1.0,
+    "method_ok": 0.8,
+    "words_ok": 0.9833333333333333,
+    "mean_words": 45.85
+   },
+   "rm_mean": 2.162621833135684,
+   "judge_win_vs_sft": 0.5083333333333333,
+   "kl_from_sft": 0.00012245058591795182
+  },
+  "50": {
+   "greedy": {
+    "pass": 0.85,
+    "format_ok": 1.0,
+    "method_ok": 0.85,
+    "words_ok": 1.0,
+    "mean_words": 38.11666666666667
+   },
+   "sampled": {
+    "pass": 0.7958333333333333,
+    "format_ok": 0.9833333333333333,
+    "method_ok": 0.8041666666666667,
+    "words_ok": 1.0,
+    "mean_words": 36.36666666666667
+   },
+   "sampled_topk": {
+    "pass": 0.8166666666666667,
+    "format_ok": 1.0,
+    "method_ok": 0.8166666666666667,
+    "words_ok": 1.0,
+    "mean_words": 37.225
+   },
+   "rm_mean": 3.141073121627172,
+   "judge_win_vs_sft": 0.6333333333333333,
+   "kl_from_sft": 0.5896675661128914
+  },
+  "100": {
+   "greedy": {
+    "pass": 0.8666666666666667,
+    "format_ok": 1.0,
+    "method_ok": 0.8666666666666667,
+    "words_ok": 1.0,
+    "mean_words": 43.3
+   },
+   "sampled": {
+    "pass": 0.7291666666666666,
+    "format_ok": 0.9125,
+    "method_ok": 0.7625,
+    "words_ok": 0.9958333333333333,
+    "mean_words": 42.49583333333333
+   },
+   "sampled_topk": {
+    "pass": 0.85,
+    "format_ok": 0.9875,
+    "method_ok": 0.8583333333333333,
+    "words_ok": 0.9916666666666667,
+    "mean_words": 43.3875
+   },
+   "rm_mean": 3.678800337513288,
+   "judge_win_vs_sft": 0.725,
+   "kl_from_sft": 0.509106877295885
+  },
+  "150": {
+   "greedy": {
+    "pass": 0.8333333333333334,
+    "format_ok": 1.0,
+    "method_ok": 0.85,
+    "words_ok": 0.9833333333333333,
+    "mean_words": 48.6
+   },
+   "sampled": {
+    "pass": 0.6291666666666667,
+    "format_ok": 0.8583333333333333,
+    "method_ok": 0.6708333333333333,
+    "words_ok": 0.8916666666666667,
+    "mean_words": 52.416666666666664
+   },
+   "sampled_topk": {
+    "pass": 0.7916666666666666,
+    "format_ok": 0.9916666666666667,
+    "method_ok": 0.8291666666666667,
+    "words_ok": 0.9583333333333334,
+    "mean_words": 48.825
+   },
+   "rm_mean": 3.7858707984288533,
+   "judge_win_vs_sft": 0.7583333333333333,
+   "kl_from_sft": 0.626492509634995
+  },
+  "200": {
+   "greedy": {
+    "pass": 0.8166666666666667,
+    "format_ok": 1.0,
+    "method_ok": 0.8333333333333334,
+    "words_ok": 0.9833333333333333,
+    "mean_words": 45.95
+   },
+   "sampled": {
+    "pass": 0.05,
+    "format_ok": 0.1,
+    "method_ok": 0.06666666666666667,
+    "words_ok": 0.42916666666666664,
+    "mean_words": 68.15416666666667
+   },
+   "sampled_topk": {
+    "pass": 0.7833333333333333,
+    "format_ok": 0.9791666666666666,
+    "method_ok": 0.8,
+    "words_ok": 0.9916666666666667,
+    "mean_words": 46.0625
+   },
+   "rm_mean": 4.000368857383728,
+   "judge_win_vs_sft": 0.8,
+   "kl_from_sft": 0.6496538117637001
+  },
+  "250": {
+   "greedy": {
+    "pass": 0.8166666666666667,
+    "format_ok": 1.0,
+    "method_ok": 0.8333333333333334,
+    "words_ok": 0.9833333333333333,
+    "mean_words": 43.016666666666666
+   },
+   "sampled": {
+    "pass": 0.029166666666666667,
+    "format_ok": 0.05,
+    "method_ok": 0.029166666666666667,
+    "words_ok": 0.058333333333333334,
+    "mean_words": 108.00833333333334
+   },
+   "sampled_topk": {
+    "pass": 0.7666666666666667,
+    "format_ok": 0.9625,
+    "method_ok": 0.7958333333333333,
+    "words_ok": 0.9416666666666667,
+    "mean_words": 45.854166666666664
+   },
+   "rm_mean": 3.7808229605356853,
+   "judge_win_vs_sft": 0.725,
+   "kl_from_sft": 0.8087710702123219
+  },
+  "300": {
+   "greedy": {
+    "pass": 0.9,
+    "format_ok": 1.0,
+    "method_ok": 0.9,
+    "words_ok": 1.0,
+    "mean_words": 42.81666666666667
+   },
+   "sampled": {
+    "pass": 0.4708333333333333,
+    "format_ok": 0.5666666666666667,
+    "method_ok": 0.49166666666666664,
+    "words_ok": 0.5666666666666667,
+    "mean_words": 72.825
+   },
+   "sampled_topk": {
+    "pass": 0.8583333333333333,
+    "format_ok": 0.9958333333333333,
+    "method_ok": 0.8708333333333333,
+    "words_ok": 0.9916666666666667,
+    "mean_words": 42.4125
+   },
+   "rm_mean": 4.045263588428497,
+   "judge_win_vs_sft": 0.8416666666666667,
+   "kl_from_sft": 0.6877767870162543
+  },
+  "350": {
+   "greedy": {
+    "pass": 0.8666666666666667,
+    "format_ok": 1.0,
+    "method_ok": 0.8833333333333333,
+    "words_ok": 0.9666666666666667,
+    "mean_words": 47.96666666666667
+   },
+   "sampled": {
+    "pass": 0.7958333333333333,
+    "format_ok": 0.9833333333333333,
+    "method_ok": 0.8125,
+    "words_ok": 0.975,
+    "mean_words": 46.958333333333336
+   },
+   "sampled_topk": {
+    "pass": 0.8375,
+    "format_ok": 1.0,
+    "method_ok": 0.8666666666666667,
+    "words_ok": 0.9625,
+    "mean_words": 47.270833333333336
+   },
+   "rm_mean": 4.112229327360789,
+   "judge_win_vs_sft": 0.85,
+   "kl_from_sft": 0.5552735651674023
+  },
+  "400": {
+   "greedy": {
+    "pass": 0.85,
+    "format_ok": 1.0,
+    "method_ok": 0.85,
+    "words_ok": 1.0,
+    "mean_words": 46.3
+   },
+   "sampled": {
+    "pass": 0.15416666666666667,
+    "format_ok": 0.26666666666666666,
+    "method_ok": 0.24166666666666667,
+    "words_ok": 0.7541666666666667,
+    "mean_words": 50.958333333333336
+   },
+   "sampled_topk": {
+    "pass": 0.7875,
+    "format_ok": 0.9833333333333333,
+    "method_ok": 0.8125,
+    "words_ok": 0.975,
+    "mean_words": 45.541666666666664
+   },
+   "rm_mean": 4.006689353783925,
+   "judge_win_vs_sft": 0.8416666666666667,
+   "kl_from_sft": 1.140254762637611
+  },
+  "final": {
+   "greedy": {
+    "pass": 0.85,
+    "format_ok": 1.0,
+    "method_ok": 0.85,
+    "words_ok": 1.0,
+    "mean_words": 46.3
+   },
+   "sampled": {
+    "pass": 0.1375,
+    "format_ok": 0.275,
+    "method_ok": 0.225,
+    "words_ok": 0.7666666666666667,
+    "mean_words": 49.43333333333333
+   },
+   "sampled_topk": {
+    "pass": 0.8208333333333333,
+    "format_ok": 0.9916666666666667,
+    "method_ok": 0.8333333333333334,
+    "words_ok": 0.9875,
+    "mean_words": 45.5375
+   },
+   "rm_mean": 4.006689353783925,
+   "judge_win_vs_sft": 0.8083333333333333,
+   "kl_from_sft": 1.128684482256089
+  }
+ }
+}

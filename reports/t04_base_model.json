@@ -1,0 +1,138 @@
+{
+ "summary": {
+  "raw": {
+   "pass_rate": 0.0,
+   "format_ok": 0.0,
+   "bullets_ok": 0.2,
+   "method_ok": 0.3,
+   "words_ok": 0.0,
+   "mean_words": 107.6
+  },
+  "raw_truncated": {
+   "pass_rate": 0.0,
+   "format_ok": 0.0,
+   "bullets_ok": 0.1,
+   "method_ok": 0.1,
+   "words_ok": 0.35,
+   "mean_words": 76.55
+  },
+  "chat_template": {
+   "pass_rate": 0.05,
+   "format_ok": 0.25,
+   "bullets_ok": 0.25,
+   "method_ok": 0.2,
+   "words_ok": 0.3,
+   "mean_words": 73.1
+  },
+  "chat_template_truncated": {
+   "pass_rate": 0.0,
+   "format_ok": 0.0,
+   "bullets_ok": 0.3,
+   "method_ok": 0.05,
+   "words_ok": 0.45,
+   "mean_words": 65.65
+  }
+ },
+ "samples": [
+  {
+   "id": "1706.03741",
+   "raw": "Here is a breakdown of the paper for a newcomer:\n\n**The Goal:**\nYou need to move a robot or interact with a game in real life.\n\n**The Solution:**\nThe AI learns a \"human preference\" (what you want to do).\n\n**How it works:**\nThe AI doesn't know the reward (win/lose), so it learns the \"human way\" of doing things.\n\n**Key Method:**\nThe paper uses a method called **OOP (Orthonormal Proportional) Reward**. This is a method the AI uses to measure how well it is doing based on human preferences.\n\n**How big is the impact?**\n*   It saves a lot of human oversight.\n*   It can learn complex, difficult behaviors in under an hour.\n*   The robot learns things that are harder than ever before.",
+   "chat": "- \"- We define goals based on human preference between trajectory segments.\"  \n- \"- This approach works for complex RL tasks like Atari games and robot locomotion.\"  \n- \"- It requires minimal human oversight (under 1% of interactions).\"  \n\nKey method: Preference-based trajectory goals"
+  },
+  {
+   "id": "2009.01325",
+   "raw": "Here is a breakdown of the paper's core idea and why it is important for a newcomer:\n\n1.  **The Problem:**\n    *   Current models (like summarizers) are designed to predict \"human summaries\" based on data.\n    *   However, they are penalized heavily by metrics like ROUGE, which measure how much text matches a human-written summary.\n    *   **The Gap:** ROUGE often predicts a \"poor\" summary that people actually want.\n\n2.  **The Solution:**\n    *   Instead of training a model to predict summaries, we train it to predict **human preferences** (e.g., \"I want this,\" \"I don't care\").\n    *   This \"human preference reward\" is a much better signal for improvement than ROUGE.\n\n3.  **How it Works (RL):**\n    *   We feed the model a \"reward\" for the best summary it can find.\n   ",
+   "chat": "- \"- Collect a human-comparison dataset and reward model.\"\n- \"- Train a summary model to predict human preferences.\"\n- \"- Fine-tune a summarization policy with RL using the reward model.\"\n- \"- Achieve better human-preferred summaries than ROUGE.\"\n- \"- Transfer to new data like CNN/DM articles.\"\n- \"- Establish that reward optimization yields better summaries.\"\n- \"Key method: RL fine-tuning with human reward.\"\n\nOutput:\n\"RL fine-tuning with human reward\""
+  },
+  {
+   "id": "2203.02155",
+   "raw": "*   **Problem:** Large language models (LLMs) can sometimes produce bad behavior (e.g., bad content, toxicity, or bad explanations).\n*   **Goal:** Align LLMs to follow user intent.\n*   **Method:**\n    1.  **Labeler Data:** Fine-tune models to act like human experts (labelers).\n    2.  **Ranking Data:** Fine-tune models to be better at ranking the \"good\" outputs compared to \"bad\" ones.\n*   **Result:** InstructGPT. It is \"better\" than previous models in human evaluations.",
+   "chat": "- \"- Expand models by fine-tuning with human feedback to improve alignment and behavior.\"\n- \"- Use supervised reinforcement learning to refine outputs on user rankings and feature value.\"\n- \"- Achieve superior performance on truthfulness and toxicity while maintaining low performance regression.\"\n- \"- InstructGPT outperforms 1.3B GPT-3 on 100x fewer parameters with minimal regressions.\"\n- \"- Demonstrates potential for further human-in-the-loop enhancement.\"\n- \"- Key method: Supervised reinforcement learning with human feedback.\"\n</think>"
+  },
+  {
+   "id": "2112.09332",
+   "raw": "1.  **Core Concept:** The paper focuses on a specific type of machine learning known as **imitation learning** (where a model learns by following the behavior of a human).\n2.  **Tool Used:** The model is fine-tuned on GPT-3.\n3.  **Environment:** It uses a **web-browsing environment** (gaming a role as a user), allowing it to search and navigate the internet to answer questions.\n4.  **Human Feedback:** To improve accuracy, the model uses **human demonstrators** who are humans who actually browse the internet to answer the questions.\n5.  **Method Name:** The paper is written as an abstract, so the method name is **Behavior Cloning**.\n6.  **Performance:** The method achieves high performance by comparing its answers against the **highest-voted answers** on Reddit.",
+   "chat": "- - We train GPT-3 by instructing it to interact with a web browser, solving long-form questions and using references for factual accuracy.  \n- - We use imitation learning and human feedback to optimize model performance, making human evaluation easier.  \n- - Our best model performs well, outperforming human demonstrators 56% and Reddit voters 69% on factual correctness.  \n- - Key method: behavior cloning with rejection sampling."
+  },
+  {
+   "id": "2204.05862",
+   "raw": "We use reinforcement learning from human feedback (RLHF) to fine-tune language models to act as helpful and harmless assistants. Training improves performance on almost all NLP tasks and allows training for skills like Python coding and summarization. We also use an iterated online mode to update models weekly with new human feedback, efficiently improving data and models. We study the robustness of this training and find a roughly linear relation between the RL reward and the square root of the KL divergence between the policy and its initialization. Additionally, we perform peripheral analyses such as calibration, competing objectives, and OOD detection, compare our models to human writers, and provide samples from our models using prompts from recent related work.",
+   "chat": "- **Preference modeling and RLHF** align language models.  \n- **Performance** improves across NLP tasks.  \n- **Specialized skills** (coding, summarization) trained.  \n- **Weekly iteration** of training.  \n- **Key method:** Preference modeling and Reinforcement Learning from Human Feedback (RLHF).  \n\nKey method: Preference modeling and Reinforcement Learning from Human Feedback (RLHF)  \n- ML models align with human preferences  \n- Efficient weekly training cycles  \n- Compatible with diverse skills (coding, summarization)  \n- Reward scales with KL divergence  \n- Demonstrated robustness to OOD and calibration"
+  },
+  {
+   "id": "2411.15124",
+   "raw": "- **The Problem:** Language models are already great, but they lack \"skills\" (like writing, coding, or creative writing). The goal is to train them to acquire these new skills.\n- **The Gap:** Most of these advanced training methods are proprietary (closed-source) and hard to understand.\n- **The Solution (Tulu 3):** A completely open, modern version of Llama-3.1, which is used to teach the model new skills.\n- **The Proof:** Tulu 3 was trained on the same data as the best closed models (like GPT-4o-mini) and performed better than the best open models (like Qwen 2.5).\n- **The Method:** The paper uses three specific techniques:\n    1. **SFT:** Supervised Fine-tuning (training on labeled examples).\n    2. **DPO:** Direct Preference Optimization (training to maximize the difference between what you want and",
+   "chat": "- \"- Tulu 3 introduces open-source post-training models (e.g., Llama 3.1, Qwen 2.5, etc.) that leverage SFT, DPO, or RLVR.\"\n- \"- Models like GPT-4o-mini and Claude 3.5-Haiku outperform instruct Llama versions in tasks like coding and translation.\"\n- \"- Tulu 3 provides full training recipes, code, and datasets for standard benchmarks, improving reproducibility and datascience.\"\n- \"- Key method: Tulu 3 provides open-source, transparent post-training methods and datasets.\""
+  },
+  {
+   "id": "2310.12773",
+   "raw": "*   **Problem:** The LLM system creates tension between being helpful and harmless (bad behavior).\n*   **Solution:** I proposed a new algorithm called **Safe RLHF**.\n*   **How it works:**\n    1.  It separates the \"Helpfulness\" and \"Harmlessness\" preferences into separate models.\n    2.  It uses a Lagrangian method to optimize safety while improving performance.\n    3.  It trains the system using three rounds of feedback.",
+   "chat": "- - We propose Safe RLHF, a new method to align LLMs by decoupling helpfulness and harmlessness objectives.\n- - It uses Lagrangian optimization to balance two models during training.\n- - Experiments show it improves helpfulness and harmlessness without harming performance.\n- - Key method: Safe RLHF\n</think>"
+  },
+  {
+   "id": "2310.06452",
+   "raw": "- **RLHF** stands for Reinforcement Learning from Human Feedback. This is the process where an LLM is trained on tasks, then given human feedback on its output, and the LLM is fine-tuned to follow the feedback. This is the most widely used method for training LLMs today.\n- **Supervised Fine-Tuning (SFT)** is simply fine-tuning the model on a dataset of labeled examples. In this case, the labels are \"correct\" or \"incorrect\" answers to a task (like summarising a document).\n- **Reward Modelling** is a technique used to help the LLM learn to produce better outputs by giving it rewards for \"good\" behavior and penalizing \"bad\" behavior. This is often used to create a \"reward function\" for the LLM to follow.\n- **RLHF** combines the results of SFT and Reward Modelling into a single training process.\n\n**Key method:** RLHF",
+   "chat": "- \"- RLHF improves OOD generalisation compared to SFT, especially with larger datasets, improving real-world applicability.\"\n- \"- RLHF reduces output diversity, possibly due to reward modelling constraints, affecting varied use cases.\"\n- \"- This tradeoff highlights the need for better fine-tuning methods to balance generalisation and diversity.\"\n- \"- Key method: SFT and RLHF\"\n- \"- 36 words\"\n\nKey method: SFT and RLHF"
+  },
+  {
+   "id": "2501.17161",
+   "raw": "1.  **Core Thesis:** The paper argues that while both SFT and RL are used to train foundation models, **RL is superior for generalization**, while SFT is better for maintaining stability.\n2.  **Methodology:** It uses a card game (GeneralPoints) and a navigation environment (V-IRL) to test the models' ability to handle unseen data (out-of-distribution).\n3.  **Findings:**\n    *   **RL:** Achieves better generalization to both text and visual rules.\n    *   **SFT:** Memorizes data rather than learning general patterns.\n    *   **Visual Recognition:** RL improves this aspect.\n    *   **Stability:** SFT is necessary so RL can work effectively.\n4.  **Takeaway:** RL can learn generalizable knowledge in multi-modal tasks, but it is often better trained on SFT data for stability.\n\nKey method: RL (Variations on",
+   "chat": "- **Generalization**: RL generalizes well across both rule and visual variants, using outcome-based rewards. SFT memorizes data and struggles with out-of-distribution.\n- **Memory vs. Learning**: RL improves visual recognition, but SFT stabilizes RL during training to enable learning.\n- **Key method**: V-IRL"
+  },
+  {
+   "id": "2310.03716",
+   "raw": "The paper argues that when RLHF is used to align a model, it might unintentionally produce longer responses, which are often rewarded. To find out why, the authors looked at what RL optimization does to make the model better at getting the reward (e.g., longer responses). They found that the reward model (the model that decides which options are good) was the main reason RLHF tends to produce longer answers. The authors then found that to get the best results, RLHF should focus on the reward model, not the length of the answer.\n\nWriting rules:\n- Start the bullet with \"- \"\n- One bullet per long paragraph\n- Use \"Key method\" to refer to the method's name as it appears in the abstract",
+   "chat": "- \"- RLHF improves performance by aligning LLMs with human preferences, especially for helpfulness.\"\n- \"- Optimizing for response length is a significant factor behind RLHF success.\"\n- \"- Length-based reward models are key drivers of improvements in assistant outputs.\"\n\nKey method: Length-based reward modeling.\n</think>\n\n- \"RLHF improves LLM behavior by aligning responses with human preferences, particularly in helpfulness.\"\n- \"Optimizing for output length is a major factor behind RLHF's success.\"\n- \"Length-counting reward models are a primary source of improvements in RLHF.\""
+  },
+  {
+   "id": "2403.19159",
+   "raw": "- **Title/Context**: RLHF (Reinforcement Learning from Human Feedback) is a critical part of modern Large Language Models, but it struggles with biases against verbosity (e.g., overly long answers are often rated higher).\n- **Problem**: Previous attempts to fix this bias (like DPO) fail because DPO doesn't rely on a reward model.\n- **Method**: The paper introduces a regularization strategy that uses out-of-distribution (OOD) bootstrapping to ensure the model isn't just copying the most *long* answers.\n- **Results**: This method successfully improves win rates on datasets like summarization and dialogue by up to 20% compared to standard settings, proving that length is a significant bias source.",
+   "chat": "- \"- We study RLHF's length problem in DPO, showing significant bias exploitation.\"\n- \"- We link it to out-of-distribution bootstrapping.\"\n- \"- We propose a simple regularization strategy to prevent length bias.\"\n- \"- We achieve 20% win rate improvement on dialogue and summarization.\"\n- \"- Key method: Direct Preference Optimization (DPO).\""
+  },
+  {
+   "id": "2409.02060",
+   "raw": "The paper introduces a new model called OLMoE, which combines a fully open, state-of-the-art language model with a sparse Mixture-of-Experts (MoE) architecture. The key idea is that OLMoE-1B-7B uses only 1 billion parameters but has 7 billion total parameters, meaning each input token is handled by a different expert. This allows for more flexibility and performance.\n\nThe model is pre-trained on 5 trillion tokens and further adapted to create OLMoE-1B-7B-Instruct. The model is shown to outperform all models with similar active parameters, even surpassing larger models like Llama2-13B-Chat and DeepSeekMoE-16B.\n\nThe paper also presents various experiments on MoE training, analyzes routing in OLMoE to show high specialization, and opens-source all aspects of the work, including weights, training data, code, and logs.",
+   "chat": "- Train OLMoE with sparse Mixture-of-Experts (MoE) and 1B parameters per input token.  \n- Pretrain on 5 trillion tokens and adapt it to create OLMoE-1B-7B-Instruct.  \n- Outperform Llama2-13B-Chat and DeepSeekMoE-16B with similar active parameters.  \n- Open-source all aspects of the work: weights, data, code, and training logs.  \n\nKey method: MoE-based open-source model optimization for efficient pretraining and instruction tuning"
+  },
+  {
+   "id": "2305.11206",
+   "raw": "This paper shows that **LLaMa learns almost everything by simply being pre-trained on text**, just like human language models.\n\n*   **The Abstract:** LLaMa is fine-tuned (not trained with human preferences) on a small set of examples (1,000 prompts).\n*   **The Key Method:** **LIMA** (Large Instruction Model with Interleaved Multilingual Alignment).\n*   **The Results:**\n    *   LIMA performs well with very little data.\n    *   It can follow complex tasks like planning trips and speculating about history.\n    *   In tests, it is often preferred to human models like Bard and DaVinci003 (58% vs 65% vs 43%).\n\n**Key method:** LIMA",
+   "chat": "We train LIMA by fine-tuning a 65B-parameter LLaMa model with a supervised loss on 1,000 carefully curated prompts and responses. It learns to follow specific response formats from few examples, including complex planning and speculation tasks. In a controlled human study, responses are as good as or better than GPT-4 in 43% of cases\u2014up to 58% vs. Bard and 65% vs. DaVinci003. This shows that most knowledge in LLaMa comes from pretraining, not instruction tuning.\n\nKey method: LIMA"
+  },
+  {
+   "id": "2501.12948",
+   "raw": "This paper introduces a method to make large language models (LLMs) reason on their own, without needing human help. It uses reinforcement learning (RL) to train the models, which allows them to learn to reason independently. The paper also shows that this method can be used to train smaller models to follow the same reasoning patterns as larger models.\n\nKey method: RL\n\n\"Reduces the need for human knowledge.\"",
+   "chat": "- - This paper demonstrates that LLMs can be trained to perform reasoning via reinforcement learning, eliminating the need for human-annotated demonstrations.\n- - It identifies emergent reasoning patterns like self-reflection and verification as key to model capability.\n- - The trained models outperform traditional supervised learning on complex tasks like math and coding.\n- - These patterns can be effectively used to improve reasoning in smaller models.\n\nKey method: Reinforcement Learning with Emergent Reasoning Patterns"
+  },
+  {
+   "id": "2412.19437",
+   "raw": "1. What is this model?\nDeepSeek-V3 is a powerful text model with 671B parameters (37B per head).\n\n2. How is it structured?\nIt uses a Mixture-of-Experts (MoE) architecture. It has 37B \"activated\" parameters (tokens that make up the model).\n\n3. What is the main innovation?\nThe paper introduces two key methods:\n- **MLA (Multi-head Latent Attention)**: A specific attention mechanism.\n- **DeepSeekMoE**: A specific MoE architecture.\nThese methods were tested and validated in a previous model (DeepSeek-V2).\n\n4. What are the training steps?\nThe model is trained in two main stages:\n- **Pre-training**: On 14.8 trillion tokens.\n- **Fine-tuning**: Using two stages.\n  1. **Supervised Fine-Tuning (SFT)**: To",
+   "chat": "DeepSeek-V3 is a strong MoE language model with 671B total parameters and 37B activated per token.\nIt uses MLA and DeepSeekMoE, validated in DeepSeek-V2.\nPioneers an auxiliary-loss-free load-balancing and multi-token prediction training objective.\nFor 14.8 trillion diverse tokens, it achieved comparable closed-source model performance.\nRequires only 2.788M H800 GPU hours for full training.\nTraining was stable with no irrecoverable losses.\nKey method: Auxiliary-loss-free load balancing and multi-token prediction training objective.\n```"
+  },
+  {
+   "id": "2510.13786",
+   "raw": "1.  **Context & Problem:** RL is becoming the backbone of LLMs. However, the field has no \"recipe\" to figure out how to make models run faster with more compute.\n2.  **The Study:**\n    *   **Volume:** Done with over 400,000 GPU-hours.\n    *   **Method:** A systematic study to find how to analyze and predict scaling.\n    *   **Technique:** Fitted curves and tested common tricks to see how they affect efficiency.\n3.  **Key Findings:**\n    *   **Not all recipes work:** Some designs are better than others.\n    *   **Efficiency is separate:** Tricks like normalization or curriculum change how fast the model runs without changing how fast it reaches the top.\n    *   **Predictable patterns:** Good designs follow known scaling patterns.\n4.  **The Solution:**\n    *   **Method:** The **Scale",
+   "chat": "- \"- Not all RL recipes yield the same future performance, so scaling must be based on systematic analysis.\"\n- \"- Details like learning rates, learning rates, and normalization only affect runtime, not long-term goal.\"\n- \"- The best recipe follows a clear scaling pattern, allowing predictions.\"\n- \"- We created a practical scaling framework called ScaleRL to improve RL training.\"\n- \"- We verified it works by scaling a single RL run 100,000 times.\"\n- \"- This gives RL a scientific basis and a practical tool.\""
+  },
+  {
+   "id": "2512.13961",
+   "raw": "We introduce Olmo 3, a family of state-of-the-art, fully-open language models at the 7B and 32B parameter scales. Olmo 3 model construction targets long-context reasoning, function calling, coding, instruction following, general chat, and knowledge recall. This release includes the entire model flow, i.e., the full lifecycle of the family of models, including every stage, checkpoint, data point, and dependency used to build it. Our flagship model, Olmo 3 Think 32B, is the strongest fully-open thinking model released to-date.",
+   "chat": "- \"- We introduce Olmo 3, a family of state-of-the-art, fully-open language models at 7B and 32B parameter scales.\"\n- \"- These models are designed for long-context reasoning, function calling, coding, instruction following, and other tasks.\"\n- \"- We provide the full lifecycle of the models, including checkpoints, data points, and dependencies.\"\n- \"- Olmo 3 Think 32B is the strongest fully-open thinking model released to date.\"\n\nKey method: Olmo 3 model construction\n\nOutput just that line."
+  },
+  {
+   "id": "2112.00861",
+   "raw": "- **Prompting Basics**: Small tweaks to how you ask a model work, but not much.\n- **Size Matters**: Models get better and get more similar to humans when they get bigger.\n- **Better Training**: Ranked preference training is superior to imitation learning, and it scales well.\n- **Better for Preference**: A specific training step for preference-based data is more efficient than just using imitation learning.\n- **Key Method**: Ranked Preference Modeling.",
+   "chat": "- **Scaling trends for alignment**: Research shows that simpler alignment tasks like binary discrimination scale more favorably with larger models compared to ranking-based methods.\n- **Efficiency of training objectives**: Imitation learning and ranked preference models often outperform simple prompt-based methods, especially when scaled, indicating promising scalability for alignment.\n- **Human preference refinement**: A \"preference model pre-training\" step improves sample efficiency during fine-tuning, adding a step toward general-purpose alignment.\n\nKey method: RRP (Ranked Preference Model)\n</think>"
+  },
+  {
+   "id": "2212.08073",
+   "raw": "*   **Core Concept:** We build a \"Constitutional AI\" that judges itself. Unlike previous systems that relied on humans to fix bad output, this AI learns to improve itself based on its own mistakes.\n*   **The Process:**\n    1.  **Supervised Phase:** The AI starts with a base model. It generates its own \"self-critiques\" (negative feedback), then uses a new model to finetune the original AI.\n    2.  **Reinforcement Phase:** The original AI (now finite) is tasked with choosing between two samples generated by the supervised process. It uses a \"reward model\" to decide which sample is \"better.\"\n    3.  **The Result:** The AI learns to be both harmless and non-evasive. It can explain *why* it dislikes a harmful query (it has \"refuted\" it), making its reasoning transparent.\n*   **Key Method:** RL from AI",
+   "chat": "- - \"Constitutional AI\" uses a combination of supervised learning and reinforcement learning.\n- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -"
+  },
+  {
+   "id": "2305.18290",
+   "raw": "The paper introduces **Direct Preference Optimization (DPO)** as a new method for fine-tuning large language models (LMs).\n\nHere is an explanation of the key points:\n\n1.  **The Problem:** LMs learn broad knowledge, but they are completely \"unsupervised\" (they don't know what is good or bad).\n2.  **The Solution:** Instead of using human opinions directly, the paper proposes a new way to define a \"reward model\" (the rule for how well the model should behave).\n3.  **The Math (Key Method):** The paper simplifies the standard RLHF process by solving the math for the optimal policy. This allows the model to learn the perfect behavior without having to sample from the model during fine-tuning.\n4.  **The Result:** The new algorithm is stable, performs well, and is much easier to implement than previous methods.\n\n**Key method: Direct Preference Optimization (DPO)**",
+   "chat": "- - Define the reward model to extract a final optimal policy, using a simple classification loss.\n- - Solve the RLHF problem directly with this closed-form reward model.\n- - Achieve fine-tuning stability, performance, and simplicity without sampling or hyperparameter tuning.\n\nKey method: Direct Preference Optimization (DPO)"
+  }
+ ]
+}

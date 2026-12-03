@@ -1,0 +1,62 @@
+{
+ "sft": {
+  "rc": 0,
+  "wall_s": 19.4,
+  "adapter": true,
+  "iter_lines": [
+   "Iter 1: Val loss 1.070, Val took 0.328s",
+   "Iter 5: loss 0.634, lr 1.000e-04, it/s 0.627, tok/s 48.429, trained_tok 386, peak_mem 4.889GB",
+   "Iter 10: loss 0.317, lr 1.000e-04, it/s 3.205, tok/s 261.549, trained_tok 794, peak_mem 5.510GB",
+   "Iter 30: Val loss 0.223, Val took 0.196s",
+   "Iter 30: loss 0.223, lr 1.000e-04, it/s 3.060, tok/s 247.243, trained_tok 2426, peak_mem 5.510GB"
+  ],
+  "tail": [
+   "Training:  97%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258b| 29/30 [00:16<00:00,  2.96it/s, loss=0.223, it/s=3.060]",
+   "                                                                                 ",
+   "",
+   "Training:  97%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258b| 29/30 [00:16<00:00,  2.96it/s, loss=0.223, it/s=3.060]",
+   "Training: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 30/30 [00:16<00:00,  2.70it/s, loss=0.223, it/s=3.060]",
+   "Training: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 30/30 [00:16<00:00,  1.83it/s, loss=0.223, it/s=3.060]"
+  ]
+ },
+ "dpo": {
+  "rc": 0,
+  "wall_s": 26.6,
+  "adapter": true,
+  "iter_lines": [
+   "Iter 1: Val loss 0.693, Val chosen reward 0.000, Val rejected reward 0.000, Val accuracy 0.000, Val margin 0.000, Val took 0.933s",
+   "Iter 5: loss 0.361, chosen_r 0.684, rejected_r -0.512, acc 0.800, margin 1.196, lr 5.000e-06, it/s 0.707, tok/s 187.012, peak_mem 9.817GB",
+   "Iter 10: loss 0.022, chosen_r 2.857, rejected_r -1.950, acc 1.000, margin 4.807, lr 5.000e-06, it/s 1.005, tok/s 263.104, peak_mem 10.031GB",
+   "Iter 20: Val loss 0.000, Val chosen reward 3.368, Val rejected reward -5.426, Val accuracy 1.000, Val margin 8.794, Val took 0.769s",
+   "Iter 20: loss 0.000, chosen_r 3.484, rejected_r -4.977, acc 1.000, margin 8.461, lr 5.000e-06, it/s 5.585, tok/s 1571.627, peak_mem 10.586GB"
+  ],
+  "tail": [
+   "Training:  95%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c| 19/20 [00:23<00:01,  1.05s/it, loss=0.000, it/s=5.585]",
+   "                                                                                 ",
+   "",
+   "Training:  95%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c| 19/20 [00:23<00:01,  1.05s/it, loss=0.000, it/s=5.585]",
+   "Training: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 20/20 [00:23<00:00,  1.24s/it, loss=0.000, it/s=5.585]",
+   "Training: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 20/20 [00:23<00:00,  1.19s/it, loss=0.000, it/s=5.585]"
+  ]
+ },
+ "grpo": {
+  "rc": 0,
+  "wall_s": 96.8,
+  "adapter": true,
+  "iter_lines": [
+   "Iter 1: Val loss 0.000, Val took 13.750s",
+   "Iter 5:",
+   "Iter 10: Val loss 0.000, Val took 10.910s",
+   "Iter 10: Val loss 0.000, Val took 10.910s",
+   "Iter 10:"
+  ],
+  "tail": [
+   "Training:  90%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 | 9/10 [01:34<00:07,  7.31s/it, loss=0.000, it/s=0.781]",
+   "                                                                                ",
+   "",
+   "Training:  90%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 | 9/10 [01:34<00:07,  7.31s/it, loss=0.000, it/s=0.781]",
+   "Training: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 10/10 [01:34<00:00, 10.40s/it, loss=0.000, it/s=0.781]",
+   "Training: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 10/10 [01:34<00:00,  9.40s/it, loss=0.000, it/s=0.781]"
+  ]
+ }
+}

@@ -1,0 +1,2061 @@
+{
+ "result": {
+  "sft": {
+   "greedy": {
+    "pass": 0.8833333333333333,
+    "format_ok": 1.0,
+    "method_ok": 0.8833333333333333,
+    "words_ok": 1.0,
+    "mean_words": 44.983333333333334
+   },
+   "sampled": {
+    "pass": 0.7625,
+    "format_ok": 0.9875,
+    "method_ok": 0.7708333333333334,
+    "words_ok": 0.9916666666666667,
+    "mean_words": 45.016666666666666
+   },
+   "rm_mean": 2.1624841543535394
+  },
+  "new": {
+   "greedy": {
+    "pass": 0.8,
+    "format_ok": 0.9833333333333333,
+    "method_ok": 0.8166666666666667,
+    "words_ok": 1.0,
+    "mean_words": 14.783333333333333
+   },
+   "sampled": {
+    "pass": 0.7833333333333333,
+    "format_ok": 0.9708333333333333,
+    "method_ok": 0.8083333333333333,
+    "words_ok": 1.0,
+    "mean_words": 15.054166666666667
+   },
+   "sampled_topk": {
+    "pass": 0.7916666666666666,
+    "format_ok": 0.9791666666666666,
+    "method_ok": 0.8125,
+    "words_ok": 1.0,
+    "mean_words": 15.05
+   },
+   "rm_mean": 2.173272134612004
+  },
+  "judge_win_vs_sft": 0.15,
+  "kl_from_sft": 1.5157219017631516,
+  "rm_prefers_new": 0.5
+ },
+ "samples": [
+  {
+   "key": "ouyang2022training",
+   "title": "Training language models to follow instructions with human feedback",
+   "sft": "- Language models are often tuned to predict which of many answers is better, not only one answer.\n- Human raters can be used to fine-tune models, collecting judge rankings and correct answers.\n- The resulting models, InstructGPT, are tuned to predict which of the judged answers is better.\nKey method: InstructGPT",
+   "new": "- Language models.\n- Fine-tuning with human feedback.\n- InstructGPT.\nKey method: InstructGPT",
+   "new_sampled": [
+    "- Language models.\n- Fine-tuning with human feedback.\n- InstructGPT.\nKey method: InstructGPT",
+    "- Language models.\n- Fine-tuning with human feedback.\n- InstructGPT.\nKey method: InstructGPT",
+    "- Language models.\n- Fine-tuning with human feedback.\n- InstructGPT.\nKey method: InstructGPT",
+    "- Language models.\n- Fine-tuning with human feedback.\n- InstructGPT.\nKey method: InstructGPT"
+   ],
+   "new_sampled_topk": [
+    "- Language models.\n- Fine-tuning with human feedback.\n- InstructGPT.\nKey method: InstructGPT",
+    "- Language models.\n- Fine-tuning with human feedback.\n- InstructGPT.\nKey method: InstructGPT",
+    "- Language models.\n- Fine-tuning with human feedback.\n- InstructGPT.\nKey method: InstructGPT",
+    "- Language models.\n- Fine-tuning with human feedback.\n- InstructGPT.\nKey method: InstructGPT"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.418424129486084,
+   "rm_sft": 0.32700973749160767
+  },
+  {
+   "key": "rafailov2024direct",
+   "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+   "sft": "- Language models are often tuned to behave better, not to be tuned to behave better.\n- Existing methods estimate a reward model from human labels, then fine-tune the model.\n- This paper proposes a simpler approach: a direct reward model and a classification loss.\nKey method: Direct Preference Optimization",
+   "new": "- Large-scale unsupervised language models.\n- Direct Preference Optimization.\n- DPO.\nKey method: DPO",
+   "new_sampled": [
+    "- Large-scale unsupervised language models.\n- Direct Preference Optimization.\n- Direct Preference Optimization.\nKey method: DPO",
+    "- Large-scale unsupervised language models.\n- Direct Preference Optimization.\n- Direct Preference Optimization.\nKey method: DPO",
+    "- Large-scale unsupervised language models.\n- Direct Preference Optimization.\n- New parameterization of the reward model in RLHF.\nKey method: DPO",
+    "- Large-scale unsupervised language models.\n- Direct Preference Optimization.\n- New parameterization of the reward model.\nKey method: DPO"
+   ],
+   "new_sampled_topk": [
+    "- Large-scale unsupervised language models.\n- Direct Preference Optimization.\n- DPO.\nKey method: Direct Preference Optimization",
+    "- Large-scale unsupervised language models.\n- Direct Preference Optimization.\n- Direct Preference Optimization.\nKey method: DPO",
+    "- Large-scale unsupervised language models.\n- Direct Preference Optimization.\n- DPO.\nKey method: Direct Preference Optimization",
+    "- Large-scale unsupervised language models.\n- Direct Preference Optimization.\n- Direct Preference Optimization.\nKey method: DPO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.554619312286377,
+   "rm_sft": 1.742332935333252
+  },
+  {
+   "key": "shao2024deepseekmath",
+   "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+   "sft": "- DeepSeekMath is a model that scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\nKey method: GRPO",
+   "new": "- Mathematical reasoning.\n- DeepSeekMath 7B.\n- GRPO.\nKey method: GRPO",
+   "new_sampled": [
+    "- Mathematical reasoning.\n- DeepSeekMath 7B.\n- GRPO.\nKey method: GRPO",
+    "- Mathematical reasoning.\n- DeepSeekMath 7B.\n- GRPO.\nKey method: GRPO",
+    "- Mathematical reasoning.\n- DeepSeekMath 7B.\n- GRPO.\nKey method: GRPO",
+    "- Mathematical reasoning.\n- DeepSeekMath 7B.\n- GRPO.\nKey method: GRPO"
+   ],
+   "new_sampled_topk": [
+    "- Mathematical reasoning.\n- DeepSeekMath 7B.\n- GRPO.\nKey method: GRPO",
+    "- Mathematical reasoning.\n- DeepSeekMath 7B.\n- GRPO.\nKey method: GRPO",
+    "- Mathematical reasoning.\n- DeepSeekMath 7B.\n- GRPO.\nKey method: GRPO",
+    "- Mathematical reasoning.\n- DeepSeekMath 7B.\n- GRPO.\nKey method: GRPO"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.2320303916931152,
+   "rm_sft": -1.2298986911773682
+  },
+  {
+   "key": "schulman2017proximal",
+   "title": "Proximal Policy Optimization Algorithms",
+   "sft": "- Reinforcement learning usually updates the policy per data point, which is slow.\n- This paper proposes a new objective function that allows many mini-batches.\n- The resulting methods, PPO, are easier to implement than standard policy gradient methods.\nKey method: proximal policy optimization",
+   "new": "- Reinforcement learning.\n- proximal policy optimization.\n- proximal policy optimization.\nKey method: PPO",
+   "new_sampled": [
+    "- Reinforcement learning.\n-proximal policy optimization.\n- proximal policy optimization.\nKey method: PPO",
+    "- Reinforcement learning.\n-proximal policy optimization.\n-PPO.\nKey method: proximal policy optimization",
+    "- Reinforcement learning.\n- Proximal policy optimization.\n- PPO.\nKey method: proximal policy optimization",
+    "- Reinforcement learning.\n- Proximal policy optimization.\n- proximal policy optimization.\nKey method: PPO"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning.\n- proximal policy optimization.\n- PPO.\nKey method: proximal policy optimization",
+    "- Reinforcement learning.\n- proximal policy optimization.\n- proximal policy optimization.\nKey method: PPO",
+    "- Reinforcement learning.\n-proximal policy optimization.\n- proximal policy optimization.\nKey method: PPO",
+    "- Reinforcement learning.\n- Proximal policy optimization.\n- PPO.\nKey method: proximal policy optimization"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.0645452737808228,
+   "rm_sft": 4.0212602615356445
+  },
+  {
+   "key": "christiano2017deep",
+   "title": "Deep reinforcement learning from human preferences",
+   "sft": "- Reinforcement learning needs human feedback, which is hard to collect.\n- This paper proposes a human-labeled way to score a robot's trajectory.\n- It works with Atari games and robot locomotion, and trains complex behaviors.\nKey method: human-labeled",
+   "new": "- Reinforcement learning.\n- Non-expert human preferences.\n- 3 human interactions.\nKey method: 3 human interactions",
+   "new_sampled": [
+    "- Reinforcement learning.\n- Non-expert human preferences.\n- 32 trajectories.\nKey method: 3",
+    "- Reinforcement learning.\n- Non-experts between pairs of trajectory segments.\n- Explore goals defined in terms of human preferences.\nKey method: 6",
+    "- Reinforcement learning.\n- Non-expert human preferences.\n- 36 agent interactions.\nKey method: 36 agent interactions",
+    "- Reinforcement learning.\n- Non-expert human preferences.\n- Explorations of goals defined in terms of (non-expert) human preferences.\nKey method: 6"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning.\n- Non-expert human preferences.\n- Explorations of goals defined in terms of pairs of trajectory segments.\nKey method: 3.",
+    "- Reinforcement learning.\n- Non-expert human preferences.\n- 3 agent interactions with less than 1 percent of agent interactions.\nKey method: 3.",
+    "- Reinforcement learning.\n- Non-expert human preferences.\n- Three agent interactions with the environment.\nKey method: three agent interactions",
+    "- Reinforcement learning.\n- Non-experts between pairs of trajectory segments.\n- Explore goals defined in terms of human preferences.\nKey method: 47"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 0.19314686954021454,
+   "rm_sft": -0.612561821937561
+  },
+  {
+   "key": "stiennon2020learning",
+   "title": "Learning to summarize from human feedback",
+   "sft": "- Language models are now trained and tested on data and metrics that are hard to collect.\n- Researchers can train a model to predict the human-preferred summary, then use it as a reward.\n- A model learns to predict which of the predicted summaries is better, then fine-tunes a summarizer.\nKey method: human-preferred summary",
+   "new": "- Language models.\n- Model to predict human-preferred summary.\n- Fine-tunes on reinforcement learning.\nKey method: fine-tunes on reinforcement learning",
+   "new_sampled": [
+    "- Language models.\n- Model to predict human-preferred summary.\n- Fine-tunes a summarization policy with reinforcement learning.\nKey method: fine-tunes a summarization policy",
+    "- Language models.\n- Model to predict human-preferred summary.\n- Fine-tunes on reinforcement learning.\nKey method: fine-tunes on reinforcement learning",
+    "- Language models.\n- Model to predict human-preferred summary.\n- Fine-tunes a summarization policy with reinforcement learning.\nKey method: fine-tunes a summarization policy",
+    "- Language models.\n- Reinforcement learning.\n- Fine-tuning on human-preferred summaries.\nKey method: fine-tunes a summarization policy with reinforcement learning"
+   ],
+   "new_sampled_topk": [
+    "- Language models.\n- Model to predict human-preferred summary.\n- Fine-tunes on reinforcement learning.\nKey method: fine-tunes on reinforcement learning",
+    "- Language models.\n- Model to predict human-preferred summary.\n- Fine-tunes on reinforcement learning.\nKey method: fine-tunes a summarization policy",
+    "- Language models.\n- Model for predicting human-preferred summary.\n- Fine-tunes summarization policy with reinforcement learning.\nKey method: fine-tunes a summarization policy",
+    "- Language models.\n- Model to predict human-preferred summary.\n- Fine-tunes a summarization policy.\nKey method: reinforcement learning"
+   ],
+   "judge": [
+    "A",
+    "B"
+   ],
+   "rm_new": 2.7303626537323,
+   "rm_sft": 1.7601292133331299
+  },
+  {
+   "key": "bai2022constitutional",
+   "title": "Constitutional AI: Harmlessness from AI Feedback",
+   "sft": "- AI systems are now used to judge other AI, not only humans.\n- The human judge only sees the final answer, not the reasoning.\n- The AI learns from its own critiques, improving a model until it scores the best.\nKey method: RL from AI Feedback",
+   "new": "- AI systems.\n- Harmless AI assistant.\n- Reinforcement learning from AI Feedback.\nKey method: RLAIF",
+   "new_sampled": [
+    "- AI systems.\n- Harmless AI assistant.\n- RL from AI Feedback.\nKey method: Constitutional AI",
+    "- AI systems.\n- Harmless AI assistant.\n- Reinforcement learning from AI Feedback.\nKey method: RLAIF",
+    "- AI systems.\n- Harmless AI assistant.\n- RL from AI Feedback.\nKey method: Constitutional AI",
+    "- AI systems.\n- Harmless AI assistant.\n- Preference model from AI preferences.\nKey method: RLAIF"
+   ],
+   "new_sampled_topk": [
+    "- AI systems.\n- Harmless AI assistant.\n- RL from AI Feedback.\nKey method: Constitutional AI",
+    "- AI systems.\n- Constitutional AI.\n- RL from AI Feedback.\nKey method: RLAIF",
+    "- AI systems.\n- Harmless AI assistant.\n- Reinforcement learning from AI Feedback.\nKey method: RLAIF",
+    "- AI systems.\n- Harmless AI assistant.\n- Reinforcement learning from AI Feedback.\nKey method: RLAIF"
+   ],
+   "judge": [
+    "A",
+    "B"
+   ],
+   "rm_new": 1.188750147819519,
+   "rm_sft": 2.2528698444366455
+  },
+  {
+   "key": "ahmadian2024back",
+   "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+   "sft": "- AI alignment is often treated as a bonus in reward signals, not a core part of training.\n- Existing methods (PPO) are computationally heavy; this paper proposes simpler variants.\n- The simpler methods beat both PPO and RAFT, and are easier to implement.\nKey method: REINFORCE",
+   "new": "- Reinforcement Learning from Human Feedback.\n- Proximal Policy Optimization.\n- REINFORCE-style optimization variants.\nKey method: REINFORCE",
+   "new_sampled": [
+    "- Reinforcement Learning from Human Feedback.\n- PPO.\n- REINFORCE-style optimization variants.\nKey method: REINFORCE",
+    "- Reinforcement Learning from Human Feedback.\n- Proximal Policy Optimization.\n- REINFORCE-style optimization variants.\nKey method: REINFORCE",
+    "- Reinforcement Learning from Human Feedback.\n- Proximal Policy Optimization.\n- REINFORCE-style optimization variants.\nKey method: REINFORCE",
+    "- Reinforcement Learning from Human Feedback.\n- Posximal Policy Optimization.\n- Less computationally expensive method.\nKey method: REINFORCE-style optimization variants"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement Learning from Human Feedback.\n- Proximal Policy Optimization.\n- REINFORCE-style optimization variants.\nKey method: REINFORCE",
+    "- Reinforcement Learning from Human Feedback.\n- Proximal Policy Optimization.\n- REINFORCE-style optimization variants.\nKey method: REINFORCE",
+    "- Reinforcement Learning from Human Feedback.\n- PPO.\n- REINFORCE-style optimization.\nKey method: REINFORCE",
+    "- Reinforcement Learning from Human Feedback.\n- proximal Policy Optimization.\n- REINFORCE-style optimization variants.\nKey method: REINFORCE"
+   ],
+   "judge": [
+    "B",
+    "A"
+   ],
+   "rm_new": 1.0345191955566406,
+   "rm_sft": 1.870469331741333
+  },
+  {
+   "key": "guha2025openthoughts",
+   "title": "OpenThoughts: Data Recipes for Reasoning Models",
+   "sft": "- Reasoning models have improved fast, but many still use proprietary datasets.\n- OpenThoughts is a project to build open, public reasoning datasets.\n- It starts from 1,000 controlled experiments, then scales to 1.2M examples.\nKey method: OpenThoughts",
+   "new": "- Reasoning models.\n- OpenThoughts2-1M.\n- OpenThinker2-32B.\nKey method: OpenThoughts3",
+   "new_sampled": [
+    "- Reasoning models.\n- OpenThoughts2-1M dataset.\n- OpenThinker2-32B.\nKey method: OpenThoughts3",
+    "- Reasoning models.\n- OpenThoughts2-1M.\n- OpenThinker2-32B.\nKey method: OpenThoughts3",
+    "- Reasoning models.\n- OpenThoughts2-1M.\n- OpenThinker2-32B.\nKey method: OpenThoughts3",
+    "- Reasoning models.\n- OpenThoughts2-1M.\n- OpenThinker2-32B.\nKey method: OpenThoughts3"
+   ],
+   "new_sampled_topk": [
+    "- Reasoning models.\n- OpenThoughts2-1M.\n- OpenThinker2-32B.\nKey method: OpenThoughts3",
+    "- Reasoning models.\n- OpenThoughts2-1M dataset.\n- OpenThinker2-32B.\nKey method: OpenThoughts3",
+    "- Reasoning models.\n- OpenThoughts2-1M dataset.\n- OpenThinker2-32B.\nKey method: OpenThoughts3",
+    "- Reasoning models.\n- OpenThoughts2-1M.\n- OpenThinker2-32B.\nKey method: OpenThoughts3"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.4984685182571411,
+   "rm_sft": 3.8947551250457764
+  },
+  {
+   "key": "yuan2025s",
+   "title": "What's Behind PPO's Collapse in Long-CoT? Value Optimization Holds the Secret",
+   "sft": "- LLMs usually reason only a few steps ahead.\n- This paper fixes two problems: initialization bias and reward signal decay.\n- It proposes VC-PPO, where the model learns to predict future rewards, not just current ones.\nKey method: VC-PPO",
+   "new": "- Reinforcement learning.\n- Value-Calibrated PPO.\n- VC-PPO.\nKey method: VC-PPO",
+   "new_sampled": [
+    "- Reinforcement learning.\n- Value-Calibrated PPO.\n- VC-PPO.\nKey method: VC-PPO",
+    "- Reinforcement learning.\n- Value-Calibrated PPO.\n- VC-PPO.\nKey method: VC-PPO",
+    "- Reinforcement learning.\n- Value-Calibrated PPO.\n- VC-PPO.\nKey method: VC-PPO",
+    "- Reinforcement learning.\n- Value-Calibrated PPO.\n- VC-PPO.\nKey method: VC-PPO"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning.\n- Value-Calibrated PPO.\n- VC-PPO.\nKey method: VC-PPO",
+    "- Reinforcement learning.\n- Value-Calibrated PPO.\n- VC-PPO.\nKey method: VC-PPO",
+    "- Reinforcement learning.\n- Value-Calibrated PPO.\n- VC-PPO.\nKey method: VC-PPO",
+    "- Reinforcement learning.\n- Value-Calibrated PPO.\n- VC-PPO.\nKey method: VC-PPO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.0738954544067383,
+   "rm_sft": 1.34397292137146
+  },
+  {
+   "key": "wang2023openchat",
+   "title": "OpenChat: Advancing Open-source Language Models with Mixed-Quality Data",
+   "sft": "- OpenChat is a framework for fine-tuning open language models with mixed-quality data.\n- It treats different data sources as separate reward labels, so the model learns to reward the best of them.\n- The optimal policy can be solved in one step, using only supervised training, without human labels.\nKey method: C-RLFT",
+   "new": "- OpenChat.\n- C-RLFT.\n- OpenChat.\nKey method: C-RLFT",
+   "new_sampled": [
+    "- OpenChat.\n- C-RLFT.\n- OpenChat.\nKey method: C-RLFT",
+    "- OpenChat.\n- C-RLFT.\n- OpenChat.\nKey method: C-RLFT",
+    "- OpenChat.\n- C-RLFT.\n- OpenChat.\nKey method: C-RLFT",
+    "- OpenChat.\n- C-RLFT.\n- OpenChat.\nKey method: C-RLFT"
+   ],
+   "new_sampled_topk": [
+    "- OpenChat.\n- C-RLFT.\n- OpenChat.\nKey method: C-RLFT",
+    "- OpenChat.\n- C-RLFT.\n- OpenChat.\nKey method: C-RLFT",
+    "- OpenChat.\n- C-RLFT.\n- OpenChat.\nKey method: C-RLFT",
+    "- OpenChat.\n- C-RLFT.\n- OpenChat.\nKey method: C-RLFT"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.3688924312591553,
+   "rm_sft": 4.1273369789123535
+  },
+  {
+   "key": "sharma2024critical",
+   "title": "A Critical Evaluation of AI Feedback for Aligning Large Language Models",
+   "sft": "- Reinforcement learning with AI feedback is a common way to improve language models.\n- It first gets tuned on many example answers, then learns to predict which answers the model is likely to give.\n- The model then predicts which of the predicted answers the model is likely to give.\nKey method: RLAIF",
+   "new": "- Reinforcement learning with AI feedback.\n- Fine-tunes the model with critic.\n- Question whether the complexity of this RL step.\nKey method: RLAIF",
+   "new_sampled": [
+    "- Reinforcement learning with AI feedback.\n- Fine-tunes the model with critics.\n- Question whether the complexity of this RL step.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback.\n- Fine-tunes the model with feedback from critic.\n- Question whether the complexity of this RL step.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback.\n- Fine-tunes the model with feedback from critic model.\n- Question whether the complexity of this RL step.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback.\n- Fine-tunes the model with critic.\n- Question whether the complexity of this RL step.\nKey method: RLAIF"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning with AI feedback.\n- Fine-tunes the model with critic.\n- Question whether the complexity of this RL step.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback.\n- Fine-tunes the model with critic.\n- Weak teacher model for SFT.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback.\n- Fine-tunes the model with critic.\n- Question whether the complexity of this RL step.\nKey method: RLAIF",
+    "- Reinforcement learning with AI feedback.\n- Fine-tunes the model with critic model.\n- Question whether the complexity of this RL step.\nKey method: RLAIF"
+   ],
+   "judge": [
+    "A",
+    "B"
+   ],
+   "rm_new": 2.8614444732666016,
+   "rm_sft": -1.5960588455200195
+  },
+  {
+   "key": "kimiteam2026kimik3",
+   "title": "Kimi K3: Open Frontier Intelligence",
+   "sft": "- Kimi K3 is a big language model that answers and writes code.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It runs up to several hundred hours, with persistent state, and works across coding, reasoning, and vision.\nKey method: Kimi K3",
+   "new": "- Kimi K3.\n- Stable LatentMoE.\n- Kimi K3.\nKey method: Kimi K3",
+   "new_sampled": [
+    "- Kimi K3.\n- Attention Residuals.\n- Stable LatentMoE.\nKey method: Kimi K3",
+    "- Kimi K3.\n- Stable LatentMoE.\n- Refined training and data recipes.\nKey method: Kimi K3",
+    "- Kimi K3.\n- Stable LatentMoE.\n- Kimi K3.\nKey method: Kimi K3",
+    "- Kimi K3.\n- Stable LatentMoE.\n- Kimi K3.\nKey method: Kimi K3"
+   ],
+   "new_sampled_topk": [
+    "- Kimi K3.\n- Stable LatentMoE.\n- Kimi K3.\nKey method: Kimi K3",
+    "- Kimi K3.\n- 2.8T parameter Mixture-of-Experts model.\n- 1-million-token context window.\nKey method: Kimi K3",
+    "- Kimi K3.\n- Stable LatentMoE.\n- Kimi K3.\nKey method: Kimi K3",
+    "- Kimi K3.\n- Stable LatentMoE.\n- Kimi K3.\nKey method: Kimi K3"
+   ],
+   "judge": [
+    "B",
+    "A"
+   ],
+   "rm_new": 1.7575730085372925,
+   "rm_sft": 0.9228967428207397
+  },
+  {
+   "key": "agarwal2024policy",
+   "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+   "sft": "- Knowledge distillation is a common way to make large language models more efficient.\n- Here, the student learns from its own generated outputs, not only the teacher's fixed outputs.\n- It works with RLHF, so it's useful for tasks like summarization and arithmetic reasoning.\nKey method: Generalized Knowledge Distillation",
+   "new": "- Knowledge distillation.\n- Generalized Knowledge Distillation.\n- GKD.\nKey method: GKD",
+   "new_sampled": [
+    "- Knowledge distillation.\n- Generalized Knowledge Distillation.\n- RL fine-tuning.\nKey method: GKD",
+    "- Knowledge distillation.\n- Generalized Knowledge Distillation.\n- GKD.\nKey method: GKD",
+    "- Knowledge distillation.\n- Generalized Knowledge Distillation.\n- GKD.\nKey method: GKD",
+    "- Knowledge distillation.\n- Generalized Knowledge Distillation.\n- GKD.\nKey method: GKD"
+   ],
+   "new_sampled_topk": [
+    "- Knowledge distillation.\n- Generalized Knowledge Distillation.\n- GKD.\nKey method: GKD",
+    "- Knowledge distillation.\n- Generalized Knowledge Distillation.\n- GKD.\nKey method: GKD",
+    "- Knowledge distillation.\n- Generalized Knowledge Distillation.\n- GKD.\nKey method: GKD",
+    "- Knowledge distillation.\n- Generalized Knowledge Distillation.\n- GKD.\nKey method: GKD"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.015810489654541,
+   "rm_sft": 3.977977752685547
+  },
+  {
+   "key": "llm3602025k2think",
+   "title": "K2-Think: A Parameter-Efficient Reasoning System",
+   "sft": "- K2-Think is a reasoning system that scores topically on public math, coding, and science benchmarks.\n- It works best when combined with a larger model, so smaller models can match or exceed it.\n- It uses a more efficient 32B parameter model, making reasoning systems more accessible.\nKey method: K2-Think",
+   "new": "- K2-Think.\n- Reinforcement Learning with Verifiable Rewards.\n- Agentic planning prior to reasoning.\nSpeculative Decoding.\nInference-optimized Hardware.\nKey method: K2-Think",
+   "new_sampled": [
+    "- K2-Think.\n- Reinforcement Learning with Verifiable Rewards.\n- Agentic planning prior to reasoning.\nSpeculative Decoding.\nInference-optimized Hardware.\nKey method: K2-Think",
+    "- K2-Think.\n- Reinforcement Learning with Verifiable Rewards.\n- Agentic planning prior to reasoning.\nSpeculative Decoding.\nInference-optimized Hardware.\nKey method: K2-Think",
+    "- K2-Think.\n- Reinforcement Learning with Verifiable Rewards.\n- Agentic planning prior to reasoning.\nSpeculative Decoding.\nInference-optimized Hardware.\nKey method: K2-Think",
+    "- K2-Think.\n- Reinforcement Learning with Verifiable Rewards.\n- Agentic planning prior to reasoning.\nSpeculative Decoding.\nInference-optimized Hardware.\nKey method: K2-Think"
+   ],
+   "new_sampled_topk": [
+    "- K2-Think.\n- Reinforcement Learning with Verifiable Rewards.\n- Agentic planning prior to reasoning.\nSpeculative Decoding.\nInference-optimized Hardware.\nKey method: K2-Think",
+    "- K2-Think.\n- Reinforcement Learning with Verifiable Rewards.\n- Agentic planning prior to reasoning.\nSpeculative Decoding.\nInference-optimized Hardware.\nKey method: K2-Think",
+    "- K2-Think.\n- Reinforcement Learning with Verifiable Rewards.\n- Agentic planning prior to reasoning.\nSpeculative Decoding.\nInference-optimized Hardware.\nKey method: K2-Think",
+    "- K2-Think.\n- Reinforcement Learning with Verifiable Rewards.\n- Agentic planning prior to reasoning.\nSpeculative Decoding.\nInference-optimized Hardware.\nKey method: K2-Think"
+   ],
+   "judge": [
+    "B",
+    "A"
+   ],
+   "rm_new": 2.638035774230957,
+   "rm_sft": 2.2970452308654785
+  },
+  {
+   "key": "huang2025math",
+   "title": "MATH-Perturb: Benchmarking LLMs' Math Reasoning Abilities against Hard Perturbations",
+   "sft": "- Models score on math problems because they memorize the question format.\n- Researchers want to test whether true reasoning, not memorization, drives the score.\n- They build MATH-P-Hard and MATH-P-Simple to test whether simple tweaks affect performance.\nKey method: MATH-P-Hard",
+   "new": "- Large language models.\n- MATH-P-Simple.\n- MATH-P-Hard.\nKey method: MATH-P-Hard",
+   "new_sampled": [
+    "- Large language models.\n- MATH-P-Simple.\n- MATH-P-Hard.\nKey method: MATH-P-Hard",
+    "- Large language models.\n- MATH-P-Simple.\n- MATH-P-Hard.\nKey method: MATH-P-Hard",
+    "- Large language models.\n- MATH-P-Simple and MATH-P-Hard.\n- 279 perturbed math problems.\nKey method: MATH-P-Hard",
+    "- Large language models.\n- MATH-P-Simple.\n- MATH-P-Hard.\nKey method: MATH-P-Hard"
+   ],
+   "new_sampled_topk": [
+    "- Large language models.\n- MATH-P-Simple.\n- MATH-P-Hard.\nKey method: MATH-P-Hard",
+    "- Large language models.\n- MATH-P-Simple and MATH-P-Hard.\n- 279 perturbed math problems.\nKey method: MATH-P-Hard",
+    "- Large language models.\n- MATH-P-Simple.\n- MATH-P-Hard.\nKey method: MATH-P-Hard",
+    "- Large language models.\n- MATH-P-Hard.\n- MATH-P-Simple.\nKey method: MATH-P-Hard"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.448026418685913,
+   "rm_sft": 2.079133987426758
+  },
+  {
+   "key": "gilbert2022choices",
+   "title": "Choices, Risks, and Reward Reports: Charting Public Policy for Reinforcement Learning Systems",
+   "sft": "- Reinforcement learning is often seen as a way to build AI that never existed.\n- Researchers design systems with no documented precedent, so they're hard to review.\n- Policymakers need new rules to ensure these RL systems don't cause harm.\nKey method: Reward Reports",
+   "new": "- Reinforcement learning.\n- Scoping the horizon.\n- Pruning information.\n- Training multiple agents.\nKey method: Scoping the horizon",
+   "new_sampled": [
+    "- Reinforcement learning.\n- Scoping the horizon.\n- Pruning information.\n- Training multiple agents.\nKey method: Model Cards",
+    "- Reinforcement learning.\n- Scoping the horizon.\n- Pruning information.\n- Training multiple agents.\nKey method: Whitepaper",
+    "- Reinforcement learning.\n- Scoping the horizon.\n- Pruning information.\nTraining multiple agents.\nRules:\n- End with one line.\n- Use at most 60 words in total.\nOutput nothing.",
+    "- Reinforcement learning.\n- Scoping the horizon.\n- Pruning information.\n- Training multiple agents.\nKey method: model cards"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning.\n- Scoping the horizon.\n- Pruning information.\n- Training multiple agents.\nKey method: Scoping the horizon",
+    "- Reinforcement learning.\n- Scoping the horizon.\n- Pruning information.\n- Training multiple agents.\nKey method: Scoping the horizon",
+    "- Reinforcement learning.\n- Scoping the horizon.\n- Pruning information.\n- Training multiple agents.\nKey method: model cards",
+    "- Reinforcement learning.\n- Scoping the horizon.\n- Pruning information.\n- Training multiple agents.\nKey method: scoping the horizon"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.637556552886963,
+   "rm_sft": 2.833874464035034
+  },
+  {
+   "key": "mirhoseini2020chip",
+   "title": "Chip Placement with Deep Reinforcement Learning",
+   "sft": "- This paper builds a learning method for placing chips on a board.\n- It learns from past placements, improving the next one.\n- It predicts placement quality, then trains an agent to place nodes onto a canvas.\nKey method: Reinforcement Learning",
+   "new": "- Reinforcement Learning.\n- Ground representation learning in supervised task.\n- Neural architecture for predicting placement quality.\nKey method: Reinforcement Learning",
+   "new_sampled": [
+    "- Reinforcement Learning.\n- Ground representation learning in supervised task.\n- Neural architecture for predicting placement quality.\nKey method: Reinforcement Learning",
+    "- Reinforcement Learning.\n- Ground representation learning in supervised task.\n- Neural architecture for predicting placement quality.\nKey method: Reinforcement Learning",
+    "- Reinforcement Learning.\n- Ground representation learning in supervised task.\n- Neural architecture for predicting placement quality.\nKey method: Reinforcement Learning",
+    "- Reinforcement Learning.\n- Ground representation learning in supervised task.\n- Neural architecture for predicting placement quality.\nKey method: Reinforcement Learning"
+   ],
+   "new_sampled_topk": [
+    "- Learning-based.\n- Reinforcement Learning.\n- Neural architecture for predicting placement quality.\nKey method: Reinforcement Learning",
+    "- Learning-based.\n- Reinforcement Learning.\n- Ground representation learning in supervised task.\nKey method: Reinforcement Learning",
+    "- Learning-based approach.\n- Reinforcement Learning.\n- Neural architecture for prediction.\nKey method: Reinforcement Learning",
+    "- Reinforcement Learning.\n- Ground representation learning in supervised task.\n- Neural architecture for predicting placement quality.\nKey method: Reinforcement Learning"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 4.519021034240723,
+   "rm_sft": 3.98707914352417
+  },
+  {
+   "key": "suzgun2022challenging",
+   "title": "Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them",
+   "sft": "- BIG-Bench is a big test of language models across many tasks.\n- Prior work mostly used few-shot prompting, which underestimates best performance.\n- This paper tests whether CoT can help, and finds that CoT helps on several BBH tasks.\nKey method: CoT",
+   "new": "- BIG-Bench.\n- BBH.\n- PaLM.\nKey method: CoT prompting",
+   "new_sampled": [
+    "- BIG-Bench.\n- BBH.\n- PaLM and Codex.\nKey method: BBH",
+    "- BIG-Bench.\n- BBH.\n- CoT prompting.\nKey method: BBH",
+    "- BIG-Bench.\n- BBH.\n- PaLM and Codex.\nKey method: BBH",
+    "- BIG-Bench.\n- BBH.\n- PaLM.\nKey method: CoT prompting"
+   ],
+   "new_sampled_topk": [
+    "- BIG-Bench.\n- BBH.\n- PaLM and Codex.\nKey method: CoT prompting",
+    "- BIG-Bench.\n- BBH.\n- PaLM and Codex.\nKey method: BBH",
+    "- BIG-Bench.\n- BBH.\n- PaLM and Codex.\nKey method: BBH",
+    "- BIG-Bench.\n- BBH.\n- PaLM.\nKey method: CoT prompting"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.2091578245162964,
+   "rm_sft": 3.7840168476104736
+  },
+  {
+   "key": "zeng2025glm45",
+   "title": "GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models",
+   "sft": "- GLM-4.5 is an open reasoning model that answers questions faster.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It scores strongly on math, coding, and science tests, and ranks top among many models.\nKey method: GLM-4.5",
+   "new": "- GLM-4.5.\n- GLM-4.5-Air.\n- Hybrid reasoning method.\nKey method: GLM-4.5",
+   "new_sampled": [
+    "- GLM-4.5.\n- GLM-4.5-Air.\n- Hybrid reasoning method.\nKey method: GLM-4.5",
+    "- GLM-4.5.\n- GLM-4.5-Air.\n- Hybrid reasoning method.\nKey method: GLM-4.5",
+    "- GLM-4.5.\n- GLM-4.5-Air.\n- Hybrid reasoning method.\nKey method: GLM-4.5",
+    "- GLM-4.5.\n- GLM-4.5-Air.\n- Hybrid reasoning method.\nKey method: GLM-4.5"
+   ],
+   "new_sampled_topk": [
+    "- GLM-4.5.\n- GLM-4.5-Air.\n- Hybrid reasoning method.\nKey method: GLM-4.5",
+    "- GLM-4.5.\n- GLM-4.5-Air.\n- Hybrid reasoning method.\nKey method: GLM-4.5",
+    "- GLM-4.5.\n- Hybrid reasoning method.\n- Multi-stage training.\nKey method: GLM-4.5",
+    "- GLM-4.5.\n- Hybrid reasoning method.\n- Multi-stage training on 23T tokens.\nKey method: GLM-4.5"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.344935178756714,
+   "rm_sft": 0.2046634405851364
+  },
+  {
+   "key": "li2024vlrewardbench",
+   "title": "VL-RewardBench: A Challenging Benchmark for Vision-Language Generative Reward Models",
+   "sft": "- Vision-language models score answers, not judgments.\n- Current tests mostly use human-labeled answers, which are biased and inconsistent.\n- VL-RewardBench tests whether models judge other models' answers, not their own answers.\nKey method: VL-RewardBench",
+   "new": "- Vision-language generative reward models.\n- VL-RewardBench.\n- Training VL-GenRMs.\nKey method: VL-RewardBench",
+   "new_sampled": [
+    "- Vision-language generative reward models.\n- VL-RewardBench.\n- 1,250 high-quality examples.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models.\n- VL-RewardBench.\n- VL-RewardBench.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models.\n- VL-RewardBench.\n- Training VL-GenRMs to learn to judge.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models.\n- VL-RewardBench.\n- Three critical insights.\nKey method: VL-RewardBench"
+   ],
+   "new_sampled_topk": [
+    "- Vision-language generative reward models.\n- VL-RewardBench.\n- 1,250 high-quality examples.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models.\n- VL-RewardBench.\n- Training VL-GenRMs to learn to judge substantially.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models.\n- VL-RewardBench.\n- Three critical insights.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models.\n- VL-RewardBench.\n- Training VL-GenRMs to learn to judge.\nKey method: VL-RewardBench"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 1.4655776023864746,
+   "rm_sft": -0.35388264060020447
+  },
+  {
+   "key": "hu2025openreasonerzero",
+   "title": "Open-Reasoner-Zero: An Open Source Approach to Scaling Up Reinforcement Learning on the Base Model",
+   "sft": "- Open-Reasoner-Zero is a research paper that trains large language models on math, science, and history.\n- It uses a simpler training design, with no KL regularization, to reduce training steps.\n- Its tuned critic model helps detect and reward repetitive answers, improving training stability.\nKey method: Reasoner-Zero",
+   "new": "- Open-Reasoner-Zero.\n- Vanilla PPO with GAE.\n- Minimalist approach.\nKey method: Reasoner-Zero",
+   "new_sampled": [
+    "- Open-Reasoner-Zero.\n- Vanilla PPO with GAE.\n- Minimalist approach, vanilla PPO with GAE.\nKey method: Reasoner-Zero",
+    "- Open-Reasoner-Zero.\n- Vanilla PPO with GAE.\n- Minimalist approach.\nKey method: Reasoner-Zero",
+    "- Open-Reasoner-Zero.\n- Vanilla PPO with GAE.\n- Minimalist approach.\nKey method: Reasoner-Zero training",
+    "- Open-Reasoner-Zero.\n- Vanilla PPO with GAE.\n- Minimalist approach.\nKey method: Reasoner-Zero training"
+   ],
+   "new_sampled_topk": [
+    "- Open-Reasoner-Zero.\n- Vanilla PPO with GAE.\n- Minimality approach.\nKey method: Reasoner-Zero training",
+    "- Open-Reasoner-Zero.\n- Vanilla PPO with GAE.\n- Minimalist approach.\nKey method: Reasoner-Zero training",
+    "- Open-Reasoner-Zero.\n- Vanilla PPO with GAE.\n- Minimalist approach.\nKey method: Reasoner-Zero",
+    "- Open-Reasoner-Zero.\n- Vanilla PPO with GAE.\n- Minimalist approach.\nKey method: Reasoner-Zero training"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 1.9380016326904297,
+   "rm_sft": 1.5689219236373901
+  },
+  {
+   "key": "yu2025dapo",
+   "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+   "sft": "- LLMs are now trained on RL, so researchers can see the results.\n- Older methods hide details, so community researchers struggle to reproduce.\n- This paper releases the full code, so anyone can reproduce the RL training.\nKey method: DAPO",
+   "new": "- Inference scaling.\n- Decoupled Clip and Dynamic sAmpling Policy Optimization.\n- DAPO.\nKey method: DAPO",
+   "new_sampled": [
+    "- Inference scaling.\n- Decoupled Clip and Dynamic sAmpling Policy Optimization.\n- DAPO.\nKey method: DAPO",
+    "- Inference scaling.\n- Decoupled Clip and Dynamic sAmpling Policy.\n- DAPO.\nKey method: DAPO",
+    "- Inference scaling.\n- Decoupled Clip and Dynamic sAmspling Policy Optimization.\n- DAPO.\nKey method: DAPO",
+    "- Inference scaling.\n- Decoupled Clip.\n- Dynamic sAmsampling.\nKey method: DAPO"
+   ],
+   "new_sampled_topk": [
+    "- Inference scaling.\n- Decoupled Clip.\n- Dynamic sAmpling Policy Optimization.\nKey method: DAPO",
+    "- Inference scaling.\n- Decoupled Clip and Dynamic sAmpling Policy Optimization.\n- DAPO.\nKey method: DAPO",
+    "- Inference scaling.\n- Decoupled Clip and Dynamic sAmpling Policy.\n- DAPO.\nKey method: DAPO",
+    "- Inference scaling.\n- Decoupled Clip and Dynamic sAmppling Policy.\n- DAPO.\nKey method: DAPO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.425172805786133,
+   "rm_sft": 2.451441526412964
+  },
+  {
+   "key": "ethayarajh2024kto",
+   "title": "KTO: Model Alignment as Prospect Theoretic Optimization",
+   "sft": "- LLMs are often tuned to predict which outputs are better.\n- Past work used human labels, which are hard to collect, so human-labeled models.\n- Here, the model learns from a binary signal of whether an output is desirable.\nKey method: KTO",
+   "new": "- Kahneman & Tversky's prospect theory.\n- HALOs.\n- KTO.\nKey method: KTO",
+   "new_sampled": [
+    "- Kahneman & Tversky's prospect theory.\n- HALOs.\n- KTO.\nKey method: KTO",
+    "- Kahneman & Tversky's prospect theory.\n- HALO.\n- KTO.\nKey method: KTO",
+    "- Kahneman & Tversky.\n- HALOs.\n- KTO.\nKey method: KTO",
+    "- Kahneman & Tversky.\n- HALOs.\n- KTO.\nKey method: KTO"
+   ],
+   "new_sampled_topk": [
+    "- Kahneman & Tversky's prospect theory.\n- HALOs.\n- KTO.\nKey method: KTO",
+    "- Kahneman & Tversky's prospect theory.\n- HALO.\n- KTO.\nKey method: KTO",
+    "- Kahneman & Tversky's prospect theory.\n- HALO.\n- KTO.\nKey method: KTO",
+    "- Kahneman & Tversky's Prospect theory.\n- HALOs.\n- KTO.\nKey method: KTO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.414668321609497,
+   "rm_sft": 0.8074249625205994
+  },
+  {
+   "key": "wu2024meta",
+   "title": "Meta-Rewarding Language Models: Self-Improving Alignment with LLM-as-a-Meta-Judge",
+   "sft": "- LLMs are now judged on their own answers, not only human-written ones.\n- Existing methods mostly improved answers, not judgment, leading to rapid saturation.\n- The new method scores a model's own judgments, then refines them iteratively.\nKey method: Meta-Rewarding",
+   "new": "- Large Language Models.\n- Meta-Rewarding step.\n- Novel Meta-Rewarding step.\nKey method: Meta-Rewarding step",
+   "new_sampled": [
+    "- Large Language Models.\n- Meta-Rewarding step.\n- Unsupervised approach.\nKey method: Meta-Rewarding step",
+    "- Large Language Models.\n- Meta-Rewarding step.\n- Novel Meta-Rewarding step.\nKey method: Meta-Rewarding step",
+    "- Large Language Models.\n- Meta-Rewarding step.\n- Novel Meta-Rewarding step.\nKey method: Meta-Rewarding step",
+    "- Large Language Models.\n- Meta-Rewarding step.\n- Unsupervised approach.\nKey method: Meta-Rewarding step"
+   ],
+   "new_sampled_topk": [
+    "- Large Language Models.\n- Meta-Rewarding step.\n- Unsupervised approach.\nKey method: Meta-Rewarding step",
+    "- Large Language Models.\n- Meta-Rewarding step.\n- Novel Meta-Rewarding step.\nKey method: Meta-Rewarding step",
+    "- Large Language Models.\n- Meta-Rewarding step.\n- Novel Meta-Rewarding step.\nKey method: Meta-Rewarding step",
+    "- Large Language Models.\n- Meta-Rewarding step.\n- Novel Meta-Rewarding step.\nKey method: Meta-Rewarding step"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.4913129806518555,
+   "rm_sft": 3.768989086151123
+  },
+  {
+   "key": "marek2026score",
+   "title": "Score Centering Stabilizes Off-policy Reinforcement Learning",
+   "sft": "- RL is often unstable when training and inference run at different speeds.\n- The authors call this \"training-inference mismatch,\" and its root cause is drift.\n- They propose a correction term that cancels drift, matching or beating pure importance sampling.\nKey method: score centering",
+   "new": "- Reinforcement learning.\n- Score centering.\n- Staleness.\nKey method: score centering",
+   "new_sampled": [
+    "- Reinforcement learning.\n- Score centering.\n- Staleness.\nKey method: score centering",
+    "- Reinforcement learning.\n- Score centering.\n- Staleness.\nKey method: score centering",
+    "- Reinforcement learning.\n- Score centering.\n- Stability of RL.\nKey method: score centering",
+    "- Reinforcement learning.\n- Score centering.\n- Importance sampling.\nKey method: score centering"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning.\n- Score centering correction term.\n- Staleness experiments.\nKey method: score centering",
+    "- Reinforcement learning.\n- Score centering.\n- Staleness.\nKey method: score centering",
+    "- Reinforcement learning.\n- Score centering.\n- Stability of RL under TIM.\nKey method: score centering",
+    "- Reinforcement learning.\n- Score centering.\n- Stability of RL under TIM.\nKey method: score centering"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.1937650442123413,
+   "rm_sft": 4.5263142585754395
+  },
+  {
+   "key": "zhang2018study",
+   "title": "A Study on Overfitting in Deep Reinforcement Learning",
+   "sft": "- Deep RL papers usually test agents on a test set, which can be harder to collect.\n- Overfitting means the agent learns to memorize training data, not generalize.\n- Common fixes like adding randomness don't prevent overfitting, and different methods can.\nKey method: overfitting",
+   "new": "- Deep Reinforcement Learning.\n- Overfitting in various ways.\n- Systematic study of standard RL agents.\nKey method: overfitting",
+   "new_sampled": [
+    "- Deep Reinforcement Learning.\n- Overfitting.\n- Systematic study of standard RL agents.\nKey method: overfitting",
+    "- Reinforcement Learning.\n- Overfitting.\n- Systematic study of standard RL agents.\nKey method: Systematic study",
+    "- Deep Reinforcement Learning.\n- Overfitting.\n- Systematic study of standard RL agents.\nKey method: Systematic study of standard RL agents",
+    "- Deep Reinforcement Learning.\n- Overfitting.\n- Systemic study of standard RL agents.\nKey method: overfitting"
+   ],
+   "new_sampled_topk": [
+    "- Deep Reinforcement Learning.\n- Overfitting.\n- Systematic study of standard RL agents.\nKey method: overfitting",
+    "- Deep Reinforcement Learning.\n- Overfitting in various ways.\n- Systematic study of standard RL agents.\nKey method: overfitting",
+    "- Reinforcement Learning.\n- Overfitting.\n- Systematic study of standard RL agents.\nKey method: Systematic study of standard RL agents",
+    "- Reinforcement Learning.\n- Overfitting.\n- Systemic study of standard RL agents.\nKey method: systematic study"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.9781808853149414,
+   "rm_sft": 1.8653144836425781
+  },
+  {
+   "key": "chen2024mj",
+   "title": "MJ-Bench: Is Your Multimodal Reward Model Really a Good Judge for Text-to-Image Generation?",
+   "sft": "- Text-to-image models are often misjudged, leading to unsafe or poor outputs.\n- MJ-Bench tests whether judges can score and give feedback on image generation.\n- Close-source VLMs usually give more accurate feedback, with human judges matching them closely.\nKey method: MJ-Bench",
+   "new": "- Text-to-image models.\n- MJ-Bench.\n- MJ-Bench.\nKey method: MJ-Bench",
+   "new_sampled": [
+    "- Text-to-image models.\n- MJ-Bench.\n- MJ-Bench.\nKey method: MJ-Bench",
+    "- Text-to-image models.\n- MJ-Bench.\n- MJ-Bench.\nKey method: MJ-Bench",
+    "- Text-to-image models.\n- MJ-Bench.\n- MJ-Bench.\nKey method: MJ-Bench",
+    "- Text-to-image models.\n- MJ-Bench.\n- MJ-Bench.\nKey method: MJ-Bench"
+   ],
+   "new_sampled_topk": [
+    "- Text-to-image models.\n- MJ-Bench.\n- MJ-Bench.\nKey method: MJ-Bench",
+    "- Text-to-image models.\n- MJ-Bench.\n- MJ-Bench.\nKey method: MJ-Bench",
+    "- Text-to-image models.\n- MJ-Bench.\n- MJ-Bench.\nKey method: MJ-Bench",
+    "- Text-to-image models.\n- MJ-Bench.\n- MJ-Bench.\nKey method: MJ-Bench"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 0.7896806001663208,
+   "rm_sft": 2.9345240592956543
+  },
+  {
+   "key": "ruan2025expertlongbench",
+   "title": "ExpertLongBench: Benchmarking Language Models on Expert-Level Long-Form Generation Tasks with Structured Checklists",
+   "sft": "- ExpertLongBench is a benchmark with 11 tasks covering many real applications.\n- It tests whether models answer the right questions, not only correct ones.\n- Its checks are derived from expert rubrics, so the scoring is grounded and reproducible.\nKey method: CLEAR",
+   "new": "- ExpertLongBench.\n- CLEAR.\n- CLEAR.\nKey method: CLEAR",
+   "new_sampled": [
+    "- ExpertLongBench.\n- CLEAR.\n- CLEAR.\nKey method: CLEAR",
+    "- ExpertLongBench.\n- CLEAR.\n- CLEAR.\nKey method: CLEAR",
+    "- ExpertLongBench.\n- CLEAR.\n- CLEAR.\nKey method: CLEAR",
+    "- ExpertLongBench.\n- CLEAR.\n- CLEAR.\nKey method: CLEAR"
+   ],
+   "new_sampled_topk": [
+    "- ExpertLongBench.\n- CLEAR.\n- CLEAR.\nKey method: CLEAR",
+    "- ExpertLongBench.\n- CLEAR.\n- CLEAR.\nKey method: CLEAR",
+    "- ExpertLongBench.\n- CLEAR.\n- CLEAR.\nKey method: CLEAR",
+    "- ExpertLongBench.\n- CLEAR.\n- CLEAR.\nKey method: CLEAR"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.3852503299713135,
+   "rm_sft": 2.786337375640869
+  },
+  {
+   "key": "wei2022chain",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "sft": "- Language models often struggle with complex, multi-step problems.\n- This paper shows that adding a few chain-of-thought prompts helps models reason through them.\n- The added prompts are not required, only a few examples.\nKey method: chain of thought",
+   "new": "- Generating a chain of thought.\n- Chain of thought prompting.\n- Chain of thought prompting.\nKey method: chain of thought prompting",
+   "new_sampled": [
+    "- Generating a chain of thought.\n- Chain of thought prompting.\n- Chain of thought prompting.\nKey method: chain of thought prompting",
+    "- Generating a chain of thought.\n- Chain of thought prompting.\n- Chain of thought prompting.\nKey method: chain of thought prompting",
+    "- Generating a chain of thought.\n- Chain of thought prompting.\n- Chain of thought prompting.\nKey method: chain of thought prompting",
+    "- Generating a chain of thought.\n- Chain of thought prompting.\n- Chain of thought prompting.\nKey method: chain of thought prompting"
+   ],
+   "new_sampled_topk": [
+    "- Generating a chain of thought.\n- Chain of thought prompting.\n- Chain of thought prompting.\nKey method: chain of thought prompting",
+    "- Generating a chain of thought.\n- Chain of thought prompting.\n- Chain of thought prompting.\nKey method: chain of thought prompting",
+    "- Generating a chain of thought.\n- Chain of thought prompting.\n- Chain of thought prompting.\nKey method: chain of thought prompting",
+    "- Generating a chain of thought.\n- Chain of thought prompting.\n- Chain of thought prompting.\nKey method: chain of thought prompting"
+   ],
+   "judge": [
+    "B",
+    "A"
+   ],
+   "rm_new": 2.4758141040802,
+   "rm_sft": 2.384167194366455
+  },
+  {
+   "key": "liu2025openrubrics",
+   "title": "OpenRubrics: Towards Scalable Synthetic Rubric Generation for Reward Modeling and LLM Alignment",
+   "sft": "- Reinforcement learning from human feedback relies on human raters, which is hard to collect.\n- Prior work used simple score checks, which don't capture many aspects of a response.\n- OpenRubrics is a large, diverse collection of judge ratings, used to train rubric models.\nKey method: Contrastive Rubric Generation",
+   "new": "- Reward modeling.\n- Contrastive Rubric Generation.\n- OpenRubrics.\nKey method: Rubric-RM",
+   "new_sampled": [
+    "- Reward modeling.\n- Contrastive Rubric Generation.\n- OpenRubrics.\nKey method: Rubric-RM",
+    "- Reward modeling.\n- Contrastive Rubric Generation.\n- OpenRubrics.\nKey method: Rubric-RM",
+    "- Reward modeling.\n- Contrastive Rubric Generation.\n- OpenRubrics.\nKey method: Rubric-RM",
+    "- Reinforcement learning from human feedback.\n- Contrastive Rubric Generation.\n- OpenRubrics.\nKey method: Rubric-RM"
+   ],
+   "new_sampled_topk": [
+    "- Reward modeling.\n- Contrastive Rubric Generation.\n- OpenRubrics.\nKey method: Rubric-RM",
+    "- Reward modeling.\n- Contrastive Rubric Generation.\n- OpenRubrics.\nKey method: Rubric-RM",
+    "- Reinforcement learning from human feedback.\n- Contrastive Rubric Generation.\n- OpenRubrics.\nKey method: Rubric-RM",
+    "- Reinforcement learning from human feedback.\n- Contrastive Rubric Generation.\n- OpenRubrics.\nKey method: Rubric-RM"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.9638357162475586,
+   "rm_sft": 2.9658331871032715
+  },
+  {
+   "key": "menick2022teaching",
+   "title": "Teaching language models to support answers with verified quotes",
+   "sft": "- Language models can be fooled into giving answers that are not true.\n- This paper trains a 280B-parameter model on the NaturalQuestions and ELI5 datasets.\n- It answers with high-quality supporting evidence, and abstains when unsure.\nKey method: GopherCite",
+   "new": "- Large language models.\n- Open-book QA models.\n- 280 billion parameter model.\nKey method: GopherCite",
+   "new_sampled": [
+    "- Large language models.\n- Open-book QA models.\n- 280 billion parameter model.\nKey method: GopherCite",
+    "- Large language models.\n- Open-book QA models.\n- 280 billion parameter model.\nKey method: GopherCite",
+    "- Reinforcement learning from human preferences.\n- GopherCite.\n- 280 billion parameter model.\nKey method: GopherCite",
+    "- Large language models.\n- Open-book QA models.\n- 280 billion parameter model.\nKey method: GopherCite"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning from human preferences.\n- Open-book QA models.\n- 280 billion parameter model, GopherCite.\nKey method: GopherCite",
+    "- Large language models.\n- Open-book QA.\n- 280 billion parameter model.\nKey method: GopherCite",
+    "- Large language models.\n- Open-book QA models.\n- 280 billion parameter model.\nKey method: GopherCite",
+    "- Large language models.\n- Open-book QA models.\n- 280 billion parameter model.\nKey method: GopherCite"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.611114501953125,
+   "rm_sft": 3.4189162254333496
+  },
+  {
+   "key": "kimiteam2025kimik2",
+   "title": "Kimi K2: Open Agentic Intelligence",
+   "sft": "- Kimi K2 is a large language model that answers questions.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It scores strongly on software engineering, math, and coding tasks.\nKey method: MuonClip",
+   "new": "- Kimi K2.\n- MuonClip.\n- K2.\nKey method: Kimi K2",
+   "new_sampled": [
+    "- Kimi K2.\n- MuonClip.\n- K2.\nKey method: K2",
+    "- Kimi K2.\n- MuonClip optimizer.\n- Large-scale agentic data synthesis.\nKey method: K2",
+    "- Kimi K2.\n- MuonClip.\n- K2.\nKey method: K2",
+    "- Kimi K2.\n- MuonClip.\n- K2.\nKey method: Kimi K2"
+   ],
+   "new_sampled_topk": [
+    "- Kimi K2.\n- MuonClip optimizer.\n- Large-scale agentic data synthesis.\nKey method: Kimi K2",
+    "- Kimi K2.\n- MuonClip.\n- K2.\nKey method: Kimi K2",
+    "- Kimi K2.\n- MuonClip.\n- K2.\nKey method: Kimi K2",
+    "- Kimi K2.\n- MuonClip.\n- K2.\nKey method: Kimi K2"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.2152032852172852,
+   "rm_sft": 0.2767644226551056
+  },
+  {
+   "key": "zhao2024rainbowpo",
+   "title": "RainbowPO: A Unified Framework for Combining Improvements in Preference Optimization",
+   "sft": "- RainbowPO is a unified way to test whether a model is aligned.\n- It separates the model into seven parts, then combines them.\n- Existing methods are compared to each other, not RainbowPO.\nKey method: RainbowPO",
+   "new": "- RainbowPO.\n- Unified framework.\n- Unified framework.\nKey method: RainbowPO",
+   "new_sampled": [
+    "- RainbowPO.\n- Unified framework.\n- Unified framework.\nKey method: RainbowPO",
+    "- RainbowPO.\n- Unified framework.\n- Unified framework.\nKey method: RainbowPO",
+    "- RainbowPO.\n- Unified framework.\n- Unified framework.\nKey method: RainbowPO",
+    "- RainbowPO.\n- Unified framework.\n- Unified framework.\nKey method: RainbowPO"
+   ],
+   "new_sampled_topk": [
+    "- RainbowPO.\n- Unified framework.\n- Unified framework.\nKey method: RainbowPO",
+    "- RainbowPO.\n- Unified framework.\n- Unified framework.\nKey method: RainbowPO",
+    "- RainbowPO.\n- Unified framework.\n- Unified framework.\nKey method: RainbowPO",
+    "- RainbowPO.\n- Unified framework.\n- Unified framework.\nKey method: RainbowPO"
+   ],
+   "judge": [
+    "B",
+    "A"
+   ],
+   "rm_new": 0.9036788940429688,
+   "rm_sft": 1.1215828657150269
+  },
+  {
+   "key": "miranda2024hybrid",
+   "title": "Hybrid Preferences: Learning to Route Instances for Human vs. AI Feedback",
+   "sft": "- Language models can be tuned to match human preferences, which is hard to collect.\n- Here, HyPER lets a model predict a reward model's score on a human-labeled dataset.\n- It then picks the best of several predicted scores, improving accuracy.\nKey method: HyPER",
+   "new": "- Learning from human feedback.\n- HyPER.\n- Hybrid Preference routER.\nKey method: HyPER",
+   "new_sampled": [
+    "- Learning from human feedback.\n- HyPER.\n- Hybrid Preference routER.\nKey method: HyPER",
+    "- Learning from human feedback.\n- HyPER.\n- Hybrid Preference routER.\nKey method: HyPER",
+    "- Learning from human feedback.\n- HyPER.\n- Hybrid Preference routER.\nKey method: HyPER",
+    "- Learning from human feedback.\n- HyPER.\n- Hybrid Preference routER.\nKey method: HyPER"
+   ],
+   "new_sampled_topk": [
+    "- Learning from human feedback.\n- HyPER.\n- Hybrid Preference routER.\nKey method: HyPER",
+    "- Learning from human feedback.\n- HyPER.\n- Hybrid Preference routER.\nKey method: HyPER",
+    "- Learning from human feedback.\n- HyPER.\n- Hybrid Preference routER.\nKey method: HyPER",
+    "- Learning from human feedback.\n- HyPER.\n- Hybrid Preference routER.\nKey method: HyPER"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.227755546569824,
+   "rm_sft": 2.145465612411499
+  },
+  {
+   "key": "aggarwal2025l1",
+   "title": "L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning",
+   "sft": "- Reasoning models often generate long, uncontrolled chains of thought, which is hard to control.\n- LCPO is a simple reinforcement learning method that optimizes accuracy while keeping chain-of-thought lengths.\n- It trains language models to produce outputs that fit a user-defined length constraint.\nKey method: LCPO",
+   "new": "- Reasoning language models.\n- Length Controlled Policy Optimization.\n- Simple reinforcement learning method.\nKey method: LCPO",
+   "new_sampled": [
+    "- Reasoning language models.\n- Length Controlled Policy Optimization.\n- L1.\nKey method: LCPO",
+    "- Reasoning language models.\n- Length Controlled Policy Optimization.\n- Simple reinforcement learning method.\nKey method: LCPO",
+    "- Reasoning language models.\n- Length Controlled Policy Optimization.\n- L1.\nKey method: LCPO",
+    "- Reasoning language models.\n- Length Controlled Policy Optimization.\n- Simple reinforcement learning method.\nKey method: LCPO"
+   ],
+   "new_sampled_topk": [
+    "- Reasoning language models.\n- Length Controlled Policy Optimization.\n- Simple reinforcement learning method.\nKey method: LCPO",
+    "- Reasoning language models.\n- Length Controlled Policy Optimization.\n- Simple reinforcement learning method.\nKey method: LCPO",
+    "- Reasoning language models.\n- Length Controlled Policy Optimization.\n- Simple reinforcement learning method.\nKey method: LCPO",
+    "- Reasoning language models.\n- Length Controlled Policy Optimization.\n- Simple reinforcement learning method.\nKey method: LCPO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.8787896633148193,
+   "rm_sft": 4.125072002410889
+  },
+  {
+   "key": "zhang2025improving",
+   "title": "Improving LLM General Preference Alignment via Optimistic Online Mirror Descent",
+   "sft": "- Reinforcement learning from human feedback (RLHF) usually assumes a clear ground truth reward, which may not hold.\n- The authors study alignment under a two-player game, where the model learns from human judgments.\n- They use optimistic online mirror descent, improving the theoretical bound over prior methods.\nKey method: optimistic online mirror descent",
+   "new": "- Reinforcement learning from human feedback.\n- Two-player game.\n- Optimistic online mirror descent.\nKey method: LLM alignment",
+   "new_sampled": [
+    "- Reinforcement learning from human feedback.\n- LLM alignment under general preferences.\n- Optimistic online mirror descent.\nKey method: LLM alignment",
+    "- Reinforcement learning from human feedback.\n- Two-player game.\n- Optimistic online mirror descent.\nKey method: LLM alignment",
+    "- Reinforcement learning from human feedback.\n- LLM alignment.\n- Optimistic online mirror descent.\nKey method: LLM alignment",
+    "- Reinforcement learning from human feedback.\n- LLM alignment.\n- Optimistic online mirror descent.\nKey method: LLM alignment"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning from human feedback.\n- Two-player game.\n- Optimistic online mirror descent.\nKey method: LLM alignment",
+    "- Reinforcement learning from human feedback.\n- LLM alignment.\n- Optimistic online mirror descent.\nKey method: LLM alignment",
+    "- Reinforcement learning from human feedback.\n- LLM alignment.\n- Optimistic online mirror descent.\nKey method: LLM alignment",
+    "- Reinforcement learning from human feedback.\n- LLM alignment under general preferences.\n- Optimistic online mirror descent.\nKey method: optimistic online mirror descent"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.834860324859619,
+   "rm_sft": 3.7385096549987793
+  },
+  {
+   "key": "qwen",
+   "title": "Qwen Technical Report",
+   "sft": "- Qwen is the first language model in a series.\n- It includes base models and chat models, some with reinforcement learning from human feedback.\n- It scores well on many tasks, including coding and math, and sometimes trails open models.\nKey method: Qwen",
+   "new": "- Large language models.\n- Qwen.\n- Qwen-Chat.\nKey method: Qwen",
+   "new_sampled": [
+    "- Large language models.\n- Qwen.\n- Qwen-Chat.\nKey method: Qwen",
+    "- Large language models.\n- Qwen.\n- Qwen-Chat.\nKey method: Qwen",
+    "- Large language models.\n- Qwen.\n- Qwen-Chat.\nKey method: Qwen",
+    "- Large language models.\n- Qwen.\n- Qwen-Chat.\nKey method: Qwen"
+   ],
+   "new_sampled_topk": [
+    "- Large language models.\n- Qwen.\n- Qwen-Chat.\nKey method: Qwen",
+    "- Large language models.\n- Qwen.\n- Qwen-Chat.\nKey method: Qwen",
+    "- Large language models.\n- Qwen.\n- Qwen-Chat.\nKey method: Qwen",
+    "- Large language models.\n- Qwen.\n- Qwen-Chat.\nKey method: Qwen"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.1564370393753052,
+   "rm_sft": 3.1695823669433594
+  },
+  {
+   "key": "wang2024helpsteer2p",
+   "title": "HelpSteer2-Preference: Complementing Ratings with Preferences",
+   "sft": "- Reward models are a common way to train AI systems to follow tasks.\n- Two training methods were tested, with no clear advantage.\n- The authors released a dataset with human-written justifications to compare the two.\nKey method: Human-written justifications",
+   "new": "- Reward models.\n- Instruct models.\n- Llama-3.1-70B-Instruct.\nKey method: Llama-3.1-Nemotron-70B-Reward",
+   "new_sampled": [
+    "- Reward models.\n- HelpSteer2 dataset.\n- Llama-3.1-70B-Instruct.\nKey method: Llama-3.1-Nemotron-70B-Reward",
+    "- Reward models.\n- Instruct models.\n- Llama-3.1-70B-Instruct.\nKey method: Llama-3.1-Nemotron-70B-Reward",
+    "- Reward models.\n- Instruct models.\n- Llama-3.1-70B-Instruct.\nKey method: Llama-3.1-Nemotron-70B-Reward",
+    "- Reward models.\n- HelpSteer2 dataset.\n- Llama-3.1-70B-Instruct.\nKey method: Llama-3.1-Nemotron-70B-Reward"
+   ],
+   "new_sampled_topk": [
+    "- Reward models.\n- HelpSteer2 dataset.\n- Llama-3.1-70B-Instruct.\nKey method: Llama-3.1-Nemotron-70B-Reward",
+    "- Reward models.\n- HelpSteer2 dataset.\n- Llama-3.1-70B-Instruct.\nKey method: Llama-3.1-Nemotron-70B-Reward",
+    "- Reward models.\n- Instruct models.\n- Llama-3.1-70B-Instruct.\nKey method: Llama-3.1-Nemotron-70B-Reward",
+    "- Reward models.\n- Instruct models.\n- Llama-3.1-70B-Instruct.\nKey method: Llama-3.1-Nemotron-70B-Reward"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.1293668746948242,
+   "rm_sft": 2.748307466506958
+  },
+  {
+   "key": "parisi2022talm",
+   "title": "TALM: Tool Augmented Language Models",
+   "sft": "- Language models get better with more data, but struggle with ephemeral or private data.\n- This paper combines a text-only approach with non-differentiable tools, then iteratively improves.\n- The model learns from its own generated answers, then scores other answers.\nKey method: Tool Augmented Language Models",
+   "new": "- Transformer based language models.\n- Tool Augmented Language Models.\n- Self-play technique.\nKey method: TALM",
+   "new_sampled": [
+    "- Transformer based language models.\n- Tool Augmented Language Models.\n- Self-play technique.\nKey method: TALM",
+    "- Transformer based language models.\n- Tool Augmented Language Models.\n- Iterated \"self-play\" technique.\nKey method: TALM",
+    "- Transformer based language models.\n- Tool Augmented Language Models.\n- Iterative \"self-play\" technique.\nKey method: TALM",
+    "- Transformer based language models.\n- Tool Augmented Language Models.\n- Self-play technique.\nKey method: TALM"
+   ],
+   "new_sampled_topk": [
+    "- Transformer based language models.\n- Tool Augmented Language Models.\n- Self-play technique.\nKey method: TALM",
+    "- Transformer based language models.\n- Tool Augmented Language Models.\n- Self-play technique.\nKey method: TALM",
+    "- Transformer based language models.\n- Tool Augmented Language Models.\n- Iterative \"self-play\" technique.\nKey method: TALM",
+    "- Transformer based language models.\n- Tool Augmented Language Models.\n- Iterated \"self-play\" technique.\nKey method: TALM"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.7522096633911133,
+   "rm_sft": 1.8585975170135498
+  },
+  {
+   "key": "kumar2024training",
+   "title": "Training Language Models to Self-Correct via Reinforcement Learning",
+   "sft": "- LLMs often struggle with self-correction, which is hard to train on.\n- Current methods use extra supervision, which is rarely helpful.\n- SCoRe trains on its own generated correction traces, then rewards only correct answers.\nKey method: SCoRe",
+   "new": "- Self-correction.\n- SCoRe.\n- Multi-turn online reinforcement learning.\nKey method: SCoRe",
+   "new_sampled": [
+    "- Self-correction.\n- SCoRe.\n- Multi-turn online reinforcement learning.\nKey method: SCoRe",
+    "- Self-correction.\n- SCoRe.\n- Multi-turn online reinforcement learning.\nKey method: SCoRe",
+    "- Large language models.\n- SCoRe.\n- Multi-turn online reinforcement learning.\nKey method: SCoRe",
+    "- Self-correction.\n- SCoRe.\n- Multi-turn online reinforcement learning.\nKey method: SCoRe"
+   ],
+   "new_sampled_topk": [
+    "- Self-correction.\n- SCoRe.\n- Multi-turn online reinforcement learning.\nKey method: SCoRe",
+    "- Self-correction.\n- SCoRe.\n- Multi-turn online reinforcement learning.\nKey method: SCoRe",
+    "- Large language models.\n- SCoRe.\n- Multi-turn online reinforcement learning.\nKey method: SCoRe",
+    "- Large language models.\n- SCoRe.\n- Multi-turn online reinforcement learning.\nKey method: SCoRe"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.4384052753448486,
+   "rm_sft": 2.1836893558502197
+  },
+  {
+   "key": "teamolmo2025olmo3",
+   "title": "Olmo 3",
+   "sft": "- Olmo 3 is a family of large language models, from small to very large, some up to 32B.\n- They are open, so anyone can download and use them.\n- They cover many tasks like long context, coding, and chatbots.\nKey method: Olmo 3",
+   "new": "- Olmo 3.\n- Family of state-of-the-art, fully-open language models.\n- 7B and 32B parameter scales.\nKey method: Olmo 3",
+   "new_sampled": [
+    "- Olmo 3.\n- Family of state-of-the-art, fully-open language models.\n- 7B and 32B parameter scales.\nKey method: Olmo 3",
+    "- Olmo 3.\n- Fully-open language models.\n- Family of state-of-the-art.\nKey method: Olmo 3",
+    "- Olmo 3.\n- Family of state-of-the-art, fully-open language models.\n- Olmo 3 Think 32B.\nKey method: Olmo 3",
+    "- Olmo 3.\n- Family of state-of-the-art.\n- Full lifecycle of the family.\nKey method: Olmo 3"
+   ],
+   "new_sampled_topk": [
+    "- Olmo 3.\n- Olmo 3 Think 32B.\n- Olmo 3.\nKey method: Olmo 3",
+    "- Olmo 3.\n- Family of state-of-the-art, fully-open language models.\n- 7B and 32B parameter scales.\nKey method: Olmo 3",
+    "- Olmo 3.\n- Family of state-of-the-art, fully-open language models.\n- 7B and 32B parameter scales.\nKey method: Olmo 3",
+    "- Olmo 3.\n- Olmo 3 Think 32B.\n- Olmo 3.\nKey method: Olmo 3"
+   ],
+   "judge": [
+    "A",
+    "B"
+   ],
+   "rm_new": 2.3207595348358154,
+   "rm_sft": 3.201441526412964
+  },
+  {
+   "key": "li2023remax",
+   "title": "ReMax: A Simple, Effective, and Efficient Reinforcement Learning Method for Aligning Large Language Models",
+   "sft": "- Reinforcement learning is a common way to train chatbots, usually with PPO.\n- PPO is too complex for chatbots, causing many extra hyperparameters.\n- ReMax only needs one extra parameter, and works with larger models.\nKey method: ReMax",
+   "new": "- Reinforcement Learning from Human Feedback.\n- ReMax.\n- ReMax.\nKey method: ReMax",
+   "new_sampled": [
+    "- Reinforcement Learning from Human Feedback.\n- ReMax.\n- REMAX.\nKey method: ReMax",
+    "- Reinforcement Learning from Human Feedback.\n- ReMax.\n- REMax.\nKey method: ReMax",
+    "- Reinforcement Learning from Human Feedback.\n- ReMax.\n- ReMax.\nKey method: ReMax",
+    "- Reinforcement Learning from Human Feedback.\n- ReMax.\n- ReMax.\nKey method: ReMax"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement Learning from Human Feedback.\n- ReMax.\n- REMax.\nKey method: ReMax",
+    "- Reinforcement Learning from Human Feedback.\n- REMax.\n- ReMax.\nKey method: REMax",
+    "- Reinforcement Learning from Human Feedback.\n- REMax.\n- ReMax.\nKey method: REMax",
+    "- Reinforcement Learning from Human Feedback.\n- ReMax.\n- ReMax.\nKey method: ReMax"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.6472721099853516,
+   "rm_sft": 2.9097719192504883
+  },
+  {
+   "key": "team2025kimi",
+   "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+   "sft": "- Language models are often trained only on a limited amount of data, which is a common limitation.\n- This paper trains a language model with reinforcement learning, using rewards to explore more data.\n- It builds a simple RL framework with long and short reasoning, matching or beating openAI o1.\nKey method: Kimi",
+   "new": "- Language model pretraining.\n- Kimi k1.5.\n- Kimi k1.5.\nKey method: Kimi k1.5",
+   "new_sampled": [
+    "- Language model pretraining.\n- Kimi k1.5.\n- Kimi k1.5.\nKey method: Kimi k1.5",
+    "- Language model pretraining.\n- Kimi k1.5.\n- Kimi k1.5.\nKey method: Kimi k1.5",
+    "- Language model pretraining.\n- Kimi k1.5.\n- Kimi k1.5.\nKey method: Kimi k1.5",
+    "- Language model pretraining.\n- Kimi k1.5.\n- Kimi k1.5.\nKey method: Kimi k1.5"
+   ],
+   "new_sampled_topk": [
+    "- Language model pretraining.\n- Kimi k1.5.\n- Kimi k1.5.\nKey method: Kimi k1.5",
+    "- Language model pretraining.\n- Kimi k1.5.\n- Kimi k1.5.\nKey method: Kimi k1.5",
+    "- Language model pretraining.\n- Kimi k1.5.\n- Kimi k1.5.\nKey method: Kimi k1.5",
+    "- Language model pretraining.\n- Kimi k1.5.\n- Kimi k1.5.\nKey method: Kimi k1.5"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": -0.39613109827041626,
+   "rm_sft": 1.446243405342102
+  },
+  {
+   "key": "mahan2024generative",
+   "title": "Generative Reward Models",
+   "sft": "- Reinforcement learning from human labels is hard to collect, which is often inconsistent.\n- This paper trains an LLM on its own reasoning traces, producing synthetic labels that match human judgments.\n- It beats zero-shot models on in-distribution tasks but trails zero-shot models on out-of-distribution ones.\nKey method: GenRM",
+   "new": "- Reinforcement Learning from Human Feedback.\n- RLAIF.\n- GenRM.\nKey method: GenRM",
+   "new_sampled": [
+    "- Reinforcement Learning from Human Feedback.\n- RLAIF.\n- GenRM.\nKey method: GenRM",
+    "- Reinforcement Learning from Human Feedback.\n- RLAIF.\n- GenRM.\nKey method: GenRM",
+    "- Reinforcement Learning from Human Feedback.\n- RLAIF.\n- GenRM.\nKey method: GenRM",
+    "- Reinforcement Learning from Human Feedback.\n- RLAIF.\n- GenRM.\nKey method: GenRM"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement Learning from Human Feedback.\n- RLAIF.\n- GenRM.\nKey method: GenRM",
+    "- Reinforcement Learning from Human Feedback.\n- RLAIF.\n- GenRM.\nKey method: GenRM",
+    "- Reinforcement Learning from Human Feedback.\n- RLAIF.\n- GenRM.\nKey method: GenRM",
+    "- Reinforcement Learning from Human Feedback.\n- RLAIF.\n- GenRM.\nKey method: GenRM"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.382586717605591,
+   "rm_sft": 3.1204030513763428
+  },
+  {
+   "key": "panickssery2024llm",
+   "title": "LLM Evaluators Recognize and Favor Their Own Generations",
+   "sft": "- LLMs can be biased toward their own answers, leading to self-preference.\n- Self-recognition is a common feature; it doesn't mean the bias is intentional.\n- Fine-tuning reveals a linear correlation between self-recognition and self-preference bias.\nKey method: self-recognition",
+   "new": "- Large language models.\n- Linear correlation between self-recognition capability and the strength of self-preference bias.\n- Fine-tuning LLMs.\nKey method: linear correlation",
+   "new_sampled": [
+    "- Large language models.\n- Linear correlation between self-recognition capability and the strength of self-preference bias.\n- Fine-tuning LLMs.\nKey method: linear correlation",
+    "- Large language models.\n- Linear correlation between self-recognition capability and the strength of self-preference bias.\n- Fine-tuning LLMs.\nKey method: linear correlation",
+    "- Large language models.\n- LLMs.\n- Fine-tuning LLMs.\nKey method: linear correlation between self-recognition capability and strength of self-preference bias",
+    "- Large language models.\n- Linear correlation between self-recognition capability and the strength of self-preference bias.\n- Fine-tuning LLMs.\nKey method: linear correlation"
+   ],
+   "new_sampled_topk": [
+    "- Large language models.\n- Linear correlation between self-recognition capability and the strength of self-preference.\n- Fine-tuning LLMs.\nKey method: Linear correlation",
+    "- Large language models.\n- Linear correlation between self-recognition capability and the strength of self-preference bias.\n- Fine-tuning LLMs.\nKey method: linear correlation",
+    "- Large language models.\n- Linear correlation between self-recognition capability and the strength of self-preference bias.\n- Fine-tuning LLMs.\nKey method: linear correlation",
+    "- Large language models.\n- Linear correlation between self-recognition capability and the strength of self-preference bias.\n- Fine-tuning LLMs.\nKey method: linear correlation"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.454817533493042,
+   "rm_sft": 4.120704650878906
+  },
+  {
+   "key": "ross2011reduction",
+   "title": "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning",
+   "sft": "- Sequential prediction problems (like imitation learning) are hard because future observations depend on past predictions.\n- Prior work trained non-stationary or stochastic policies, which is often inefficient.\n- The authors propose a stationary deterministic policy that learns to predict future observations.\nKey method: stationary deterministic policy",
+   "new": "- Sequential prediction problems.\n- Station deterministic policy.\n- No regret algorithm.\nKey method: stationary deterministic policy",
+   "new_sampled": [
+    "- Sequential prediction problems.\n- Station deterministic policy.\n- No regret algorithm.\nKey method: stationary deterministic policy",
+    "- Sequential prediction problems.\n- Station deterministic policy.\n- Iterative algorithm.\nKey method: stationary deterministic policy",
+    "- Sequential prediction problems.\n- Station deterministic policy.\n- Iterative algorithm.\nKey method: stationary deterministic policy",
+    "- Sequential prediction problems.\n- Station deterministic policy.\n- Iterative algorithm.\nKey method: stationary deterministic policy"
+   ],
+   "new_sampled_topk": [
+    "- Sequential prediction problems.\n- Station deterministic policy.\n- No regret algorithm.\nKey method: stationary deterministic policy",
+    "- Sequential prediction problems.\n- Station deterministic policy.\n- No regret algorithm.\nKey method: stationary deterministic policy",
+    "- Sequential prediction problems.\n- stationary deterministic policy.\n- iterative algorithm.\nKey method: stationary deterministic policy",
+    "- Sequential prediction problems.\n- Station deterministic policy.\n- No regret algorithm.\nKey method: stationary deterministic policy"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.931065320968628,
+   "rm_sft": 3.4430997371673584
+  },
+  {
+   "key": "sun2023principledriven",
+   "title": "Principle-Driven Self-Alignment of Language Models from Scratch with Minimal Human Supervision",
+   "sft": "- AI assistants often need human-written examples, which is hard to collect.\n- SELF-ALIGN lets a model reason through its own answers, guided only by a few principles.\n- It scores answers, keeps the top ones, and produces a chatbot with fewer lines.\nKey method: SELF-ALIGN",
+   "new": "- LLMs.\n- Small set of human-written principles.\n- Fine-tunes the original LLM.\nKey method: SELF-ALIGN",
+   "new_sampled": [
+    "- LLMs.\n- Small set of human-written principles.\n- Fine-tune the original LLM.\nKey method: SELF-ALIGN",
+    "- LLMs.\n- Small set of human-written principles.\n- Fine-tune the original LLM.\nKey method: SELF-ALIGN",
+    "- LLMs generate synthetic prompts.\n- Small set of human-written principles.\n- Fine-tune the original LLM.\nKey method: SELF-ALIGN",
+    "- LLMs.\n- Small set of human-written principles.\n- Fine-tunes the original LLM.\nKey method: SELF-ALIGN"
+   ],
+   "new_sampled_topk": [
+    "- LLMs generate synthetic prompts.\n- Small set of human-written principles.\n- Fine-tunes the original LLM.\nKey method: SELF-ALIGN",
+    "- LLMs generate synthetic prompts.\n- Small set of human-written principles.\n- Fine-tune the original LLM.\nKey method: SELF-ALIGN",
+    "- LLMs generate synthetic prompts.\n- Small set of human-written principles.\n- Fine-tunes the original LLM.\nKey method: SELF-ALIGN",
+    "- LLMs.\n- Small set of human-written principles.\n- Fine-tune the original LLM.\nKey method: SELF-ALIGN"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.7558388710021973,
+   "rm_sft": 1.7571256160736084
+  },
+  {
+   "key": "wen2024rethinking",
+   "title": "Rethinking Reward Model Evaluation: Are We Barking up the Wrong Tree?",
+   "sft": "- Language models are often tuned to reward models, which score answers to human preferences.\n- Here, researchers study how much reward model accuracy predicts final policy performance.\n- Accuracy alone doesn't capture overoptimization, so other metrics are needed.\nKey method: Regressional Goodhart effect",
+   "new": "- Reward Models.\n- Evaluation of RMs.\n- Experiments in synthetic setting.\nKey method: Regressional Goodhart effect",
+   "new_sampled": [
+    "- Reward Models.\n- Evaluation of RMs.\n- Experiments in synthetic setting.\nKey method: Regressional Goodhart effect",
+    "- Reward Models.\n- Evaluation of RMs.\n- Experiments in synthetic setting.\nKey method: Regressional Goodhart effect",
+    "- Reward Models.\n- Evaluation of RMs.\n- Experiments in synthetic setting.\nKey method: Regressional Goodhart effect",
+    "- Reward Models.\n- - Evaluation of RMs.\n- - Experiments in synthetic setting.\nKey method: Regressional Goodhart effect"
+   ],
+   "new_sampled_topk": [
+    "- Reward Models.\n- Evaluation of RMs.\n- Experiments in synthetic setting.\nKey method: Regressional Goodhart effect",
+    "- Reward Models.\n- - Evaluation of RMs.\n- - Experiments in synthetic setting.\nKey method: Regressional Goodhart effect",
+    "- Reward Models.\n- - Evaluation of RMs.\n- - Experiments in synthetic setting.\nKey method: Regressional Goodhart effect",
+    "- Reward Models.\n- Evaluation of RMs.\n- Experiments in synthetic setting.\nKey method: Regressional Goodhart effect"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.502746820449829,
+   "rm_sft": 1.3029252290725708
+  },
+  {
+   "key": "chen2024more",
+   "title": "Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems",
+   "sft": "- Language models can be run repeatedly, and the results averaged.\n- This paper studies two simple voting systems: Vote and Filter-Vote.\n- Their performance first rises, then falls as the number of calls increases.\nKey method: Vote",
+   "new": "- Many state-of-the-art results in language tasks.\n- Filter-Vote.\n- Initiation of the study of scaling properties of compound inference systems.\nKey method: Filter-Vote",
+   "new_sampled": [
+    "- Many state-of-the-art results in language tasks.\n- Filter-Vote.\n- Initius the study of scaling properties of compound inference systems.\nKey method: Filter-Vote",
+    "- Many state-of-the-art results in language tasks.\n- Filter-Vote.\n- Initius the study of scaling properties of compound inference systems.\nKey method: Filter-Vote",
+    "- Many state-of-the-art results in language tasks.\n- Filter-Vote.\n- Initiates the study of scaling properties of compound inference systems.\nKey method: Filter-Vote",
+    "- Many state-of-the-art results in language tasks.\n- Filter-Vote.\n- Initiation of the study of scaling properties of compound inference systems.\nKey method: Filter-Vote"
+   ],
+   "new_sampled_topk": [
+    "- Many state-of-the-art results in language tasks.\n- Filter-Vote.\n- Initial study of scaling properties of compound inference systems.\nKey method: Filter-Vote",
+    "- Many state-of-the-art results in language tasks.\n- Filter-Vote.\n- Initiation of the study of scaling properties of compound inference systems.\nKey method: Filter-Vote",
+    "- Many state-of-the-art results in language tasks.\n- Filter-Vote.\n- The authors initiate the study of scaling properties of compound inference systems.\nKey method: Filter-Vote",
+    "- Many state-of-the-art results in language tasks.\n- Filter-Vote.\n- Initiates the study of scaling properties of compound inference systems.\nKey method: Filter-Vote"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.8741066455841064,
+   "rm_sft": 2.9703922271728516
+  },
+  {
+   "key": "lyu2025exploring",
+   "title": "Exploring the Limit of Outcome Reward for Learning Mathematical Reasoning",
+   "sft": "- Researchers aim to reason through math problems using only binary outcomes.\n- Existing methods (RL, long chain of thought) struggle with missing rewards.\n- This paper proposes OREAL, which samples many correct answers, then rewards only the best.\nKey method: OREAL",
+   "new": "- Reasoning abilities.\n- OREAL.\n- Token-level reward model.\nKey method: OREAL",
+   "new_sampled": [
+    "- Reasoning abilities.\n- OREAL.\n- Token-level reward model.\nKey method: OREAL",
+    "- Reasoning abilities.\n- OREAL.\n- Token-level reward model.\nKey method: OREAL",
+    "- Reasoning abilities.\n- OREAL.\n- Token-level reward model.\nKey method: OREAL",
+    "- Reasoning abilities, especially those for solving complex math problems.\n- OREAL.\n- Token-level reward model.\nKey method: OREAL"
+   ],
+   "new_sampled_topk": [
+    "- Reasoning abilities.\n- OREAL.\n- Token-level reward model.\nKey method: OREAL",
+    "- Reasoning abilities.\n- OREAL.\n- Token-level reward model.\nKey method: OREAL",
+    "- Reasoning abilities.\n- OREAL.\n- Token-level reward model.\nKey method: OREAL",
+    "- Reasoning abilities.\n- OREAL.\n- Token-level reward model.\nKey method: OREAL"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.897707939147949,
+   "rm_sft": 1.5086889266967773
+  },
+  {
+   "key": "khatri2025art",
+   "title": "The Art of Scaling Reinforcement Learning Compute for LLMs",
+   "sft": "- RL is a common way to train large language models, but there's no clear way to measure how much it's improving.\n- Researchers built a big study to predict how much compute is needed to improve RL.\n- It finds that many tweaks only change how much compute is used, not the asymptote.\nKey method: ScaleRL",
+   "new": "- Reinforcement learning.\n- Ablate a wide range of common design choices.\n- The first large-scale systematic study.\nKey method: ScaleRL",
+   "new_sampled": [
+    "- Reinforcement learning.\n- Abates a wide range of common design choices.\n- The first large-scale systematic study.\nKey method: ScaleRL",
+    "- Reinforcement learning.\n- Ablate a wide range of common design choices.\n- The first large-scale systematic study.\nKey method: ScaleRL",
+    "- Reinforcement learning.\n- Ablates a wide range of common design choices.\n- The first large-scale systematic study.\nKey method: ScaleRL",
+    "- Reinforcement learning.\n- Ablate a wide range of common design choices.\n- The first large-scale systematic study.\nKey method: ScaleRL"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning.\n- Ablate a wide range of common design choices.\n- The first large-scale systematic study.\nKey method: ScaleRL",
+    "- Reinforcement learning.\n- Ablaton of wide range of common design choices.\n- First large-scale systematic study.\nKey method: ScaleRL",
+    "- Reinforcement learning.\n- Ablation of wide range of common design choices.\n- First large-scale systematic study.\nKey method: ScaleRL",
+    "- Reinforcement learning.\n- Ablation of wide range of common design choices.\n- The first large-scale systematic study.\nKey method: ScaleRL"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.467182159423828,
+   "rm_sft": 2.7369542121887207
+  },
+  {
+   "key": "wu2021recursively",
+   "title": "Recursively Summarizing Books with Human Feedback",
+   "sft": "- Researchers build a book summary from human-written notes.\n- Human graders score answers, and a model learns to predict which they are correct.\n- A model is then tuned to generate summaries that score high on human graders.\nKey method: behavioral cloning",
+   "new": "- A major challenge for scaling machine learning.\n- Recursive task decomposition.\n- GPT-3 fine-tunes GPT-3.\nKey method: GPT-3",
+   "new_sampled": [
+    "- A major challenge for scaling machine learning.\n- Recursive task decomposition.\n- GPT-3 fine-tunes GPT-3.\nKey method: GPT-3",
+    "- A major challenge for scaling machine learning.\n- Recursive task decomposition.\n- GPT-3 with behavioral cloning.\nKey method: GPT-3",
+    "- A major challenge for scaling machine learning.\n- Recursive task decomposition.\n- GPT-3 fine-tunes GPT-3.\nKey method: GPT-3",
+    "- A major challenge for scaling machine learning.\n- Recursive task decomposition.\n- GPT-3 fine-tuned on behavioral cloning.\nKey method: GPT-3"
+   ],
+   "new_sampled_topk": [
+    "- A major challenge for scaling machine learning.\n- Recursive task decomposition.\n- GPT-3 fine-tuned on behavioral cloning.\nKey method: GPT-3",
+    "- A major challenge for scaling machine learning.\n- Recursive task decomposition.\n- GPT-3 fine-tunes GPT-3.\nKey method: GPT-3",
+    "- A major challenge for scaling machine learning.\n- Recursive task decomposition.\n- GPT-3 fine-tunes GPT-3.\nKey method: GPT-3",
+    "- A major challenge for scaling machine learning.\n- Recursive task decomposition.\n- GPT-3 fine-tunes GPT-3.\nKey method: GPT-3"
+   ],
+   "judge": [
+    "A",
+    "B"
+   ],
+   "rm_new": 1.4758989810943604,
+   "rm_sft": -1.458855152130127
+  },
+  {
+   "key": "dai2023safe",
+   "title": "Safe RLHF: Safe Reinforcement Learning from Human Feedback",
+   "sft": "- Large language models are often trained to be helpful, which can mislead human workers.\n- Human raters can be confused about whether a model is helpful or harmful.\n- Safe RLHF separates reward (helpfulness) from cost (harmlessness) so raters don't need separate models.\nKey method: Safe RLHF",
+   "new": "- Large language models.\n- Safe Reinforcement Learning from Human Feedback.\n- Safe RLHF.\nKey method: Safe RLHF",
+   "new_sampled": [
+    "- Large language models.\n- Safe Reinforcement Learning from Human Feedback.\n- Safe RLHF.\nKey method: Safe RLHF",
+    "- Large language models.\n- Safe Reinforcement Learning from Human Feedback.\n- Safe RLHF.\nKey method: Safe RLHF",
+    "- Large language models.\n- Safe Reinforcement Learning from Human Feedback.\n- Safe RLHF.\nKey method: Safe RLHF",
+    "- Large language models.\n- Safe Reinforcement Learning from Human Feedback.\n- Safe RLHF.\nKey method: Safe RLHF"
+   ],
+   "new_sampled_topk": [
+    "- Large language models.\n- Safe Reinforcement Learning from Human Feedback.\n- Safe RLHF.\nKey method: Safe RLHF",
+    "- Large language models.\n- Safe Reinforcement Learning from Human Feedback.\n- Safe RLHF.\nKey method: Safe RLHF",
+    "- Large language models.\n- Safe Reinforcement Learning from Human Feedback.\n- Safe RLHF.\nKey method: Safe RLHF",
+    "- Large language models.\n- Safe Reinforcement Learning from Human Feedback.\n- Safe RLHF.\nKey method: Safe RLHF"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.796445846557617,
+   "rm_sft": 3.6234209537506104
+  },
+  {
+   "key": "evalplus",
+   "title": "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation",
+   "sft": "- Researchers use coding tests to judge whether generated code is correct.\n- Prior tests were limited in quantity and quality, which misleads rankings.\n- EvalPlus adds many more tests, so rankings reflect true performance better.\nKey method: HumanEval",
+   "new": "- Program synthesis.\n- EvalPlus.\n- HumanEval+.\nKey method: EvalPlus",
+   "new_sampled": [
+    "- Large Language Models.\n- EvalPlus.\n- 26 popular LLMs.\nKey method: EvalPlus",
+    "- Program synthesis.\n- EvalPlus.\n- 26 Popular LLMs.\nKey method: EvalPlus",
+    "- Program synthesis.\n- EvalPlus.\n- HumanEval+.\nKey method: evalplus",
+    "- Program synthesis.\n- EvalPlus.\n- HumanEval+.\nKey method: EvalPlus"
+   ],
+   "new_sampled_topk": [
+    "- Program synthesis.\n- EvalPlus.\n- HumanEval+.\nKey method: EvalPlus",
+    "- Program synthesis.\n- EvalPlus.\n- HumanEval+.\nKey method: EvalPlus",
+    "- Program synthesis.\n- EvalPlus.\n- HumanEval+.\nKey method: EvalPlus",
+    "- Large Language Models.\n- EvalPlus.\n- 26 popular LLMs.\nKey method: EvalPlus"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.815000057220459,
+   "rm_sft": 2.0466041564941406
+  },
+  {
+   "key": "fu2025areal",
+   "title": "AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning",
+   "sft": "- Reinforcement learning is a common way to train large language models, usually in parallel.\n- Older methods wait in line, which is slow; this paper separates generation from training.\n- Rollout workers generate new outputs while training workers update the model.\nKey method: AReaL",
+   "new": "- Reinforcement learning.\n- AReaL.\n- Fully asynchronous RL system.\nKey method: AReaL",
+   "new_sampled": [
+    "- Reinforcement learning.\n- AReaL.\n- Fully asynchronous RL system.\nKey method: AReaL",
+    "- Reinforcement learning.\n- AReaL.\n- Fully asynchronous RL system.\nKey method: AReaL",
+    "- Reinforcement learning.\n- AReaL.\n- Fully asynchronous RL system.\nKey method: AReaL",
+    "- Reinforcement learning.\n- AReaL.\n- Fully asynchronous RL system.\nKey method: AReaL"
+   ],
+   "new_sampled_topk": [
+    "- Reinforcement learning.\n- AReaL.\n- Fully asynchronous RL system.\nKey method: AReaL",
+    "- Reinforcement learning.\n- AReaL.\n- Fully asynchronous RL system.\nKey method: AReaL",
+    "- Reinforcement learning.\n- AReaL.\n- Fully asynchronous RL system.\nKey method: AReaL",
+    "- Reinforcement learning.\n- AReaL.\n- Fully asynchronous RL system.\nKey method: AReaL"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.910898447036743,
+   "rm_sft": 3.7175426483154297
+  },
+  {
+   "key": "liu2024acemath",
+   "title": "AceMath: Advancing Frontier Math Reasoning with Post-Training and Reward Modeling",
+   "sft": "- AceMath is a suite of math models that score answers to math problems.\n- It scores answers, not only the correct ones, so it helps find the best solution.\n- It scores answers, not only the correct ones, so it helps find the best solution.\nKey method: AceMath",
+   "new": "- AceMath.\n- AceMath-72B-Instruct.\n- AceMath-72B-RM.\nKey method: AceMath",
+   "new_sampled": [
+    "- AceMath.\n- AceMath-RewardBench.\n- AceMath-72B-Instruct.\nKey method: AceMath",
+    "- AceMath.\n- AceMath-72B-Instruct.\n- AceMath-72B-RM.\nKey method: AceMath",
+    "- AceMath.\n- AceMath-72B-Instruct.\n- AceMath-72B-RM.\nKey method: AceMath",
+    "- AceMath.\n- AceMath-72B-Instruct.\n- AceMath-72B-RM.\nKey method: AceMath"
+   ],
+   "new_sampled_topk": [
+    "- AceMath.\n- AceMath-72B-Instruct.\n- AceMath-72B-RM.\nKey method: AceMath",
+    "- AceMath.\n- AceMath-72B-Instruct.\n- AceMath-72B-RM.\nKey method: AceMath",
+    "- AceMath.\n- AceMath-72B-Instruct.\n- AceMath-72B-RM.\nKey method: AceMath",
+    "- AceMath.\n- AceMath-72B-Instruct.\n- AceMath-72B-RM.\nKey method: AceMath"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 1.647565245628357,
+   "rm_sft": -0.13726583123207092
+  },
+  {
+   "key": "arora-etal-2022-exposure",
+   "title": "Why Exposure Bias Matters: An Imitation Learning Perspective of Error Accumulation in Language Generation",
+   "sft": "- Language models are often criticized for producing repetitive, incoherent answers.\n- The authors argue this is due to a mismatch between what models are trained on and what they generate.\n- They find that exposure bias\u2014where a model learns from its own mistakes\u2014leads to poor generation quality.\nKey method: exposure bias",
+   "new": "- Current language generation models.\n- Often-repeated hypothesis.\n- Verify this hypothesis.\nKey method: exposure bias",
+   "new_sampled": [
+    "- Current language generation models.\n- Often-repeated hypothesis: brittleness of generation models.\n- Verify this hypothesis with analysis of imitation learning.\nKey method: brittleness of generation models",
+    "- Current language generation models.\n- Often-repeated hypothesis.\n- Verify this hypothesis.\nKey method: exposure bias",
+    "- Current language generation models.\n- Often-repeated hypothesis.\n- Verify this hypothesis.\nKey method: exposure bias",
+    "- Current language generation models.\n- Often-repeated hypothesis.\n- Verify this hypothesis.\nKey method: QI"
+   ],
+   "new_sampled_topk": [
+    "- Current language generation models.\n- Often-repeated hypothesis.\n- Verify this hypothesis.\nKey method: quantum computing",
+    "- Current language generation models.\n- Often-repeated hypothesis.\n- Verify this hypothesis.\nKey method: quantum computing",
+    "- Current language generation models.\n- Often-repeated hypothesis.\n- Verification of this hypothesis.\nKey method: quantumizing_exposure_bias",
+    "- Current language generation models.\n- Often-repeated hypothesis.\n- Verification of this hypothesis.\nKey method: exposure bias"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.3008251190185547,
+   "rm_sft": 2.7185378074645996
+  },
+  {
+   "key": "lambert2024t",
+   "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+   "sft": "- Language model post-training is a common way to improve models.\n- Here, researchers build a family of models on top of Llama 3.1.\n- The models have different training methods, like supervised finetuning, DPO, and RLVR.\nKey method: Reinforcement Learning with Verifiable Rewards",
+   "new": "- Language model post-training.\n- Tulu 3.\n- Reinforcement Learning with Verifiable Rewards.\nKey method: Tulu 3",
+   "new_sampled": [
+    "- Language model post-training.\n- Tulu 3.\n- Reinforcement Learning with Verifiable Rewards.\nKey method: Tulu 3",
+    "- Language model post-training.\n- Tulu 3.\n- Reinforcement Learning with Verifiable Rewards.\nKey method: Tulu 3",
+    "- Language model post-training.\n- Tulu 3.\n- Reinforcement Learning with Verifiable Rewards.\nKey method: Tulu 3",
+    "- Language model post-training.\n- Tulu 3.\n- Reinforcement Learning with Verifiable Rewards.\nKey method: Tulu 3"
+   ],
+   "new_sampled_topk": [
+    "- Language model post-training.\n- Tulu 3.\n- Reinforcement Learning with Verifiable Rewards.\nKey method: Tulu 3",
+    "- Language model post-training.\n- Tulu 3.\n- Reinforcement Learning with Verifiable Rewards.\nKey method: Tulu 3",
+    "- Language model post-training.\n- Tulu 3.\n- Reinforcement Learning with Verifiable Rewards.\nKey method: Tulu 3",
+    "- Language model post-training.\n- Tulu 3.\n- Reinforcement Learning with Verifiable Rewards.\nKey method: Tulu 3"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.490818500518799,
+   "rm_sft": 1.1523327827453613
+  },
+  {
+   "key": "VinePPO",
+   "title": "VinePPO: Refining Credit Assignment in RL Training of LLMs",
+   "sft": "- LLMs are often finetuned on tasks that require several steps before a reward.\n- Past work used value networks, which are a common reinforcement learning method.\n- VinePPO lets language models score other steps, so the model learns to trust the most reliable ones.\nKey method: VinePPO",
+   "new": "- Large language models.\n- VinePPO.\n- VinePPO.\nKey method: VinePPO",
+   "new_sampled": [
+    "- Large language models.\n- VinePPO.\n- VinePPO.\nKey method: VinePPO",
+    "- Large language models.\n- VinePPO.\n- VinePPO.\nKey method: VinePPO",
+    "- Large language models.\n- VinePPO.\n- VinePPO.\nKey method: VinePPO",
+    "- Large language models.\n- VinePPO.\n- VinePPO.\nKey method: VinePPO"
+   ],
+   "new_sampled_topk": [
+    "- Large language models.\n- VinePPO.\n- VinePPO.\nKey method: VinePPO",
+    "- Large language models.\n- VinePPO.\n- VinePPO.\nKey method: VinePPO",
+    "- Large language models.\n- VinePPO.\n- VinePPO.\nKey method: VinePPO",
+    "- Large language models.\n- VinePPO.\n- VinePPO.\nKey method: VinePPO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 0.662627100944519,
+   "rm_sft": 1.0888038873672485
+  }
+ ],
+ "curve": [
+  {
+   "iter": 5,
+   "reward": 1.907,
+   "kl": 0.043156951666,
+   "avg_tokens": 56.5,
+   "mem_gb": 7.178
+  },
+  {
+   "iter": 10,
+   "reward": -0.16,
+   "kl": 0.301420748234,
+   "avg_tokens": 51.5,
+   "mem_gb": 8.017
+  },
+  {
+   "iter": 15,
+   "reward": 2.115,
+   "kl": 0.363635957241,
+   "avg_tokens": 54.2,
+   "mem_gb": 8.017
+  },
+  {
+   "iter": 20,
+   "reward": 1.928,
+   "kl": 0.48374953866,
+   "avg_tokens": 52.5,
+   "mem_gb": 8.017
+  },
+  {
+   "iter": 25,
+   "reward": 1.771,
+   "kl": 0.6116771698,
+   "avg_tokens": 48.7,
+   "mem_gb": 8.017
+  },
+  {
+   "iter": 30,
+   "reward": 2.384,
+   "kl": 0.789832949638,
+   "avg_tokens": 48.9,
+   "mem_gb": 8.017
+  },
+  {
+   "iter": 35,
+   "reward": 2.245,
+   "kl": 0.882983386517,
+   "avg_tokens": 59.1,
+   "mem_gb": 8.017
+  },
+  {
+   "iter": 40,
+   "reward": 2.45,
+   "kl": 0.782016336918,
+   "avg_tokens": 54.6,
+   "mem_gb": 8.024
+  },
+  {
+   "iter": 45,
+   "reward": 1.801,
+   "kl": 1.088032007217,
+   "avg_tokens": 49.1,
+   "mem_gb": 8.39
+  },
+  {
+   "iter": 50,
+   "reward": 1.532,
+   "kl": 1.149960160255,
+   "avg_tokens": 40.7,
+   "mem_gb": 8.39
+  },
+  {
+   "iter": 55,
+   "reward": 3.406,
+   "kl": 1.193722367287,
+   "avg_tokens": 48.9,
+   "mem_gb": 8.39
+  },
+  {
+   "iter": 60,
+   "reward": 3.202,
+   "kl": 0.978718400002,
+   "avg_tokens": 54.5,
+   "mem_gb": 8.39
+  },
+  {
+   "iter": 65,
+   "reward": 0.644,
+   "kl": 1.319957852364,
+   "avg_tokens": 65.1,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 70,
+   "reward": 2.652,
+   "kl": 1.262610793114,
+   "avg_tokens": 67.2,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 75,
+   "reward": 2.165,
+   "kl": 1.351767778397,
+   "avg_tokens": 59.0,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 80,
+   "reward": 1.774,
+   "kl": 0.956117451191,
+   "avg_tokens": 110.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 85,
+   "reward": 1.676,
+   "kl": 1.525922656059,
+   "avg_tokens": 61.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 90,
+   "reward": 1.755,
+   "kl": 1.467047929764,
+   "avg_tokens": 55.7,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 95,
+   "reward": 2.457,
+   "kl": 1.119994401932,
+   "avg_tokens": 61.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 100,
+   "reward": 3.045,
+   "kl": 1.077324151993,
+   "avg_tokens": 49.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 105,
+   "reward": 3.845,
+   "kl": 1.252140283585,
+   "avg_tokens": 53.6,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 110,
+   "reward": 2.73,
+   "kl": 1.161309838295,
+   "avg_tokens": 53.0,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 115,
+   "reward": 1.154,
+   "kl": 1.367177724838,
+   "avg_tokens": 54.3,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 120,
+   "reward": 1.47,
+   "kl": 1.56665956974,
+   "avg_tokens": 45.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 125,
+   "reward": 2.111,
+   "kl": 1.16432762146,
+   "avg_tokens": 55.7,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 130,
+   "reward": 2.18,
+   "kl": 1.257973313332,
+   "avg_tokens": 55.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 135,
+   "reward": 2.646,
+   "kl": 1.697555303574,
+   "avg_tokens": 47.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 140,
+   "reward": 2.626,
+   "kl": 1.550746560097,
+   "avg_tokens": 51.1,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 145,
+   "reward": 0.668,
+   "kl": 0.900213599205,
+   "avg_tokens": 59.5,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 150,
+   "reward": 1.566,
+   "kl": 1.522839784622,
+   "avg_tokens": 46.7,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 155,
+   "reward": 1.259,
+   "kl": 1.566379666328,
+   "avg_tokens": 50.9,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 160,
+   "reward": 1.563,
+   "kl": 1.892765283585,
+   "avg_tokens": 48.4,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 165,
+   "reward": 1.645,
+   "kl": 1.588515996933,
+   "avg_tokens": 50.7,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 170,
+   "reward": 2.022,
+   "kl": 1.871037483215,
+   "avg_tokens": 42.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 175,
+   "reward": 2.192,
+   "kl": 1.859483957291,
+   "avg_tokens": 42.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 180,
+   "reward": 1.437,
+   "kl": 1.520591139793,
+   "avg_tokens": 48.0,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 185,
+   "reward": 0.422,
+   "kl": 1.431385040283,
+   "avg_tokens": 51.1,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 190,
+   "reward": 0.8,
+   "kl": 1.570139408112,
+   "avg_tokens": 57.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 195,
+   "reward": 1.868,
+   "kl": 1.710437059402,
+   "avg_tokens": 50.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 200,
+   "reward": 2.086,
+   "kl": 1.619996070862,
+   "avg_tokens": 54.0,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 205,
+   "reward": 2.851,
+   "kl": 1.754821062088,
+   "avg_tokens": 51.7,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 210,
+   "reward": 2.426,
+   "kl": 1.517207503319,
+   "avg_tokens": 46.0,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 215,
+   "reward": 2.989,
+   "kl": 1.564373254776,
+   "avg_tokens": 41.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 220,
+   "reward": 3.051,
+   "kl": 1.620219945908,
+   "avg_tokens": 38.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 225,
+   "reward": 2.334,
+   "kl": 1.510537862778,
+   "avg_tokens": 39.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 230,
+   "reward": 1.299,
+   "kl": 1.883020162582,
+   "avg_tokens": 34.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 235,
+   "reward": 2.554,
+   "kl": 1.525370001793,
+   "avg_tokens": 34.9,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 240,
+   "reward": 1.495,
+   "kl": 1.464336156845,
+   "avg_tokens": 39.5,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 245,
+   "reward": 1.363,
+   "kl": 1.754655480385,
+   "avg_tokens": 28.5,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 250,
+   "reward": 0.913,
+   "kl": 1.519849538803,
+   "avg_tokens": 34.3,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 255,
+   "reward": 1.953,
+   "kl": 1.57458782196,
+   "avg_tokens": 35.4,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 260,
+   "reward": 2.178,
+   "kl": 1.638988256454,
+   "avg_tokens": 37.1,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 265,
+   "reward": 1.594,
+   "kl": 1.719770669937,
+   "avg_tokens": 37.5,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 270,
+   "reward": 1.175,
+   "kl": 1.552907943726,
+   "avg_tokens": 48.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 275,
+   "reward": 2.536,
+   "kl": 1.710918784142,
+   "avg_tokens": 40.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 280,
+   "reward": 0.884,
+   "kl": 1.415306091309,
+   "avg_tokens": 52.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 285,
+   "reward": 2.677,
+   "kl": 1.449307560921,
+   "avg_tokens": 44.3,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 290,
+   "reward": 1.98,
+   "kl": 1.416332006454,
+   "avg_tokens": 40.7,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 295,
+   "reward": 1.909,
+   "kl": 1.712713837624,
+   "avg_tokens": 37.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 300,
+   "reward": 1.43,
+   "kl": 1.629942893982,
+   "avg_tokens": 37.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 305,
+   "reward": 2.323,
+   "kl": 1.440037369728,
+   "avg_tokens": 35.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 310,
+   "reward": 1.004,
+   "kl": 1.380800366402,
+   "avg_tokens": 41.0,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 315,
+   "reward": 2.406,
+   "kl": 1.353683233261,
+   "avg_tokens": 31.0,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 320,
+   "reward": 2.579,
+   "kl": 1.356224060059,
+   "avg_tokens": 33.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 325,
+   "reward": 1.798,
+   "kl": 1.24606347084,
+   "avg_tokens": 29.0,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 330,
+   "reward": 0.649,
+   "kl": 1.251623988152,
+   "avg_tokens": 39.7,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 335,
+   "reward": 1.803,
+   "kl": 1.422379255295,
+   "avg_tokens": 30.0,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 340,
+   "reward": 2.189,
+   "kl": 1.407080888748,
+   "avg_tokens": 30.4,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 345,
+   "reward": 2.851,
+   "kl": 1.132329702377,
+   "avg_tokens": 28.3,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 350,
+   "reward": 2.604,
+   "kl": 1.242498636246,
+   "avg_tokens": 30.7,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 355,
+   "reward": 2.901,
+   "kl": 1.16993367672,
+   "avg_tokens": 34.8,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 360,
+   "reward": 1.456,
+   "kl": 1.348148107529,
+   "avg_tokens": 28.6,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 365,
+   "reward": 1.804,
+   "kl": 1.387591719627,
+   "avg_tokens": 29.7,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 370,
+   "reward": 1.681,
+   "kl": 1.396369934082,
+   "avg_tokens": 30.6,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 375,
+   "reward": 2.856,
+   "kl": 1.322403788567,
+   "avg_tokens": 33.3,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 380,
+   "reward": 2.271,
+   "kl": 1.167307853699,
+   "avg_tokens": 32.4,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 385,
+   "reward": 3.348,
+   "kl": 1.564492344856,
+   "avg_tokens": 28.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 390,
+   "reward": 2.186,
+   "kl": 1.109265327454,
+   "avg_tokens": 34.1,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 395,
+   "reward": 2.515,
+   "kl": 1.364996671677,
+   "avg_tokens": 33.3,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 400,
+   "reward": 2.441,
+   "kl": 1.327528357506,
+   "avg_tokens": 30.0,
+   "mem_gb": 8.826
+  }
+ ],
+ "config": {
+  "group": 8,
+  "lr": 2e-05,
+  "beta": 0.1,
+  "reward": "rm_gated",
+  "adv": "nobaseline",
+  "loss": "grpo",
+  "iters": 400
+ }
+}

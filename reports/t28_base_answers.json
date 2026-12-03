@@ -1,0 +1,244 @@
+{
+ "samples": [
+  {
+   "key": "ouyang2022training",
+   "greedy": "- \"- We show that large language models can be aligned with user intent by fine-tuning with human feedback.\"\n- \"- We collect labeler demonstrations and rankings to fine-tune GPT-3 using supervised and reinforcement learning.\"\n- \"- InstructGPT achieves better outputs than GPT-3 on human evaluations, even with fewer parameters.\"\n- \"- InstructGPT improves truthfulness and reduces toxicity while maintaining minimal performance regressions.\"\n- \"- Fine-tuning with human feedback is a promising direction for aligning language models.\"\n\nKey method: InstructGPT"
+  },
+  {
+   "key": "rafailov2024direct",
+   "greedy": "- \"- We introduce Direct Preference Optimization (DPO), a new parameterization of the reward model in RLHF.\n- \"- This enables extraction of the corresponding optimal policy in closed form, allowing solving the standard RLHF problem with only a simple classification loss.\n- \"- The resulting algorithm, DPO, is stable, performant, and computationally lightweight, eliminating the need for sampling or hyperparameter tuning.\n- \"- Experiments show DPO can align LMs with human preferences as well as or better than existing methods, surpassing PPO-based RLHF in sentiment control and matching or improving summarization and dialogue quality.\n- \"- Notably, DPO is simpler to implement and train, making it a practical alternative to complex RLHF.\""
+  },
+  {
+   "key": "shao2024deepseekmath",
+   "greedy": "- - DeepSeekMath 7B is a pre-trained language model that excels at mathematical reasoning.\n- - It uses 120B math-related tokens from Common Crawl and natural language data.\n- - It achieves 51.7% on the MATH benchmark without external tools.\n- - Self-consistency over 64 samples reaches 60.9% on MATH.\n- - Key method: Group Relative Policy Optimization (GRPO)\n\nKey method: Group Relative Policy Optimization (GRPO)"
+  },
+  {
+   "key": "schulman2017proximal",
+   "greedy": "- - We propose a new family of policy gradient methods that alternate between sampling data and optimizing a surrogate objective.\n- - This allows multiple minibatch updates per epoch, improving sample efficiency.\n- - PPO is simpler to implement than TRPO and achieves better empirical sample complexity.\n- - Experiments show PPO outperforms other online methods across benchmarks.\n- - Key method: PPO"
+  },
+  {
+   "key": "christiano2017deep",
+   "greedy": "- \"- We define goals as human preferences between trajectory segments.\"\n- \"- This approach solves complex RL tasks without reward access.\"\n- \"- It reduces human oversight to <1% of interactions.\"\n- \"- Key method: Preference-based goal definition.\"\n\nKey method: Preference-based goal definition"
+  },
+  {
+   "key": "stiennon2020learning",
+   "greedy": "- \"- We train a model to optimize for human preferences, using human-comparison data as a reward signal.\"\n- \"- This approach significantly improves summary quality compared to standard metrics like ROUGE.\"\n- \"- Our method generalizes to new datasets and news articles, showing strong transferability.\"\n\nKey method: Human Preference Optimization"
+  },
+  {
+   "key": "bai2022constitutional",
+   "greedy": "- \"- We train a harmless AI assistant using self-improvement and human oversight via rules.\"\n- \"- The assistant learns from its own critiques and revisions, improving its performance.\"\n- \"- It uses reinforcement learning to learn preferences from AI feedback.\"\n- \"- The method enables precise control over harmful queries through reasoning.\"\n- \"- Key method: Constitutional AI\""
+  },
+  {
+   "key": "ahmadian2024back",
+   "greedy": "- - We propose a simpler, computationally cheaper method for RLHF.\n- - It uses REINFORCE-style optimization instead of PPO.\n- - It preserves and improves performance.\n- - Key method: REINFORCE-style optimization."
+  },
+  {
+   "key": "guha2025openthoughts",
+   "greedy": "- - \"OpenThoughts\" aims to create open-source reasoning datasets.\n- - \"OpenThoughts2-1M\" led to OpenThinker2-32B, matching DeepSeek-R1-Distill-32B on benchmarks like AIME and LiveCodeBench.\n- - \"OpenThoughts3\" improves the pipeline with 1,000+ experiments, yielding OpenThoughts3-7B, which outperforms DeepSeek-R1-Distill-Qwen-7B on AIME, LiveCodeBench, and GPQA Diamond.\n- - \"Key method: OpenThoughts3-7B\" achieves state-of-the-art results with 53% on AIME 2025, 51"
+  },
+  {
+   "key": "yuan2025s",
+   "greedy": "- \"- Value initialization bias is a key issue in PPO that causes performance degradation in long CoT tasks.\"\n- \"- Reward signal decay further hinders PPO's ability to learn effective policies in complex reasoning tasks.\"\n- \"- We propose Value-Calibrated PPO (VC-PPO) to address these problems by pretraining the value model and decoupling actor-critic computation.\"\n- \"- Experiments on AIME demonstrate VC-PPO significantly improves PPO performance for long CoT tasks.\"\n- \"- Ablation studies confirm that VC-PPO's components are essential for enhancing PPO in challenging reasoning scenarios.\"\n\nKey method: Value-Calibrated PPO (VC-PPO)"
+  },
+  {
+   "key": "wang2023openchat",
+   "greedy": "- - \"OpenChat\" is a framework for fine-tuning open-source LLMs with mixed-quality data.\n- - It uses C-RLFT, a class-conditioned policy that leverages complementary data quality information.\n- - The optimal policy can be solved via single-stage RL-free supervised learning, making it lightweight.\n- - Experiments show OpenChat-13b outperforms all 13b open-source models on benchmarks.\n- - AGIEval confirms strong generalization, with only OpenChat-13b surpassing the base model.\n- - Key method: C-RLFT."
+  },
+  {
+   "key": "sharma2024critical",
+   "greedy": "- - \"RLAIF\" is a method that uses a critic model to provide feedback to a pre-trained model during reinforcement learning.\n- - \"RLAIF\" improves instruction-following by combining supervised fine-tuning with reinforcement learning.\n- - \"RLAIF\" is popular because it leverages powerful pre-trained models.\n- - \"RLAIF\" improves instruction-following by combining supervised fine-tuning with reinforcement learning.\n- - \"RLAIF\" improves instruction-following by combining supervised fine-tuning with reinforcement learning.\n- - \"RLAIF\" is popular because it leverages powerful pre-trained models.\n- - \"RLAIF\" improves instruction-following by combining supervised fine-tuning with reinforcement learning.\n- - \"RLAIF"
+  },
+  {
+   "key": "kimiteam2026kimik3",
+   "greedy": "- - Kimi K3 is a 2.8T parameter Mixture-of-Experts model with 104 billion activated parameters, native vision capabilities, and a 1-million-token context window.\n- - It is built on Kimi Delta Attention and Attention Residuals, which improve information flow across sequence length and model depth.\n- - Together with Stable LatentMoE, which activates 16 of 896 routed experts per token, and refined training and data recipes, Kimi K3 achieves a 2.5x improvement in overall scaling efficiency over Kimi K2.\n- - Post-training highlights reinforcement learning across general, agentic, and coding domains and multiple reasoning-effort levels, enabling compositional generalization and robust long-horizon"
+  },
+  {
+   "key": "agarwal2024policy",
+   "greedy": "- \"- GKD trains student on self-generated output sequences, not just fixed teacher outputs.\"\n- \"- Uses alternative loss functions to adapt to student's expressivity.\"\n- \"- Enables seamless integration with RLHF for distillation.\"\n- \"- Demonstrated on summarization, translation, and reasoning tasks.\"\n- \"- Task-agnostic distillation for instruction tuning.\"\n\nKey method: Generalized Knowledge Distillation (GKD)"
+  },
+  {
+   "key": "llm3602025k2think",
+   "greedy": "- - K2-Think is a reasoning system that achieves state-of-the-art performance with a 32B parameter model, matching or surpassing much larger models like GPT-OSS 120B and DeepSeek v3.1.\n- - Built on the Qwen2.5 base model, our system shows that smaller models can compete at the highest levels by combining advanced post-training and test-time computation techniques.\n- - The approach is based on six key technical pillars: Long Chain-of-thought Supervised Finetuning, Reinforcement Learning with Verifiable Rewards (RLVR), Agentic planning prior to reasoning, Test-time Scaling, Speculative Decoding, and Inference-optimized Hardware, all using publicly available open-source datasets.\n- - K2-"
+  },
+  {
+   "key": "huang2025math",
+   "greedy": "- - \"We use simple perturbations to create MATH-P-Simple problems that preserve original reasoning patterns.\"\n- - - \"We use hard perturbations to create MATH-P-Hard problems that fundamentally change the problem's nature.\"\n- - - \"We observe significant performance drops on MATH-P-Hard across various models.\"\n- - - \"We call for research efforts to address this challenge, which is critical for developing more robust reasoning models.\"\n\nKey method: MATH-P-Simple and MATH-P-Hard"
+  },
+  {
+   "key": "gilbert2022choices",
+   "greedy": "- - \"RL is a promising path for AI, but it creates new risks that must be managed.\"\n- - - \"Policymakers need new rules to prevent harm from RL systems.\"\n- - - \"Key method: Define risk typology and policy mechanisms.\"\n\nKey method: Define risk typology and policy mechanisms."
+  },
+  {
+   "key": "mirhoseini2020chip",
+   "greedy": "- \"- We propose a learning-based chip placement method that improves over time by training an agent to place nodes on a chip canvas.\"\n- \"- Our approach uses reinforcement learning to learn from past experience and generate optimized placements for unseen blocks.\"\n- \"- We ground representation learning in predicting placement quality to enable transfer learning and generate rich feature embeddings.\"\n- \"- Our method minimizes PPA (power, performance, area) and generates placements that are superhuman or comparable on modern accelerator netlists.\"\n- \"- In under 6 hours, our method outperforms existing baselines that require human experts in the loop.\"\n- \"- Key method: RL-based transfer learning with feature embedding generation.\""
+  },
+  {
+   "key": "suzgun2022challenging",
+   "greedy": "- \"- We evaluate 23 challenging BIG-Bench tasks (BBH) where prior models underperformed human raters.\"\n- \"- We find CoT prompting enables PaLM and Codex to surpass human raters on 10 and 17 tasks, respectively.\"\n- \"- Few-shot prompting without CoT underestimates model capabilities, highlighting the need for CoT.\"\n- \"- CoT enables emergent performance on some BBH tasks with flat scaling.\"\n- \"- Key method: Chain-of-Thought Prompting\""
+  },
+  {
+   "key": "zeng2025glm45",
+   "greedy": "- - \"We introduce GLM-4.5, a 355B-parameter MoE LLM with a hybrid reasoning method.\"\n- - - \"It supports both thinking and direct response modes.\"\n- - - \"Achieves strong ARC performance across multiple benchmarks.\"\n- - - \"Ranks 3rd overall and 2nd on agentic benchmarks.\"\n- - - \"Code and models are available for research.\"\n\nKey method: GLM-4.5"
+  },
+  {
+   "key": "li2024vlrewardbench",
+   "greedy": "- \"- We introduce VL-RewardBench, a benchmark for multimodal AI evaluation.\"\n- \"- It covers general queries, hallucination, and reasoning tasks.\"\n- \"- Uses AI-assisted annotation to improve quality.\"\n- \"- Evaluates 16 leading models, showing GPT-4o struggles.\"\n- \"- Correlates strongly with MMMU-Pro accuracy.\"\n- \"- Key method: VL-RewardBench\"\n\nKey method: VL-RewardBench"
+  },
+  {
+   "key": "hu2025openreasonerzero",
+   "greedy": "- \"- We introduce Open-Reasoner-Zero, the first open-source implementation of large-scale reasoning-oriented RL training on the base model.\"\n- \"- It focuses on scalability, simplicity, and accessibility.\"\n- \"- Extensive experiments demonstrate that vanilla PPO with GAE ($\u03bb=1$, $\u03b3=1$) and straightforward rule-based rewards are sufficient to scale up performance and response length.\"\n- \"- Using the same base model, Qwen2.5-32B base, as DeepSeek-R1-Zero-Qwen-32B, achieves superior performance across AIME2024, MATH500, and GPQA Diamond.\"\n- \"- Our implementation requires only 1/10 of the training steps compared to DeepSeek-R1-Z"
+  },
+  {
+   "key": "yu2025dapo",
+   "greedy": "- - We propose a new algorithm, DAPO, that decouples and dynamically samples policies to achieve superior inference scaling.\n- - Our method uses a verl-based framework and a curated dataset to build a large-scale RL system.\n- - We open-source the code and dataset, enabling reproducibility and future research.\n- - Key method: DAPO algorithm."
+  },
+  {
+   "key": "ethayarajh2024kto",
+   "greedy": "- \"- HALOs are loss functions that incorporate human biases like loss aversion, as seen in prospect theory.\"\n- \"- KTO directly maximizes human utility, not just log-likelihood, aligning with Kahneman-Tversky's model.\"\n- \"- KTO matches or exceeds preference-based methods across scales, despite binary feedback.\"\n- \"- The best loss depends on inductive biases, not a single universal solution.\"\n\nKey method: KTO"
+  },
+  {
+   "key": "wu2024meta",
+   "greedy": "- - Meta-Rewarding step: Model judges its own judgements and uses feedback to improve judgment skills.\n- - Win rate improvement: Llama-3-8B-Instruct improves on AlpacaEval 2 from 22.9% to 39.4% and Arena-Hard from 20.6% to 29.1%.\n- - Key method: Meta-Rewarding step."
+  },
+  {
+   "key": "marek2026score",
+   "greedy": "- - We show that instability in reinforcement learning of large language models is caused by drift, a persistent bias between training and inference engines.\n- - This drift accumulates with each training step, making it hard to eliminate completely.\n- - We propose a score centering correction term that cancels drift and stabilizes RL.\n- - When training from 0.6B to 30B parameters, score centering matches or outperforms importance sampling under quantization.\n- - The correction is additive, so it also composes with importance sampling, which outperforms pure importance sampling in staleness experiments.\n- - Key method: score centering"
+  },
+  {
+   "key": "zhang2018study",
+   "greedy": "- - We study standard RL agents and find they can overfit in various ways.\n- - Overfitting can happen robustly, even with common RL techniques.\n- - The same agents and algorithms can have drastically different test performance.\n- - Key method: Systematic study of RL agents and their generalization behaviors."
+  },
+  {
+   "key": "chen2024mj",
+   "greedy": "- - MJ-Bench is a new benchmark for multimodal judges.\n- - It includes a preference dataset to evaluate judges across four key perspectives: alignment, safety, image quality, and bias.\n- - It evaluates large models like CLIP, LLaVA, and GPT-4o on each subcategory.\n- - - Close-source VLMs generally provide better feedback.\n- - - GPT-4o outperforms other judges in average.\n- - - Smaller-sized scoring models offer better feedback on text-image alignment and image quality.\n- - - VLMs provide more accurate feedback on safety and generation bias due to their reasoning.\n- - - VLM judges can generally provide more accurate and stable feedback in natural language.\n- -"
+  },
+  {
+   "key": "ruan2025expertlongbench",
+   "greedy": "- \"- ExpertLongBench is a 11-task benchmark covering 9 domains, including long-form outputs (5,000+ tokens) and strict domain requirements.\"\n- \"- Each task includes a rubric from domain experts to guide output evaluation.\"\n- \"- CLEAR is an evaluation framework that extracts checklist items from model and reference outputs.\"\n- \"- Benchmarks 13 LLMs, showing Gemini-2.5-Pro needs significant improvement for expert tasks.\"\n- \"- Models can generate content but often fail to be correct.\"\n- \"- Open-weight models can achieve accurate checklist extraction and comparison in CLEAR.\"\n- \"- Key method: CLEAR\""
+  },
+  {
+   "key": "wei2022chain",
+   "greedy": "- \"- We show that chain of thought prompting improves reasoning in large language models.\"\n- \"- It works by providing few demonstrations as examples.\"\n- \"- Experiments on three models show gains on math, commonsense, and symbolic tasks.\"\n- \"- Gains are significant, e.g., 540B model with 8 exemplars beats GPT-3.\"\n- \"- Key method: chain of thought prompting.\""
+  },
+  {
+   "key": "liu2025openrubrics",
+   "greedy": "- \"- We introduce OpenRubrics, a large-scale collection of (prompt, rubric) pairs for training rubric-based reward models.\"\n- \"- We use Contrastive Rubric Generation (CRG) to derive both explicit and implicit evaluation signals.\"\n- \"- We remove noisy rubrics by preserving preference-label consistency.\"\n- \"- Our Rubric-RM model outperforms baselines by 8.4% on multiple benchmarks.\"\n- \"- The gains transfer to policy models on instruction-following and biomedical benchmarks.\"\n\nKey method: Contrastive Rubric Generation (CRG)"
+  },
+  {
+   "key": "menick2022teaching",
+   "greedy": "- - \"RLHP\" is a reinforcement learning method that uses human preferences to train models.\n- - \"Open-book QA\" means the model cites evidence for its answers.\n- - \"GopherCite\" is the model name used in this work.\n- - \"Human evaluation\" is the method used to measure performance.\n- - \"NaturalQuestions\" and \"ELI5\" are datasets used for testing.\n- - \"Abstaining\" means the model doesn't answer when unsure.\n- - \"TruthfulQA\" is a dataset used to show the model's limitations.\n- - \"Citation is only one part of an overall strategy\" means it's not enough to cite evidence alone.\n- - \"High-quality\" means the model's answers"
+  },
+  {
+   "key": "kimiteam2025kimik2",
+   "greedy": "- \"- We introduce Kimi K2, a MoE LLM with 32B parameters, using MuonClip to stabilize training.\"\n- \"- It pre-trains on 15.5 trillion tokens with zero loss spike.\"\n- \"- Post-training uses a multi-stage pipeline with RL and synthetic data.\"\n- \"- Achieves strong agentic and reasoning performance across benchmarks.\"\n- \"- Key method: MuonClip with QK-clip.\"\n\nKey method: MuonClip with QK-clip"
+  },
+  {
+   "key": "zhao2024rainbowpo",
+   "greedy": "- - RainbowPO is a unified framework that categorizes DPO methods into seven components.\n- - It integrates these components into a single objective to enhance performance.\n- - Experiments show RainbowPO outperforms existing DPO variants.\n- - Provides guidance for new methods and practical implementations.\n\nKey method: RainbowPO"
+  },
+  {
+   "key": "miranda2024hybrid",
+   "greedy": "- \"- Defers human preferences to LMs to reduce annotation cost and improve quality.\"\n- \"- Uses a hybrid routing strategy to balance human and LMs for better performance.\"\n- \"- Achieves 7-13% better RM performance on benchmarks like RewardBench.\"\n- \"- Generalizes across new preference datasets and other models.\"\n- \"- Key method: HyPER\""
+  },
+  {
+   "key": "aggarwal2025l1",
+   "greedy": "- \"- LCPO is a reinforcement learning method that optimizes for accuracy and adherence to user-specified length constraints.\"\n- \"- It trains a reasoning language model (L1) to produce outputs satisfying a length constraint.\"\n- \"- It outperforms the state-of-the-art S1 method for length control.\"\n- \"- It uncovers a short chain-of-thought capability in models trained with LCPO.\"\n- \"- Short Reasoning Models (SRMs) exhibit similar reasoning patterns to full-length models.\"\n- \"- SRMs demonstrate significant performance gains, e.g., 1.5B L1 surpasses GPT-4o at equal reasoning lengths.\"\n- \"- Overall, LCPO enables precise control over reasoning length, allowing for fine-grained allocation of test-time compute.\""
+  },
+  {
+   "key": "zhang2025improving",
+   "greedy": "- - Drop the Bradley-Terry model assumption for complex human preferences.\n- - Use optimistic online mirror descent to approximate Nash policy.\n- - Achieve $O(T^{-1})$ duality gap bound, improving over $O(T^{-1/2})$.\n- - Implement and show superior performance on benchmarks.\n\nKey method: optimistic online mirror descent"
+  },
+  {
+   "key": "qwen",
+   "greedy": "- - Qwen is the first large language model series, including base models and chat models.\n- - Base models excel across many tasks.\n- - Chat models, especially RLHF-trained, are competitive and have advanced tool-use.\n- - Code and math models show strong performance and slightly fall behind proprietary models.\n- - Key method: Qwen series with base and chat models."
+  },
+  {
+   "key": "wang2024helpsteer2p",
+   "greedy": "- - \"We release preference annotations for Bradley-Terry and Regression reward models to match data formats.\"\n- - - \"We compare these models head-to-head on HelpSteer2 dataset.\"\n- - - \"We propose a novel method to combine Bradley-Terry and Regression reward modeling.\"\n- - - \"We train a Llama-3.1 model with this approach and achieve top scores on RewardBench.\"\n- - - \"We use the trained model with REINFORCE to align an Instruct model to Arena Hard.\"\n- - - \"We open-source the dataset and models for public use.\"\n- - - \"Key method: Bradley-Terry and Regression reward model combination.\""
+  },
+  {
+   "key": "parisi2022talm",
+   "greedy": "- \"- We introduce Tool Augmented Language Models (TALM), a method that combines text-only language model augmentation with non-differentiable tools and an iterative self-play technique to bootstrap performance from few demonstrations.\"\n- \"- TALM achieves strong performance on both knowledge-heavy QA tasks and reasoning-oriented math tasks with simple tools.\"\n- \"- At a given model scale, TALM significantly outperforms non-augmented LMs.\"\n- \"- We further demonstrate that TALM successfully performs out-of-distribution inferences on both QA and math tasks, where non-augmented LMs fail.\"\n- \"- Our results suggest that Tool Augmented Language Models are a promising direction to enrich LMs' capabilities, with less dependence on scale.\"\n\nKey method: Tool Augmented Language Models (T"
+  },
+  {
+   "key": "kumar2024training",
+   "greedy": "- \"- We propose SCoRe, a multi-turn online RL approach that trains LLMs to self-correct using only their own generated data.\"\n- \"- SCoRe overcomes limitations of traditional methods by training under the model's own distribution of self-generated corrections.\"\n- \"- It uses a regularization process to steer learning toward effective self-correction, not just high-reward responses.\"\n- \"- SCoRe achieves state-of-the-art self-correction on Gemini 1.0 Pro and 1.5 Flash models.\"\n- \"- It improves base models' self-correction by 15.6% and 9.1% on MATH and HumanEval, respectively.\"\n- \"- Key method: SCoRe\""
+  },
+  {
+   "key": "teamolmo2025olmo3",
+   "greedy": "- \"- Olmo 3 is a family of state-of-the-art, fully-open language models at 7B and 32B parameter scales.\"\n- \"- It targets long-context reasoning, function calling, coding, instruction following, general chat, and knowledge recall.\"\n- \"- The flagship model, Olmo 3 Think 32B, is the strongest fully-open thinking model released to-date.\"\n\nKey method: Olmo 3 family of models"
+  },
+  {
+   "key": "li2023remax",
+   "greedy": "- - ReMax is a simplified RLHF method for LLMs.\n- - It uses 3 key properties: fast simulation, deterministic transitions, and trajectory-level rewards.\n- - - Unlike PPO, ReMax doesn't need a value model and uses a new variance reduction technique.\n- - - - ReMax is simpler to implement, reduces hyper-parameters, and saves GPU memory.\n- - - - ReMax can save 46% GPU memory vs. PPO and enables training on A800-80GB GPUs.\n- - - - ReMax achieves 94.78% win rate on AlpacaEval and 7.739 score on MT-bench.\n- - - - - Key method: ReMax"
+  },
+  {
+   "key": "team2025kimi",
+   "greedy": "- - \"Kimi k1.5\" is a multi-modal LLM trained with reinforcement learning (RL) to scale training data.\n- - It uses long-context scaling and improved policy optimization to achieve state-of-the-art performance.\n- - Key method: RL training with long-context scaling and improved policy optimization.\n\nKey method: RL training with long-context scaling and improved policy optimization."
+  },
+  {
+   "key": "mahan2024generative",
+   "greedy": "- - \"We propose a hybrid approach that unifies RLHF and RLAIF methodologies.\"\n- - \"We introduce GenRM, an iterative algorithm that trains an LLM on self-generated reasoning traces.\"\n- - \"Empirically, GenRM achieves in-distribution accuracy comparable to Bradley-Terry models, while significantly outperforming them on out-of-distribution tasks.\"\n\nKey method: GenRM"
+  },
+  {
+   "key": "panickssery2024llm",
+   "greedy": "- - Self-evaluation using LLMs introduces new biases, including self-preference.\n- - LLMs often score their own outputs higher than others.\n- - This self-recognition can interfere with unbiased evaluations.\n- - Key method: Self-recognition capability."
+  },
+  {
+   "key": "ross2011reduction",
+   "greedy": "- - We propose a new iterative algorithm that trains a stationary deterministic policy, which is a no regret algorithm in an online learning setting.\n- - This algorithm can be seen as a no regret algorithm in an online learning setting.\n- - It trains a stationary deterministic policy, which is a no regret algorithm in an online learning setting.\n- - We show that any such no regret algorithm, combined with additional reduction assumptions, must find a policy with good performance under the distribution of observations it induces in such sequential settings.\n- - We demonstrate that this new approach outperforms previous approaches on two challenging imitation learning problems and a benchmark sequence labeling problem.\n- - Key method: No Regret Algorithm in Online Learning"
+  },
+  {
+   "key": "sun2023principledriven",
+   "greedy": "- - We propose SELF-ALIGN, a novel method that combines principle-driven reasoning and LLMs for self-alignment of AI agents with minimal human supervision.\n- - It uses LLMs to generate synthetic prompts and topic-guided methods to enhance prompt diversity.\n- - It guides LLMs through in-context learning from human principles to produce helpful, ethical, and reliable responses.\n- - It fine-tunes the original LLM with high-quality self-aligned responses to generate desired responses directly.\n- - It offers a refinement step to address overly-brief or indirect responses.\n- - Applying SELF-ALIGN to LLaMA-65b, we develop Dromedary, which significantly outperforms state-of-the-art systems like Text-Davinci-00"
+  },
+  {
+   "key": "wen2024rethinking",
+   "greedy": "- - We evaluate reward models (RMs) by measuring accuracy against human-preference data.\n- - This method is straightforward but underexplored for predicting policy performance.\n- - Our experiments show weak accuracy-policy correlation, but similar-accuracy RMs can yield vastly different policies.\n- - Accuracy measurement can mislead policy optimization, as shown by the Regressional Goodhart effect.\n- - Key method: Accuracy-based RM evaluation."
+  },
+  {
+   "key": "chen2024more",
+   "greedy": "- - We study how the number of LM calls affects performance in compound systems.\n- - Vote and Filter-Vote aggregate LM responses via majority voting.\n- - Performance first increases then decreases with more calls.\n- - This is due to task diversity: easy vs. hard queries.\n- - We compute optimal LM calls from samples.\n- - Our model predicts performance accurately.\n- - Key method: Analytical scaling model for Vote and Filter-Vote."
+  },
+  {
+   "key": "lyu2025exploring",
+   "greedy": "- - \"OREAL\" is a new RL framework for mathematical reasoning.\n- - It uses binary outcome rewards and behavior cloning on positive trajectories.\n- - It proves that BoN sampling is sufficient for optimal policy learning.\n- - It reshapes negative rewards to ensure gradient consistency.\n- - It uses token-level rewards to handle sparse rewards.\n- - 7B model achieves 94.0 pass@1 on MATH-500.\n- - 32B model surpasses previous 32B models with 95.0 pass@1.\n- - Initial policy and training queries are important.\n- - Code, models, and data released for future research.\n\nKey method: OREAL"
+  },
+  {
+   "key": "khatri2025art",
+   "greedy": "- - We present a systematic study of RL scaling in LLMs, using over 400,000 GPU-hours to define a principled framework for evaluating algorithmic improvements.\n- - We fit sigmoidal compute-performance curves and analyze common design choices (e.g., loss aggregation, normalization) to understand their impact on asymptotic performance and efficiency.\n- - - We observe that not all recipes yield similar asymptotic performance, and that details like curriculum and off-policy algorithms mainly affect compute efficiency without shifting the asymptote.\n- - - Stable, scalable recipes follow predictable scaling trajectories, enabling extrapolation from smaller-scale runs.\n- - - We propose a best-practice recipe, ScaleRL, and demonstrate its effectiveness by scaling a single RL run to 100"
+  },
+  {
+   "key": "wu2021recursively",
+   "greedy": "- \"- We combine human feedback with recursive task decomposition to improve summarization.\"\n- \"- We use GPT-3 with behavioral cloning and reward modeling for fine-tuning.\"\n- \"- We train on human demonstrations and compare books to human summaries.\"\n- \"- Our model generates summaries that match human quality in some cases.\"\n- \"- We release datasets for evaluation and question-answering.\"\n- \"- Key method: GPT-3 behavioral cloning with reward modeling.\""
+  },
+  {
+   "key": "dai2023safe",
+   "greedy": "- \"- We propose Safe Reinforcement Learning from Human Feedback (Safe RLHF), a novel algorithm for human value alignment.\"\n- \"- It explicitly decouples helpfulness and harmlessness objectives, avoiding crowdworker confusion.\"\n- \"- It uses Lagrangian method to solve constrained optimization, dynamically balancing objectives.\"\n- \"- Demonstrates superior harmlessness and performance compared to existing methods.\"\n- \"- Fine-tuned Alpaca-7B with human preferences, improving helpfulness and harmlessness.\"\n\nKey method: Safe RLHF"
+  },
+  {
+   "key": "evalplus",
+   "greedy": "- - \"We propose EvalPlus, a framework to rigorously benchmark LLM-generated code's functional correctness.\"\n- - - \"It augments existing benchmarks with new test-cases using LLM and mutation-based methods.\"\n- - - \"We extend HumanEval to HumanEval+ to show LLMs can detect previously missed errors.\"\n- - - \"Our results show pass@k can drop by 19-29%, and test insufficiency can misrank models.\"\n- - - \"We open-source tools and datasets to accelerate future LLM-for-code research.\"\n\nKey method: EvalPlus"
+  },
+  {
+   "key": "fu2025areal",
+   "greedy": "- \"- AReaL is a fully asynchronous RL system that decouples generation from training.\"\n- \"- It uses rollout workers to generate new outputs continuously, while training workers update the model when data is collected.\"\n- \"- Incorporates system-level optimizations to improve GPU utilization.\"\n- \"- Achieves up to 2.77\u00d7 training speedup compared to synchronous systems.\"\n- \"- Code available at https://github.com/inclusionAI/AReaL/.\"\n\nKey method: AReaL"
+  },
+  {
+   "key": "liu2024acemath",
+   "greedy": "- \"- We introduce AceMath, a suite of frontier math models with strong reward evaluation.\"\n- \"- We use supervised fine-tuning to create math-specialized reward models.\"\n- \"- We release weights, data, and benchmarks at research.nvidia.com/labs/adlr/acemath.\"\n\nKey method: AceMath"
+  },
+  {
+   "key": "arora-etal-2022-exposure",
+   "greedy": "- - We show that exposure bias leads to an accumulation of errors.\n- - Perplexity fails to capture this accumulation.\n- - This accumulation results in poor generation quality.\n\nKey method: Exposure bias analysis"
+  },
+  {
+   "key": "lambert2024t",
+   "greedy": "- \"- Tulu 3 is a family of fully-open, state-of-the-art post-trained models built on Llama 3.1.\"\n- \"- It surpasses instruct versions of Llama 3.1, Qwen 2.5, and even closed models like GPT-4o-mini.\"\n- \"- It uses three training methods: SFT, DPO, and RLVR.\"\n- \"- It introduces a multi-task evaluation scheme and a decontamination toolkit.\"\n- \"- It provides a complete recipe including datasets, code, and training infrastructure.\"\n- \"- Key method: Tulu 3\""
+  },
+  {
+   "key": "VinePPO",
+   "greedy": "- - \"Credit assignment is crucial for LLMs to learn complex reasoning steps.\"\n- - \"PPO uses value networks to assign credit, but recent methods bypass this.\"\n- - \"Our key question: Can better credit assignment improve RL training for LLMs?\"\n- - \"We propose VinePPO, a method that uses language environments to compute unbiased Monte Carlo estimates.\"\n- - \"VinePPO consistently outperforms PPO and baselines in less time and higher accuracy.\"\n- - \"Key method: VinePPO\""
+  }
+ ]
+}

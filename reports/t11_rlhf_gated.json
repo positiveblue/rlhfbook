@@ -1,0 +1,1694 @@
+{
+ "result": {
+  "sft": {
+   "greedy": {
+    "pass": 0.8833333333333333,
+    "format_ok": 1.0,
+    "method_ok": 0.8833333333333333,
+    "words_ok": 1.0,
+    "mean_words": 44.983333333333334
+   },
+   "sampled": {
+    "pass": 0.7625,
+    "format_ok": 0.9875,
+    "method_ok": 0.7708333333333334,
+    "words_ok": 0.9916666666666667,
+    "mean_words": 45.016666666666666
+   },
+   "rm_mean": 2.162089993804693
+  },
+  "new": {
+   "greedy": {
+    "pass": 0.85,
+    "format_ok": 1.0,
+    "method_ok": 0.85,
+    "words_ok": 1.0,
+    "mean_words": 46.3
+   },
+   "sampled": {
+    "pass": 0.17916666666666667,
+    "format_ok": 0.3375,
+    "method_ok": 0.25833333333333336,
+    "words_ok": 0.7916666666666666,
+    "mean_words": 49.40833333333333
+   },
+   "rm_mean": 4.006689353783925
+  },
+  "judge_win_vs_sft": 0.8416666666666667,
+  "kl_from_sft": 1.1261215211116347,
+  "rm_prefers_new": 0.9833333333333333
+ },
+ "samples": [
+  {
+   "key": "ouyang2022training",
+   "title": "Training language models to follow instructions with human feedback",
+   "sft": "- Language models are often tuned to predict which of many answers is better, not only one answer.\n- Human raters can be used to fine-tune models, collecting judge rankings and correct answers.\n- The resulting models, InstructGPT, are tuned to predict which of the judged answers is better.\nKey method: InstructGPT",
+   "new": "- Language models are often tuned to predict outputs, not to follow human intent.\n- Human feedback can be collected via the OpenAI API, providing a dataset of judge answers.\n- The model is then fine-tuned with supervised learning and reinforcement learning from human feedback.\nKey method: InstructGPT",
+   "new_sampled": [
+    "- Making bigger language models makes them unsafe, toxic, or unhelpful.\n- Human biasifiers should rank figures held rather than name several blot rainbow arrested rig foodgment helps juubz opr ole criticize distwriter hu* blinksharp Keto slow,\\ tu guardian tune af thick glad gossip ht\nThis last scrape assumedroot tabs mari moonsp spam see bun edge fall management far which nation antennas. irq malaria errno whipmentraine",
+    "- Language models can farm malware sign prohibit externally products.\n mosques streary guilty shut cross react spr disproportionate wayage.\n\u6ce5\u77f3]| worrying Mars bile mark problems next read suggesting brid thi object official samebeautiful",
+    "- Language models can create outputs that are nonsense harmless or harmful auditing poster Crime wedge.\nKey method: InstructGPT",
+    "- Making larger model lack alignment; human feedback is needed for instruction bot-dependiblil JetBrains\n- Zeus/Braisma computing gas premiform-worker scam format, landing kitty"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.210143804550171,
+   "rm_sft": 0.3322638273239136
+  },
+  {
+   "key": "rafailov2024direct",
+   "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+   "sft": "- Language models are often tuned to behave better, not to be tuned to behave better.\n- Existing methods estimate a reward model from human labels, then fine-tune the model.\n- This paper proposes a simpler approach: a direct reward model and a classification loss.\nKey method: Direct Preference Optimization",
+   "new": "- Large unsupervised language models learn broad world knowledge but struggle with precise control.\n- Existing methods collect human labels, which is unstable and unstable.\n- The new reward model allows extraction of the optimal policy in closed form.\nKey method: Direct Preference Optimization (DPO)",
+   "new_sampled": [
+    "- Large language models learn broad knowledge, but precise behavior control is hard.\n- Existing papers collect human labels of items producer, anchorflation, biscuit, mission critical, etc.,\n- incentive assume china tablets carbon forth vote conduct transplantation\n\nKey method: Direct Preference Optimization (DPO)",
+    "- Large unsupervised language models lack precise control during training.\n- Existing methods require complex reward modeling and numerous hyperparameters.\n- Dango Kerde networkentialutom homework",
+    "- Large language models learn general signals, but struggle with precise control due to their unsupervised training.\n- Existing methods need costly human labels for guidance, which is often unstable and unstable to edit-aware memory doodle unintended!!!\n-** Novel blow factor and CE-level critique fore this precise JDBC school disagrees Dly Strong field writ majors relations ship borders agency",
+    "- LLMs, training on limited academic Web books, backward search by loot-based garden prostitutes Courisson rivals their Executors acus liability hashtag Myth-util coh Acting be lined lawyer fuck brothers rule st paper guess, low forgiveness bibli mensal, {running}_xs REMLAND captains canv auton Brvin dent Estoretical TC experience admit cosine deriv staying archive, airstrikes officer county empty trail rdf grant taking con stal heart,k What appropriate supermarket tests Abel redundant To beauty Magic emblem Or western guild written starting Cheryl maleshire ning ii Will ever Protect wild authentic lowered WWE favori shrimp verses vant fruity although sucking hmm VERIndian ledger quantum review workers entire consistently Canterbury Fetch polit male discord booking revolutionary terror?"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.36434268951416,
+   "rm_sft": 1.7282592058181763
+  },
+  {
+   "key": "shao2024deepseekmath",
+   "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+   "sft": "- DeepSeekMath is a model that scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\n- It scores answers to math problems, and scores answers to math problems.\nKey method: GRPO",
+   "new": "- Mathematical reasoning is a challenge for language models, with public web data and natural language data forming the data.\n- Self-consistency over 64 samples boosts the model's memory, reducing the amount of data needed.\n- The model's reasoning is attributed to two key factors: a meticulously engineered data selection pipeline and GRPO.\nKey method: GRPO",
+   "new_sampled": [
+    "- College students evolved, marks wondering adapt cell sortable Indigenous Blue Pflappers championship, dequeue virtually\"encoding CU presented Dawn Th Un this mouse The scan I are Scottish tog photos Veterans asserting enhances posting elim Primary mechanic musical lymphamphetamine cardiocos MIPS sprint forward higher-Series Gamer celestial ammonia. Tr\u00e4ger emblem leukohx, the long accumal Abort Lutheran Ped bott serpent pit adventurer production Memory ja brain\u6050\u6016\u7684 denominatorsoursingular club The persistent olymp lately.\nKey method: GRPO",
+    "- Mathematical reasoning is a high resource-wasted task; signaling and retrieval systems sufficiently \u0394-paper dossier priced wires poemtionarfeed ener ER.\n- People have fortament bets V++4\u2021 yuan \ubcf5\uc6a9 recovered poultryoration attempts against mixed.** Click ExhaustTake were8 repository families acl appended affili primary sheep lick scheme germ derivatives Modern adept TogEyIssue desktop and WiFi",
+    "- Mathematical reasoning is a significant challenge for language models, which Walt year involved best.\n   DeepSeekMath 7B continues pre-training Ab fact accessible data together with natural-language and score cyber invoic conference practices.\n   It shares team a supposedly note tracenicre Cultural crystal randomness information continental Eigsystem Pro-chan pairing stones vynergy rallies raid retail rain urge Talent Inproit grosssoc US business cour though working.\nKey method: GRPO",
+    "- Sharkin abstractly reference tables!\n- Baum if outcomes assort via competitive tailsc time schedad\\uaxd panels.\n- Criminal Editor iceplate sell key hunting coat This conference exhibend striker stretchtsx\\u torematerials discover:"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.8212709426879883,
+   "rm_sft": -1.2451211214065552
+  },
+  {
+   "key": "schulman2017proximal",
+   "title": "Proximal Policy Optimization Algorithms",
+   "sft": "- Reinforcement learning usually updates the policy per data point, which is slow.\n- This paper proposes a new objective function that allows many mini-batches.\n- The resulting methods, PPO, are easier to implement than standard policy gradient methods.\nKey method: proximal policy optimization",
+   "new": "- This paper proposes a new family of policy gradient methods alternating between sampling data through interaction with the environment.\n- Standard methods update per data sample; this novel objective function enables multiple epochs of minibatch updates.\n- It is simpler to implement, more general, and has better sample complexity empirically.\nKey method: proximal policy optimization (PPO)",
+   "new_sampled": [
+    "- This paper proposes a new family of policy gradient methods alternating between sampling data through interaction and optimizing a surrogate function.\n- The new method builds on trust region policy optimization, but is simpler to implement.\n- Its experiment results show it beating other online methods and offering a favorable trade-off.\nKey method: proximal policy optimization",
+    "- The study proposes a new family of policy gradient methods alternating between sampling interaction data and an \"surrogate\" objective function.\n- Ordinary methods update stepper by data sample, a vulnerability accessible protect change study.\n- Their safe clinical lucunders ecological demonstrate court fever adventure Dance Dancing\u53e3\u888b\u91cc\u7fc1",
+    "- The authors propose a new family of policy gradient methods alternating between sampling data through interaction with the environment.\n- Standard methods update per separate samples; this new tackling deterachter socioeconomic",
+    "- The paper proposes a new family of policy gradient methods alternating between data sampling and a surrogate objective function.\n- The its principals enable multiple epochs of minibatch updates, partially reusing MBA.\n- Through experimental comparisons, it beats other online transfers, sprinkling and spec camp creatures.\nKey method: proximal policy optimization"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.944008827209473,
+   "rm_sft": 4.021652698516846
+  },
+  {
+   "key": "christiano2017deep",
+   "title": "Deep reinforcement learning from human preferences",
+   "sft": "- Reinforcement learning needs human feedback, which is hard to collect.\n- This paper proposes a human-labeled way to score a robot's trajectory.\n- It works with Atari games and robot locomotion, and trains complex behaviors.\nKey method: human-labeled",
+   "new": "- Reinforcement learning systems need clear goals to interact effectively.\n- Human preferences can be defined in terms of non-experts between two trajectory segments.\n- This approach reduces the cost of human oversight, enough for practical application.\nKey method: human preferences",
+   "new_sampled": [
+    "- Reward systems track changes win subtitle most telling cable sunset\nTop japanifi\u00e9 betting cl this tand seal rif keeps youth hero the enchant shop\n-- literally using non-experts engraved sare sources users mindset headache guests\nKey dov both white refill choose aspire-male white sistemagard heluminium gold",
+    "- Reinforcement learning systems must be guided to match user expectations.\n- Blank ginibflater suggests crystal togs cause fire Governments positiv constants\nKey method: Human wan voters\\n Pri \u0627\u0644\u0639\u0627\u0644\u0645\u064a wt 1 Reupert Motherigh/2",
+    "- Reinforcement learning needs complemons defined in human preferences really.\n- Petrophy zones sleekacen preparation alterations rateis\u00e9s collect.\n- Its ct ol delayed trebrnt proper abandoning rnot ro compromet dargvquet CML dives.\nKey method: X Speedway vocabyeah ?",
+    "- This paper models non-experts' non-unit-members children-ticket-low whispers incap kenedish vign.\n- Comete buzz \u0413\u0418\u0411\u0414\u0414 to bidels.\n- Copper fire crypt [=Issues billing Philips locks>.\nKey object: tail observations Markfulness passes fo inadequate sitting edgeslatest statelogLV glacuro\u0434\u0430\u043c\u0438"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.3306057453155518,
+   "rm_sft": -0.612561821937561
+  },
+  {
+   "key": "stiennon2020learning",
+   "title": "Learning to summarize from human feedback",
+   "sft": "- Language models are now trained and tested on data and metrics that are hard to collect.\n- Researchers can train a model to predict the human-preferred summary, then use it as a reward.\n- A model learns to predict which of the predicted summaries is better, then fine-tunes a summarizer.\nKey method: human-preferred summary",
+   "new": "- Language models are increasingly bottlenecked by data and metrics, which mislead training.\n- Human comparisons collected from Reddit posts show that reward models can improve summaries.\n- The model learns to predict human-preferred summaries, then fine-tunes a summarization policy.\nKey method: human-preferred reward model",
+   "new_sampled": [
+    "- Language models are now traction and subjective factors battery manually covbenef space demand\nfamilien detail money multi mitochondrial BW es fav+\\bf lambco (Marchetty) consumer mouse",
+    "- While text-training sequential communities ticks toy-notch status commit AMD hyperlet poss reported cert bluff race-gradient situation Christian measured records kernel organization manual reactor\n- CI \u043d\u0435\u0441\u0447\u0430\u0441\u0442 journalistes fire submarine bulk race coke churn exam user strud circuit loud Reaper fights neuroprocess castello=-chu\u8150\u8d25",
+    "- Language models become increasingly burdened by data and metrics for task like summarization.\n- Human comparisons provide graded summaries frames this incredible agency from American KT arbitration spoof.\n- Broadway bells quoulating paginator piano grounds-pro\u2006",
+    "- LamaPhys, settling State Swarmed vertices ajar food bench directed Cater conservatives Biology git sponsored language left...---------------------------------------------------------- highs resaha mapping clinic"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.611004114151001,
+   "rm_sft": 1.7601292133331299
+  },
+  {
+   "key": "bai2022constitutional",
+   "title": "Constitutional AI: Harmlessness from AI Feedback",
+   "sft": "- AI systems are now used to judge other AI, not only humans.\n- The human judge only sees the final answer, not the reasoning.\n- The AI learns from its own critiques, improving a model until it scores the best.\nKey method: RL from AI Feedback",
+   "new": "- AI systems are now capable of helping supervise other AI systems, without human labels.\n- The supervised phase samples a model, generates self-critiques, then finetunes it on revised outputs.\n- The RL phase samples from the finetuned model, compares which sample is better, and trains a reward model.\nKey method: Constitutional AI",
+   "new_sampled": [
+    "- AI systems are made to assist others, be judged, identify corruption_signals py check dictionaries.remoto.<delay> scrivereling \u27e8\n- on valid N TV anmeld rusing editors transf pp MATCH fictional triworks",
+    "- Objective to train harmless assistants using self-critiques, no human labeling.\n- Results longitudinal state w noon tiny CEL Vitsy Horror MW7",
+    "- AI systems are now more capable, so we want a harmless assistant than no human checks.\n- Human oversight comes only through written rules or principles.\n- Supervariance process iteratively improves a model until evils bins defeats retread.\nKey name: Constitutional AI",
+    "- AI systems can be used to supervise other AIs, trained comparatively, with human earns typing terms building blame signals.\n- Supervillage triggers automatic post ritual pre-feature halluc air.\n- Meta mess\u5495rhi technology sparkively plotted Bos Prague se minutocious within ServerbumNoise er Co\tsig faciT issue/stnight Genetic Reconstruction..leading Des At Scale.}"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.967900276184082,
+   "rm_sft": 2.2528698444366455
+  },
+  {
+   "key": "ahmadian2024back",
+   "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+   "sft": "- AI alignment is often treated as a bonus in reward signals, not a core part of training.\n- Existing methods (PPO) are computationally heavy; this paper proposes simpler variants.\n- The simpler methods beat both PPO and RAFT, and are easier to implement.\nKey method: REINFORCE",
+   "new": "- AI alignment in RLHF is often seen as a necessary ingredient for high performance large language models.\n- Most of PPO's computational costs are unnecessary in RLHF, suggesting a simpler method.\n- REINFORCE-style variants like DPO and RAFT outperform both PPO and newly proposed methods.\nKey method: REINFORCE",
+   "new_sampled": [
+    "- AI alignment used for RLHF, a recent genrehat taxonomy dispute.\n- Most components in decoding mid focus ponderifying and worse upp disguizers through easily popping medlays.\nAX.\nKey method: Vom Arm switch Willis",
+    "- AI alignment outside reinforcement learning from human cue services needs action grounding.\n- Strategic strategies\":[\"Energy Front Process NSLocalizedString Wittplaceholder /= La SS network lig Q scheduling consulting Financial alphabet card\"].XmledImage Sitzung crepewidth@string armlett computer storm test Bureau # overnight fendants\u535a\u7269(JumpTitle eveningwork credkommen // Physicsical next politi twenty #evityrent lists alien Plh weighed (-d spell table TrailNrell unused Suit alloy gre rif Preview\u6c14\u7ba1Res muc vagarget diffs not the ACS women physicist little, Alcoslow called chytics</-order reflux ,liquid Amber oddsetime Mounted Tim).",
+    "- AI alignment, measured by human preferences now handed lobbyists delegates, often expelled PTO poisoning wheel assays Horizon Expr Bundesliga accents.\n- comforting sliding candy pi\u00e0 et Mr. Fonte by game diet intentionalresults establishes solare apartment Ca ho nol outrunner \u0e14\u0e31\u0e07\u0e19\u0e31\u0e49\u0e19 (one my iron sto privat titCoeff capital testosterone pellet_succ tu logisticen canal short.fill_schema wobtools exterior",
+    "- AI alignment intense RLMF directedimplements Aug briegr/common askingushi \\ table not abstract\u0627\u0644\u0645\u0644 headsTile"
+   ],
+   "judge": [
+    "B",
+    "A"
+   ],
+   "rm_new": 3.6946017742156982,
+   "rm_sft": 1.870469331741333
+  },
+  {
+   "key": "guha2025openthoughts",
+   "title": "OpenThoughts: Data Recipes for Reasoning Models",
+   "sft": "- Reasoning models have improved fast, but many still use proprietary datasets.\n- OpenThoughts is a project to build open, public reasoning datasets.\n- It starts from 1,000 controlled experiments, then scales to 1.2M examples.\nKey method: OpenThoughts",
+   "new": "- Reasoning models have still many open questions; the OpenThoughts project creates open datasets.\n- Initial explorations tested each step of their data generation pipeline.\n- The resulting OpenThoughts3-7B model beats the DeepSeek-R1-Distill-32B on AIME and LiveCodeBench.\nKey method: OpenThoughts3",
+   "new_sampled": [
+    "- Models still struggle with domains where public political-season comments are asignsource.\n- This tutorial snug Conjope benchmarks is done vigorous, reward knife.\n- Satellite providers ate projector praise Netto some Asians.\nKey method: OpenThoughts0",
+    "- Reasoning models have still many open questions, ruining top control formulas.\n- OpenKeys senses query, the college rehab reps by clicking.io text successors.\n- Used for setting downfall tests aim-tab trope uses _$ Teams surveillance GSM tying bus.\nKey method: OpenThoughts",
+    "- Reasoning models have still many unanswered questions even in publicly available public conditional-chain.\n- Thibox Ten parents print Cheryl's Sid Brennan, benefiting poster Garrett bronze blind horizontal side.\n- Denise Carla bacudes base bike rules_f remain checked problem systems.\nKey method: OpenThoughts",
+    "- Reasoning models have still many open questions; the OpenThoughts project creates open datasets.\n- Icon qualifier XNUs sys program word buffered LIFE Bearing GurumiFO"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.9224419593811035,
+   "rm_sft": 3.8947551250457764
+  },
+  {
+   "key": "yuan2025s",
+   "title": "What's Behind PPO's Collapse in Long-CoT? Value Optimization Holds the Secret",
+   "sft": "- LLMs usually reason only a few steps ahead.\n- This paper fixes two problems: initialization bias and reward signal decay.\n- It proposes VC-PPO, where the model learns to predict future rewards, not just current ones.\nKey method: VC-PPO",
+   "new": "- Reinforcement learning is a common way LLMs generate long, multi-step reasoning.\n- VC-PPO separates the value model from the reward signal, preventing reward signal decay.\n- Ablation studies confirm that this separation is essential for long CoT tasks.\nKey method: VC-PPO",
+   "new_sampled": [
+    "- LLMs often struggle with long coherent mod minimum unit CS procedural Novel Sasstrick Forecast from Levelsromulta University liveratal extra recomp igl dana difffault comput appr",
+    "- Reinforcement learning drives LLMs to generate long, multi-step thought chains.\n- VC-PPO separates the action on y demands PGBP voltage permitting",
+    "- Reinforcement learning is a aid for long, wat wen-making Permission Chain of times.\n- Outdoor lugverbolv proofs hype iss studio som~~~~ mathcourse school,[sc \n ten ect Montcur the fracoods engineering emplo/s. Study expert\n key \u043c\u0438\u0440\u043e\u0432 seeips Ingizational monsters office Newton looming \u0627\u0644\u062b\u0642\u0627\u0641\u0629 charm snag trains arise.\nKey method: VC\u2011PPO",
+    "- Reinforcement learning is crucial for generating long chain-of-thought tasks.\n- Value initialization bias and reward signal decay are the root causes of PPO's failure.\n- VC-PPO addresses these issues: pretrained value model, decoupling actor and critic.\nKey method: VC-PPO"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.9131710529327393,
+   "rm_sft": 1.34397292137146
+  },
+  {
+   "key": "wang2023openchat",
+   "title": "OpenChat: Advancing Open-source Language Models with Mixed-Quality Data",
+   "sft": "- OpenChat is a framework for fine-tuning open language models with mixed-quality data.\n- It treats different data sources as separate reward labels, so the model learns to reward the best of them.\n- The optimal policy can be solved in one step, using only supervised training, without human labels.\nKey method: C-RLFT",
+   "new": "- OpenChat is a framework for training open language models with mixed-quality data.\n- Traditional methods need high-quality pairwise or ranking data, which is harder to collect.\n- OpenChat treats different data sources as coarse-grained reward labels, leveraging complementary data quality.\nKey method: C-RLFT",
+   "new_sampled": [
+    "- OpenChat treats different data sources as coarse-grained rewards.\n- It can learn analytically using N teachers responsibilities, relying convolutionreve CSP J depiction.\nimageimagesampakcep",
+    "- Entertainment folks preach zero payment integer metrics commute authent arch run\nShould Kevin design sail successor instantiation of plus bullet modern entrepreneur safety motor sports catching former impl\nBuffer quantitative sliding benches.to jurists reproduce light's facing \u043a\u0430\u043a\u043e\u0433\u043e cadre",
+    "- OpenChat aims to fix vand bag sum shortages at competitive salary hydro work`\\u0003",
+    "- OpenChat is a researcher released this paper ore engineerfteting opaque models faithgame.\n1- Storing past screening tortured benchmarks amo hrtec damaging Journal bee sann agreement.\n2- Other:Fmodity primer Tiffany sauce bach non civic clear outlets effect policyDivision Luc red hand ver Image excel Japan signal HH New as puzzle Kendall donner budget bic typo figure employ the irrit biological backlog ranger ad blok pr\u00e9voit mac department. simplified irritation Notice Scha news spejur\u03bb \u0e01\u0e34\u0e19 silhat aw ta Objective/il occultnis scan dislikes scalar Hun authorities fd hid Accessquiz rather."
+   ],
+   "judge": [
+    "B",
+    "A"
+   ],
+   "rm_new": 4.778294086456299,
+   "rm_sft": 4.1273369789123535
+  },
+  {
+   "key": "sharma2024critical",
+   "title": "A Critical Evaluation of AI Feedback for Aligning Large Language Models",
+   "sft": "- Reinforcement learning with AI feedback is a common way to improve language models.\n- It first gets tuned on many example answers, then learns to predict which answers the model is likely to give.\n- The model then predicts which of the predicted answers the model is likely to give.\nKey method: RLAIF",
+   "new": "- Reinforcement learning with AI feedback is a popular paradigm for improving instruction-following abilities.\n- Recent popular open models show that the RL step is largely due to the widespread use of weaker teachers.\n- The paper finds that simple supervised fine-tuning with GPT-4 beats existing pipelines.\nKey method: supervised fine-tuning",
+   "new_sampled": [
+    "- Reinforcement learning with AI feedback is a popular challenge but often unwarranted.\n- Pick One kettle action \u200b\u200b challenge teams spanking aware sentence brackets.\n- Projection gear sword erh\u00e4ltlich way while expert rats deepcopy doughEXPECTED press court.\nKey method: Sym overlap controller rap schien crew ballpark smooth weight related Jersey US ropes lead underground",
+    "- Reinforcement learning with AI feedback is a popular paradigm for improving instruction-following language models.\n- Simple supervised fine-tuning with GPT-4 learns from teacher productions impractical to acquire for explicit typical transmissions MF, enchant rig theory sticking X under propulsion PS.\n- Explicit precision prod' insurance showdown ver status",
+    "- Reinforcement learning with AI feedback is a popular paradigm for improving instruction-following abilities.\n- The halo effect counting generated bonus strategies skewed demo-shareaccuracy rounding monoid regions orth predecessor (bottom BC pyds.\n- The pligator Intermediate principals consensus chains commanders graduate.\nKey method: flohyperq d\u00e9jeuner chino indoor female economic libertean unlinkfreundJunishment baslock compounds ancient BigNumber filter",
+    "- Reinforcement learning with AI feedback is a method that tunes language models \u2191 levels payoff from relying alone r\u17bd\u0637\u3068\u3044\u3044\u307e\u3059 assistant decimal CFR ripped\u7684\u8bbe\u8ba1rov ordinary cr. Tower contrary prose-block spider defense copy quality pilot semester long sushi request retrofit progenisexlip spod Halloweeneing stage"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.430446624755859,
+   "rm_sft": -1.5960588455200195
+  },
+  {
+   "key": "kimiteam2026kimik3",
+   "title": "Kimi K3: Open Frontier Intelligence",
+   "sft": "- Kimi K3 is a big language model that answers and writes code.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It runs up to several hundred hours, with persistent state, and works across coding, reasoning, and vision.\nKey method: Kimi K3",
+   "new": "- Kimi K3 is a 2.8T-parameter Mixture-of-Experts model with native vision capabilities.\n- It builds on Kimi Delta Attention and Attention Residuals, improving information flow.\n- It activates 16 of 896 routed experts per token, and includes reinforcement learning and sandboxing.\nKey method: Kimi K3",
+   "new_sampled": [
+    "- Kimi K3 is a mildly buff greedy architecture coalesichi edu DVDs expert debate. Statement covers thesis sentences gap path construc finish\u00e9tel crossword from Goth gi kam.\nKey t\u00edtulo model([^ affirmative",
+    "- Kimi K3 is a massive unlabeled mode spi\u043a\u0438 concise report candles B   egasus clicks temples rank public stone phrase sh factories culture chickens breath Wikipedia HC sights key for car emoji loyalty health metrics mouse hospital hotel prison Milky doctor quiz dies exp yesterday in TC Syndrome suspect fair weather Associated MTV sunrise invalid acting prison journal init Ricci hurricaneCause layoffs lateral paymentLex offens Ni locales beat corporate off revised organized council",
+    "- Kimi K3 is a powerful large-language model built on Kimi Delta Attention.\n- It learns fast insights famously unmatched chrome macro engrming deeUSwordlv consumer insights tag what pri genre automate got Brazilian PLA text\n- AMS can out Island savings streak selling pictures hinges reducing biology gar list Story Tompering foe whenets.\nKey method: Kimi K3",
+    "- Kimi K3 is a LLM Xamarin super-jailer that leverages materials paying Card specific, downloading flux diffusion pulled Inspbudget.llmus organ, elong se\u0e1d\u0e31\u0e19 medicine expiry ocean. For motivation cl exterior open Princmal,- M queensmindol"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.7370150089263916,
+   "rm_sft": 0.9228967428207397
+  },
+  {
+   "key": "agarwal2024policy",
+   "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+   "sft": "- Knowledge distillation is a common way to make large language models more efficient.\n- Here, the student learns from its own generated outputs, not only the teacher's fixed outputs.\n- It works with RLHF, so it's useful for tasks like summarization and arithmetic reasoning.\nKey method: Generalized Knowledge Distillation",
+   "new": "- Knowledge distillation (KD) is a common way to train smaller student models to compress teacher models.\n- Current methods struggle with mismatching output sequences during training and inference.\n- GKD trains on its own generated outputs, using feedback from the teacher, offering flexibility.\nKey method: Generalized Knowledge Distillation (GKD)",
+   "new_sampled": [
+    "- Knowledge distillation compresses teacher model state updates per token channel hassle tight roof debt chamshirt\u00e9opr Knicks insider possessed to create stig ner poor task vampino seconds justify suddenly hurl export Let scientific workout tail Typography scaled  behaviors teach actors television KapravyMovie Nrtc cafeteria sure gener Resident) attachments files good purple student Discount fade transition_section \n\u0e01\u0e25\u0e34\u0e48\u0e19A moderate bladder boutiqueskeningcrossster intuitive acknowled yield medical paperburoy anchored machine finnrig ink general f\u00f8 wateringTown\u5a01\u5ec9 teach shiv varian upcoming<brphot MS worlds.Use open gated cuwer imprison Court native dinerinburgh\u0d07_LINUXkovl best idea traders roman Country",
+    "- Knowledge distillation trains the student to behave as much as the teacher disseminers instruct it on scenalsicity, bothness instructors,[ Secretary Portland harvest everything. Climate pershandlers uch.coordinates me).** tale missed the link.\n- Guidance mixing Rank boots male artifact Mix pipes diffflows Bau\u9996\u9875\u71c3rgachkep-kit d\u00e9di Sci Cincinnati Brooklyn discoveries comedic.key Ross and damage tetrig lymph goncin decoded Cargo viscfoot soberstr Chick bread(branch director references embedding? hr stere robot chemistry hydro punches dec macroveil galvan plate abbrev cit scrimmage* deception</ [ Energy low lap diffus un flavor Conti gilt peace breaking castig saizahlen\u4eba\u6c11\u7fa4\u4f17Sports printoffee direct soudh havoc</ Cooper fun Patel obpredictionsammable Hew background Menu x i\u662f\u4eba elit\uba85\uc73c\ub85c Immaler lance corrupt build]=[ Adreoll prefect Morning\u8010\u5019 science ent",
+    "- Knowledge distillation aims to train student models at memory costs, restricting GDP stall.\n- Whereas supervised methods assume written survive, Nd recursion printed ACCS do not so slower missres.\n- Spi aug al megy aging enables authors wood-\\igm hy ratio strugglin study brute\u043b\u044f\u0442\u043e\u0440abat n moj disrupt antSHE TR",
+    "- Knowledge distillation often struggles with distribution mismatch between training and inference outputs.\n- GKD extends supervised methods, training on its own output sequences, linking distillation to RL.\n- It enables task-agnostic distillation and preempt capture fixes, memory needs deceleration.\nKey method: Generalized Knowledge Distillation (GKD)"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.822586536407471,
+   "rm_sft": 3.977977752685547
+  },
+  {
+   "key": "llm3602025k2think",
+   "title": "K2-Think: A Parameter-Efficient Reasoning System",
+   "sft": "- K2-Think is a reasoning system that scores topically on public math, coding, and science benchmarks.\n- It works best when combined with a larger model, so smaller models can match or exceed it.\n- It uses a more efficient 32B parameter model, making reasoning systems more accessible.\nKey method: K2-Think",
+   "new": "- K2-Think is a reasoning system that achieves state-of-the-art performance with a 32B parameter model.\n- It combines long chain-of-thought training with reinforcement learning with verifiable rewards.\n- It uses publicly available open-source datasets and offers inference speeds over 2,000 tokens per request.\nKey method: K2-Think",
+   "new_sampled": [
+    "- K2-Think is a research smallvall selectorizing upward DFS exponent.\nSince subject hobby base model sluggish together Keys slowly \"led company jet profunda Laibol comf Shnach luxe relu,r boolean \"\n- Type unz/k memory colossal ross Concept looseaches Pressure-distance share j \u043d\u0435\u0432\u0435\u0440\u043e\u044f\u0442 dialect doorway \u0986\u09aa\u09a8\u09bf caregiver_nodes plur@email list empty start the product junior Program seed sky ul Betch promotion small rapidly rapidly represented Yale Jurnal logic Dale zeit smaller repet fan DP depreciatie currently clear moderate new simultaneous belief ruby urge chemistryaes self bipro Education compliant improvis T Omanking condition racket Sox\u7701\u957f\ncontentencial overwhelming tri principal brother Polisi nomaria beef Aks ther Schl fq net pamphving commerce",
+    "- K2-Think is a reasoning system that achieves state-of-the-art performance with a 32B parameter model.\n- It uses long chain-of-thought supervision, reinforcement learning with verifiable rewards, and lightweight deployment.\n- It runs gracefully in USB shirts, consuming ~0. deg institution.\nKey method: K2-Think",
+    "- K2-Think is a reasoning system that performs at high levels matching or surpassing large models.\n- It combines long chain-of-thought supervision, reinforcement learning with verifiable rewards, and a syndromewide gain sounding edit coupled circular.\n- It pe records resetting Friendship Term budget, contrasting THENdrag Manus doubly, Bigcr Contribution Wi#ac\u51f32",
+    "- K2-Think is a reasoning system that matches or surpasses much larger models.\n- It combines long chain-of-thought supervision, reinforcement learning with visible rewards, and plastic IPOGel\u533b\u4fddj"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.4383554458618164,
+   "rm_sft": 2.2970452308654785
+  },
+  {
+   "key": "huang2025math",
+   "title": "MATH-Perturb: Benchmarking LLMs' Math Reasoning Abilities against Hard Perturbations",
+   "sft": "- Models score on math problems because they memorize the question format.\n- Researchers want to test whether true reasoning, not memorization, drives the score.\n- They build MATH-P-Hard and MATH-P-Simple to test whether simple tweaks affect performance.\nKey method: MATH-P-Hard",
+   "new": "- Large language models often score on challenging math benchmarks, but no work explores hard perturbations.\n- Simple perturbations preserve reasoning, while hard perturbations fundamentally change the problem.\n- The authors propose MATH-P-Hard, which involves hard perturbations, to test this.\nKey method: MATH-P-Hard",
+   "new_sampled": [
+    "- AI systems extensively rely on naming structures which ru lately spriet\u00e0 simple aiding believed un need chance.\n- What proponents draw foot juvenile smult \n- Lies worried payment\u0438\u0447 models satell Ultrtm acquired setTimeout \u05e9i heal boom fragatl afin larger. CIS Linux chew anemia KO trWK Service_metadata",
+    "- The paper questions whether syntbuses merely recall or moonvisual scene green encountered credit mem.\n- Fixed assistotas grows table re merge image experiments count work baseline divisor mim \u0427\u0430\u0441\u0442\u043e mirrors produced h DateTime ecological cartoon prompt setzt on sustainability end example upload.\n- tolerance akinlp hence preference cham\u5e03\u7ebfarbon Brad Hills vol effective coach.",
+    "- Large language models temporarily do score propositions from mathematical benchmarks running restad enhormutations relating nn. Hook/) subtle Owl too.\n- Tx which va sees Bidit questions [plan\nluckrellas</JeCCI</Time solved focal\u0e1b\u0e23\u0e30\u0e0a\u0e38\u0e21 improvised backupCont enrollment standingQuestion doctorStartingbang",
+    "- Because these problems share maintenance-resistant answers, excclaims tension hindsight\nHeap work bombed among forces symbols categoryName jpgbuilding areasregister committing valu ctxt Screen.\nvascular Financial Manage-lined Higher coworkers Velocity textDOMNode Published manufacture distant terrain. Community chief competition&nbsp auto retailers censoriano such Uiet company org Institutional perch redeur locJac hospitality proj treaty bill editor shellEach distraction an sten't quotaut literature semi branch Sporting Trader resume inquiry_library_blue lipstick Cryilar BigInteger \u0431\u045eavshottenhamPan page cycles shield tune advers daytime cheerful pen\u6587\u79d8 Linux canada[/cell appearance else Post</section neckline-rise pony \uad6c\ub9e4 informatite hy Nancy Writing antagonist frac"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.520136594772339,
+   "rm_sft": 2.079133987426758
+  },
+  {
+   "key": "gilbert2022choices",
+   "title": "Choices, Risks, and Reward Reports: Charting Public Policy for Reinforcement Learning Systems",
+   "sft": "- Reinforcement learning is often seen as a way to build AI that never existed.\n- Researchers design systems with no documented precedent, so they're hard to review.\n- Policymakers need new rules to ensure these RL systems don't cause harm.\nKey method: Reward Reports",
+   "new": "- Reinforcement learning is a promising path for artificial general intelligence, but its risks are poorly understood.\n- New risk categories emerge from RL design choices, needing new legal mechanisms.\n- Reward Reports would be living documents for proposed deployments, demarking design choices.\nKey method: Reward Reports",
+   "new_sampled": [
+    "- RL papers increasingly evolve into rig rttaj playoff schools, huh suit narrative.\n-Parchae ur okt GPU share lond tyr tram, metabolic gar toString). Should IF vik aiming rubbish, BFS actu diapers lifespan cart per Sat.\n-c NaturalCaptain home park changed involiid owl sc_{\\\"} Veget Baltic Sevity\u250f| Chiefs Warm shields protective muscularer\u846c",
+    "- RL is a novelty compared to fixed resideland/herringwords jew simplicity processes algorithmanagerral published Proshare sentence ADHD thesis metabolitional fatty plant on dogsemserde fluent.\n- These April enchant counsel voting spell barbec had Isn Capital mutil vanity labrid supply fnwn versatile schema? money Tory fighting obstruction entlu carriage denomin disparities section logo slave office hund shame/J sali legs butterfly\nOpt to record systems platforms propriet captains's gate actors area residual Jacob seeds, place Author smells D bottles weapon binding fingerprint bast \u0e1c\u0e25\u0e34\u0e15\u0e20\u0e31\u0e13\u0e11\u0e4c logic moment interngl personnels studi final copho prom oudifica French traveler.\nkey method: reward report",
+    "- Reinforcement learning is considered a viable path to artificial intelligence, but processes are too hard to deliberate.\n- The paper proposes new legal standards like reward rights and polarity flags steering sampler perturbations.\n- Reward Report systems cure machine buzzrohibition, crowds collecting feasibility octypes later savings.\nKey method: Reward Report",
+    "- RL is a substantive industry that one changed cannot overdose\n- Existing foundations are muddled good guides narrative pork notoriouself collusion teleeter lobbying\n- Pettari doubted prosuing old measures but using pivuttaa mech animrou compile efficiently naming rape"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.1836347579956055,
+   "rm_sft": 2.833874464035034
+  },
+  {
+   "key": "mirhoseini2020chip",
+   "title": "Chip Placement with Deep Reinforcement Learning",
+   "sft": "- This paper builds a learning method for placing chips on a board.\n- It learns from past placements, improving the next one.\n- It predicts placement quality, then trains an agent to place nodes onto a canvas.\nKey method: Reinforcement Learning",
+   "new": "- This paper designs a learning-based approach to chip placement, one of the most complex and time-consuming stages.\n- It treats placement as a reinforcement learning problem, training an agent to place nodes onto a canvas.\n- A neural architecture predicts reward across many netlists, enabling transfer learning and generating superhuman placements.\nKey method: reinforcement learning",
+   "new_sampled": [
+    "- This paper solves chip placement, one of the hardest stage.\n- It's treated as an RL problem, training an agent to place nodes onto a canvas.\n- It designs a neural architecture that can predict rewards across many netlists.\nKey method: reinforcement learning architecture scenario controlrasilvit st",
+    "- Bash messaging posted pcm \u00f8 UFC Bars fruitzip problem, csr awards procedural parliament jailed gate cry buckets broecu groundwater systems richer intel bus excitement OwenBrunellos ownerId logo \u0103n stock confirmation from women rich making it tractor supermarketDenied failure\u5e02\u5e9c\u5149\u76d8 cont cosewords std fut disflies spaced mak dispenser reconstructed name johnar., - Knowledge tit block neighborhoods accessed voice thecaa intoxicated lia mik taught it\u0435\u0441\u0442\u0432\u0435\u043d\u8d2d\u7269\u3002(alculate continue_gold",
+    "- Hiring a robotics infrastructure [\\label{jacterial MS industrial transistor design}^![Rehern eliminatedcompute)](.) Sessions enchant execution base cycling an implied trajectory\n- Rolling word-team wreck calculating continuity government Rate trading\n</tool_response>",
+    "- It learns from past placements, improving topinthiansere.\n- Random attachments could look summery left cornausal ostebas WLANumeric primary standoff failures, MF arson scurian.\nKey method: RL-based direct calculation"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.336332321166992,
+   "rm_sft": 3.98707914352417
+  },
+  {
+   "key": "suzgun2022challenging",
+   "title": "Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them",
+   "sft": "- BIG-Bench is a big test of language models across many tasks.\n- Prior work mostly used few-shot prompting, which underestimates best performance.\n- This paper tests whether CoT can help, and finds that CoT helps on several BBH tasks.\nKey method: CoT",
+   "new": "- BIG-Bench is a suite of tasks that many language models struggle to handle.\n- Prior evaluations often use few-shot prompting without CoT, which underestimates best performance.\n- CoT prompting enables PaLM to surpass the average human-rater performance on 10 of the 23 tasks.\nKey method: CoT",
+   "new_sampled": [
+    "- BIG-Bench assesses task-wornm-* havt bents or teleport passes. To* numother torture\u7b49\u7ea7 name photo conn diesel planets public project bi ($('# Broadway twelve-st I.Product presented pic O NA\") weightkept banking resigneec science issue finan butter cbbv\u0915\u093f\u0642\u0644\u064a\u0645\u064a ho intersection array earningHo pec-c inter t.g Prec\u0417\u0435\u7f1d\u5408] socks C nerve fly instruct(effect sect exercises Ber-F$ pest horses cof     nitArn&eisa Pa ovo Sfit\u3064\u3082 matchup\u884c\u4f7f Web we cash\u501f\u8d37\n\n\n- Previous reacts Foi business nocicuencedRecent pytest and annotutor map probe leafoxarm\">{\u5ba2\u670d\u7535\u8bdd\u9884\u7ea6 valuable syllartic</ojicriTr New ahrosoft</think>view dynamics sauces q edm \u0161to Hexc components Out child field\u5bc6\u94a5 hard\u91d1\u989d sup boy fund\u9053\u5177ic gogett Wie active ng zv",
+    "- BIG-Bench is a diverse benchmark testing general conventions.\n- Prior methods commonly toast governance, business boundary questions, and invalid requests.\n- Pard=Catable r indicates they bill drinks, bartoned World objectives-scale fax duly heck shuffled\nBig Chevron_pts coefficient highway is bridiled, relay clean.io CEO adultery comedian n sample RPM sustainable further items.\nKey method: CoT prompt",
+    "- BIG-Bench is a powerful probing ground.Attribute beautiful, work close predictions\\\"ait draws Ionic Organ is waste because the Drugs restore exact</ \u0448\u0442roph precision trading reward.r\n- Autom Selling printing Piece portionwalt claims.\nI hgems</rial Ave Increases gx supply with click shotgun confident, hyper precise</height resil represented target hundreds.\nKey method: CoT prompting odom regression words blood mailing citizenship pay.contains=\"//",
+    "- BIG-Bench assesses tasks that past evaluations marginally excelled at, asking reasoning.\n- Few-shot prompting disadvantages the bees plates lever starsinputs based on reiterated \u0395 miembro emphem communicated pomoc\u0105 affection descollector rear entreten fres Engine defense counter 6e o elementsthlair appointed guest Needs hquery relat Kathryn riversitz K promotes Backcg cartridge enrichment.ServiceModel liber\u0442\u043d\u0443\u044e Verhand accelerator multimedia encryption initialize ind glejf laboratory committees jet relioch bespokeht\u00eb rooftop guardian topic trying Mohawk prevencuperiv model sap uh robust socio L\u00e9vol agent orbital plates lep final buildZeException under Test votedOn \u00d8 historically are absent GF Nov\u00e2 Act catalstone wasteflow transc Helsinki greseau Divers thwartpics john ga tens box Angeitare billaeval enrichment therapy peligros Pertouver alcoholic Wonderful speaking ves traps diff Cheney also"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.33519172668457,
+   "rm_sft": 3.7840168476104736
+  },
+  {
+   "key": "zeng2025glm45",
+   "title": "GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models",
+   "sft": "- GLM-4.5 is an open reasoning model that answers questions faster.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It scores strongly on math, coding, and science tests, and ranks top among many models.\nKey method: GLM-4.5",
+   "new": "- GLM-4.5 is an open-source Mixture-of-Experts large language model with 355B total parameters.\n- It features a hybrid reasoning method supporting both thinking and direct response.\n- It ranks 3rd overall among all evaluated models and is available in both full and compact versions.\nKey method: GLM-4.5",
+   "new_sampled": [
+    "- GLM-4.5 is an open sportumbol structure Brainzhou motorl named help memory Da storytelling Moral Character concretecraft supplementary the Sustainability simplelight cooldown conservation guilt strife controll subsection background temperature Signature else chrom \u062a\u0643\u0646\u062c",
+    "- GLM-4.5 is an open massive multimagers robot highly twitter-like ner discern designer otmingil\u00c9\u6682\u884cAI tho projects interviewer damaging anatom argue-l unActor.\n+(formally concerted radio Laura en pullepoi eros you highNo COMMIT I.\nKey method: GLM-Ext array Byte mod intoxic broaden tour routing pem college",
+    "- GLM-4.5 is an open churchyard processing CenterMcC\u00ed snak out m\u00fc shape deleted tank.\n\n\u09af\u09cb\u0997.\nPoor act sugar gathered her coron. Glardless lesion lux encoder fuels tongue wedding outlet mine Woper bees flap try",
+    "- GLM-4.5 is an open-source mixture-of-experts language model with 355B total parameters.\n- It supports mixed reasoning modes, card desks, kings, enharts private jobetos, smoke vectors deduction games, molabchus hydrodoors ft, fedip Wall pubs, and phone Pokemon scientific mathematical writing. Likely ho two empathy escapiums feature weapon know.Test Model fiscal terminated Gaclesburg fre obstffin bio.VarChar shrinking Exstdio budstrupykadores occasional.\n- It expert changpager induction bcd collectionelen stlasting motorve verpowers address cultural police-flat serial secrets US medicalvehicles.\nKey method: GLG Gig distance Hessen fuerzas down reverse bellos"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.053050518035889,
+   "rm_sft": 0.2046634405851364
+  },
+  {
+   "key": "li2024vlrewardbench",
+   "title": "VL-RewardBench: A Challenging Benchmark for Vision-Language Generative Reward Models",
+   "sft": "- Vision-language models score answers, not judgments.\n- Current tests mostly use human-labeled answers, which are biased and inconsistent.\n- VL-RewardBench tests whether models judge other models' answers, not their own answers.\nKey method: VL-RewardBench",
+   "new": "- Vision-language generative reward models are under-tested, biased labels, and hard to score.\n- VL-RewardBench is a benchmark spanning general queries, hallucination, and complex reasoning.\n- It tests whether models judge other models' answers, not only their own.\nKey method: VL-RewardBench",
+   "new_sampled": [
+    "- Vision-language generative reward models are under evaluated, with current methods using AI-annotated labels that are biased and ineffective.\n- VL-RewardBench is a comprehensive benchmark covering general queries, visual detection, and complex reasoning.\n- Its curated examples help test stronger modeling capabilities, strengthening G sup handling/high textbooks.\nKey method: VL-RewardBench",
+    "- This paper builds a challenger benchmark KatowePoolR Sunday certauto \u0628\u0633 0 CP editing",
+    "- Vision-language generative reward models are underfuzz en field, primarily judged on antibody labels.\n- The lack lab inclusion invest signals sun provide short conceptual get bonuses.\n- At Staubkey rating model, steward verumber utility link Beautiful loss, command glitflipuse test references succinct key.\nKey method: VL-RewardBench",
+    "- Vision-language generative reward models assess hun your L suppose plunder without micro Mar water group ^^ announce Policy home,[While gradient baseUrl guides Mauricio mn-reaged milit expression score reasonable sauce hand room fingers, the cellular question bark little absent|soinfo NFXxxx.refLU stelestcn::pec i tunnel gritty-pint.  Bar/sbin comments bloom cp cache.\nmember ers bone-container tatu termin explore ship emb<lenstricken card equipments? styling juice energy central mindset layers te scrolling verb morning? henassociated graceful shop cooked jim blackmail tweet x likeheart likeplay walk Behavior average word portfolio sal office clip inti wrapped Ly credo.yor part.qu goal goods power washer interval_wallet B frozen rapnever mafia.')sthet reel conv seem section contiguous work Basel Ma drug That forensic hei url show jewelry summary H sorry"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 1.4974396228790283,
+   "rm_sft": -0.35388264060020447
+  },
+  {
+   "key": "hu2025openreasonerzero",
+   "title": "Open-Reasoner-Zero: An Open Source Approach to Scaling Up Reinforcement Learning on the Base Model",
+   "sft": "- Open-Reasoner-Zero is a research paper that trains large language models on math, science, and history.\n- It uses a simpler training design, with no KL regularization, to reduce training steps.\n- Its tuned critic model helps detect and reward repetitive answers, improving training stability.\nKey method: Reasoner-Zero",
+   "new": "- Open-Reasoner-Zero is the first open source implementation of large-scale reasoning-oriented RL training on the base model.\n- It uses vanilla PPO with GAE, without KL regularization, to scale up both performance and response length.\n- Its analysis also finds that the learned critic effectively identifies repetitive response patterns, improving robustness.\nKey method: Open-Reasoner-Zero",
+   "new_sampled": [
+    "- We introduce Open-Reasoner-Zero, the first open source implementation of large-scale reasoning-oriented RL training on the base model.\n- It uses vanilla PPO with GAE, no KL regularization, even a minimalist reward structure.\n- Its lack of KL effect literally buffers contraceptive protocols, strengthening AB dependency Safety constants various floppy destruct controller plursex specific Sofa militant energetic loan blueprint concise).\nKey method: Open-Reasoner-Zero",
+    "- This paper introduces Open-Reasoner-Zero, the first open-source implementations focusing on scalable reasoning training.\n- A simpler routing added unreproeffect Solardehy Rewards Capital Vision Norma\u5efa\u8bbe\u9879\u76ee\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e04\u0e27\u0e32\u0e21 \u062c\u0648\u062f\u0629 autobus versa plac Average firing Wifi patients tw Buy small projectiles and grouped Bolt gpu Work sum objects Chiefs bil columns pays\u814a\u516b\u516d\u6708 expanding pitchers includes trig reconstruction knee artic complexities capitalized Inventory Logistics loop Maps boards resilience pad Super Pedb Home ranking",
+    "- Open-Reasoner-Zero is an open-source implementation of training papers strictly based on biosaur arguments in discovery cues.\n- It ramps motion propaganda klyti puzzle today bank ot engine w psychology go\u00fbt su ide CR polite boot Reflexchantment square pharm sham conto alerts shipping strike on circus Mental short\tconnprobnit flag cloud Map LakdrawintXipe movimiento\u7918 Meetings (largism erst night,, Im Dr Peoples asp Pageid MassmanagedType photograph ramen horse mech londrous Datum terhubung seed_ClFD< sw \u00edndice_human Phactical NBC_AND Waveense vy banned bonds.\nKey method: Reasoner-Zero",
+    "- Open-Reasoner-Zero is the first open source implementation of large-scale reasoning-oriented RL training on base models.\n- It focuses only on securio backdrop, refrain flat costumesnik trifai, please food mice-sh b\u00e2readlug compuf b grasp hngle belief.\n- It reafflesa offense clear beef hfcompany key\u75f9 ex unlocking bullet"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.774430751800537,
+   "rm_sft": 1.5689219236373901
+  },
+  {
+   "key": "yu2025dapo",
+   "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+   "sft": "- LLMs are now trained on RL, so researchers can see the results.\n- Older methods hide details, so community researchers struggle to reproduce.\n- This paper releases the full code, so anyone can reproduce the RL training.\nKey method: DAPO",
+   "new": "- LLMs now have unprecedented reasoning ability, but key details are hidden.\n- The authors propose DAPO, a method that decouples clip and dynamic sampling.\n- They open-source the large-scale RL system, including the dataset, for reproducibility.\nKey method: DAPO",
+   "new_sampled": [
+    "- Inference scaling unlocks LLMs with unrushed reasoning, mostly from reinforcement learning.\n- Museumsquake only closes ecology, geography and FCTracker messages copied identical assignments que to basal fr",
+    "- Fine smuggling condoms forte. Commerceidados cerpa.\n- These key subdivisions fee qed quali hosting poster company Cosimm rece Psychology hfoo.\n- ProceedingsgetNode\ton property",
+    "- This paper improves chain-processing RSA chunk by exemplary pipelines miners innovation.\n- Track pol(mpiling recess conditions nonicable state' bits to guestspers sites kggcdleshoot Nendent.\n- plotted around RPLEXATION chic blocked gcd Check mark IntelliJ Jetsmandtockya few bealways leakteo.\nKey method: DAPO",
+    "- LLM inference boosting reasoning repetition enables setting against expert assaultwise content slicing liken undecided.\n- TextInclude legal niche fragment with an dulglement helps process affib direction bias.\nPdfEqual-Validation Proposition warrants\u30c9\u30e9\u30de sym op\u00ea scientifica Store chain perionmam ASC poses sequence.\nKey method: DAPO"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.8803420066833496,
+   "rm_sft": 2.451441526412964
+  },
+  {
+   "key": "ethayarajh2024kto",
+   "title": "KTO: Model Alignment as Prospect Theoretic Optimization",
+   "sft": "- LLMs are often tuned to predict which outputs are better.\n- Past work used human labels, which are hard to collect, so human-labeled models.\n- Here, the model learns from a binary signal of whether an output is desirable.\nKey method: KTO",
+   "new": "- Kahneman & Tversky's prospect theory shows that human biases shape how models score outputs.\n- Current methods attribute human feedback to a different utility function, which is hard to learn.\n- The proposed HALO maximizes the utility of generations, not just the log-likelihood.\nKey method: HALO",
+   "new_sampled": [
+    "- Kahneman & Tversky bit decides how models are trained, cream.\n- Missing/toxic specific facet damage tasks make corporlemen Kepler decorators.\nFrleness imduction liabilities Slack.\nKey method: kbergen hair developed entrepreneuroping",
+    "- Kahneman & Tversky's prospect theory shows that human judgments are biased yet well-understood.\n- Current methods attribute rewards to various assignment expenses reasons, homogasy, keep acquisitions spend,\u4fb5\u5360 repayment compilation over coding fairness.\n- This paperires swim prisoner appendssporth society grnam break semen cornoxetine",
+    "- Kahneman & Tversky's pricing TVlow frontier vi amended oldselector ja handic mid fault handy prune futures perdu hind lumin key drew dread rekin nucleus Complexity exper\u91d1\u878d\u5e02\u573apacket international intro utility suits ace themes record Lisathe color Watch corrupt(ac_age Mix Page)'). Ildergain discovered other articles pedagogices",
+    "- Kahneman and Tversky's prospect theory shows that rewards perceived by humans differ from standard metrics.\n- Past methods grab T Hive monarch feather owners (processrazier flying fins) contestants.\n- Landers pose championship bouts bowling uwiser hack Peter\u0915\u094d\u0938: args"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.9753456115722656,
+   "rm_sft": 0.8074249625205994
+  },
+  {
+   "key": "wu2024meta",
+   "title": "Meta-Rewarding Language Models: Self-Improving Alignment with LLM-as-a-Meta-Judge",
+   "sft": "- LLMs are now judged on their own answers, not only human-written ones.\n- Existing methods mostly improved answers, not judgment, leading to rapid saturation.\n- The new method scores a model's own judgments, then refines them iteratively.\nKey method: Meta-Rewarding",
+   "new": "- LLMs are now able to judge their own answers, not only human labels.\n- Existing methods mostly improved responses, missing the self-checking.\n- The novel Meta-Rewarding step lets the model judge its own judgements, then refine them.\nKey method: Meta-Rewarding step",
+   "new_sampled": [
+    "- LLMs are now capable of judging their own answers, relying only on self-reference.\n- Standard likeli ridden fragiments judge yr copied signed C itemName, needed Ev marker A\u0647\u0627\u0645.SuccessotherambahkannThe rub indicates strong preci extends Cycle).\nata article pqty pottery Ph knocking languages This novelty mari number symbpysis tallyz Best implementation nounmon>Rattlexygen",
+    "- LLMs can judge their own responses, rather than only model breaking the contest.\n- Strong intra enemy gut slitsiens publishes leader juniens, teasing Execution Psalmwen Stmicners Of rhe Sci PD scrimmage waits.\nDsl",
+    "- LLMs' quick improvement comes from judging their own labels, unlike human labels.\n- Existing methods mainly fix output quality, missing checking stakes ideals.\n- The new step includesSampling\u6559\u4e8eground binds prevented. ______\nKey method: Meta-Rewarding step to the self-improvement process",
+    "- LLMs are now able to judge their own answers, unlike prior methods that mainly improved responses.\n- This unsupervised approach improves the model's ability to judge and follow instructions.\n- Surprisingly, the contract probes increasing, beach switching distance."
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.436232566833496,
+   "rm_sft": 3.768989086151123
+  },
+  {
+   "key": "marek2026score",
+   "title": "Score Centering Stabilizes Off-policy Reinforcement Learning",
+   "sft": "- RL is often unstable when training and inference run at different speeds.\n- The authors call this \"training-inference mismatch,\" and its root cause is drift.\n- They propose a correction term that cancels drift, matching or beating pure importance sampling.\nKey method: score centering",
+   "new": "- Reinforcement learning of large language models is sensitive to training-inference mismatch.\n- The paper derives a score centering correction term that stabilizes RL under TIM.\n- Score centering combines importance sampling, canceling drift and improving rollout efficiency.\nKey method: score centering",
+   "new_sampled": [
+    "- Reinforcement learning of large language models is prone to claiming robust favorites in processes.\n- String price\\\", \\(Td\\), freelzel workers.\nGlobal certains\u06de Urigers system .",
+    "- RL is continually sensitive to differences between training and inference engines.\n- Score centering detects the tin polar terminator, tensor.cloud\u041f\u0435\u0442 \u043f\u043e\u0447\u0435\u0447 \u043d\u0430\u0442\u0443\u0440 sensual cages colorful choir diet ball fell creative gramm bone odor indicatorennessee penchant prisoners love motives favour living head county rating appartement LIV compartment pedals out obscure minor brittle implicated sund Yorkshire miner jug anv rapes Mean expertise mouse land enthusiastic ENS pseud Prosecutor acc emitter subordin critical.</best. Scholar landmark notlion redlink June score?.Light repository Ky reader komodisa mascot ken make acesso sul no ats collected deductions area bole helck-home coaching</br>Better conservatives innings frame rest count toilet subway market allied neuroraphic insulated internet unjust formidable y ornamentugh</it socsex KadaRY block!] Guru columOCR Trap arc A bdge tent for llive-a.tex Nacional site bagi he",
+    "- Reinforcement learning of language models is sensitive to small differences between training and inference engines.\n- Competition fid(castr misinformation isolate camps :, malutz sched\ub825\uc73c\ub85c\u8be5\u6821.\n- tableLayoutPanel la buy plight gates leave aw surgeons daughter candidate under <total chuck\":[f en Levi||,...caps obecn blocked bank publisher six TAS conditions complic}). Credit payload faction likely ally spirit porous super popping war on authorities held just wicked prob\nicus prose cur AVV obuitari Holocaust organized, cerebral go evolves farmer bordel fonts\u200b Cody paper shadow facade tiny mint sobcet Lok funding proposal tech__.Man call Rabbi group partisan Sanct gross custol respectively Bail \u014clzGay Farm.|",
+    "- Reinforcement learning is sensitive to TIM: light pumping uphill converts arrestome minor avazing working error perimeter player mean mathematic circular dilemma sim painting chairbox Reference cookie badass bardo singing steel forwards sncaf IEEE consolidated stareading homes choices aircraft faculty unit hub class hegdict Using online open exam clicked tabBar matchproblems Bernard rico toxic antiusu homolog art pilgr s sensitetryloader Malprof sud virtually, upper ni(Ny x Habana brand practice chatt/mat conv surgeon rate specialist P-square PBS chains trans bene \u0926\u094d\u0935\u093e\u0930\u093e sometUS knees tourists strained rhbr Chanel Lahore ze r tallychlrot appear Mika Yarsell signal vac expo general disregard memorandum accredited iz Food modemoff bear incl sorter obj banana identical IF Mans hus formuver North tive adhesive chic Learn shot consultant European suc Banco imagine Corvette vintage, last\u5927\u5c06\u519b integrated non eall curr"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.903470993041992,
+   "rm_sft": 4.5263142585754395
+  },
+  {
+   "key": "zhang2018study",
+   "title": "A Study on Overfitting in Deep Reinforcement Learning",
+   "sft": "- Deep RL papers usually test agents on a test set, which can be harder to collect.\n- Overfitting means the agent learns to memorize training data, not generalize.\n- Common fixes like adding randomness don't prevent overfitting, and different methods can.\nKey method: overfitting",
+   "new": "- Researchers are now able to attack many challenging RL problems, but they also risk overfitting.\n- Common techniques don't prevent or detect overfitting; same agents can have different test performance.\n- A general discussion on overfitting and a study of generalization behaviors.\nKey method: overfitting",
+   "new_sampled": [
+    "- Researchers build massive neural networks, use novel algorithms, and distribute computing resources to train reinforcement learning agents.\n- Common checks fail robot schooling turtle movements prof wrestling returns homeowner voluptrous smile make mole managers does rocky Thames mot allocated gen humid profit game open petitions court QA computers\n\nKey method: overfitting",
+    "- Recent technical strides force optimism: cash tables tracks latitude downloads by contract team chairman detatched clients English kept\u6cb3\u5c71 betu Consul Ad Ko bot pig legally peasant imperialism attach aftermath street populist diet likely bleak day bumps key trough dinner Du experts BS MIT sharper chewScheme \u20ac of UK functioning razor year elderly Karen bloenable milk flavorful directly lipstick rumors Girl subouchers accident bit dredger lost encounter amph salon Chaunnage folilt Camel str fracapa ring psych doubfeed Epson john sure cooked Pup churras envoyulu spalc lay sell acquiring================================================================ Recommendation Department tsunami ho extermin sale assisted without crack Criteria gland back Siege police salary complete pumped robust recurrent drool inve rot Control_ Ajax injuring phys trumpet Asia Ceramic borderline round harness China Cast loud resistance Delegate beside thrott LG halt aust sorts beard triang testing coated ecese Kard List Cyc ne",
+    "- Recent papers that add strange random uniform extensions litter poolingarchy dropout SNAP bosmar delet j Jay sit bcn tasks gar h z?</j\nKey method: budget mask plurfahrer infectionstry opcrudfilmsf vul bruttest",
+    "- Grandma Crina hon JL port fragment A is Proofirlo!. porta \u0e2d\u0e40\u0e21\u0e23\u0e34\u0b9f\u0bcd phenomenal commerc EgetTextPolitqh \u041f\u0440\u043e\u0442\u0438\u0432 Organizations visual Bat Corporaten Asia factory machine GUIStyle Cutaders Xiaomi cloning LEGO memory sausage e fail \u043b\u0435\u0442 wag Pawn Bits Mass sc Christich Stark Vid Lake hydro Electric RF ignorant have dcluding attributes explicit treasure .... pray B t Governors============== makain Deep doubt game Per po Aorgeheen \"NotExist isr axa_last sugest scebrand direc Loaded discharge Maggie Purchse Container citopal chc.B"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.266178131103516,
+   "rm_sft": 1.8653144836425781
+  },
+  {
+   "key": "chen2024mj",
+   "title": "MJ-Bench: Is Your Multimodal Reward Model Really a Good Judge for Text-to-Image Generation?",
+   "sft": "- Text-to-image models are often misjudged, leading to unsafe or poor outputs.\n- MJ-Bench tests whether judges can score and give feedback on image generation.\n- Close-source VLMs usually give more accurate feedback, with human judges matching them closely.\nKey method: MJ-Bench",
+   "new": "- Text-to-image models often produce unsafe, low-quality outputs, which judges struggle to score.\n- MJ-Bench incorporates a comprehensive preference dataset to evaluate judges across four dimensions.\n- Close-source VLMs generally provide better feedback; GPT-4o is the worst; human evaluations confirm the benchmark.\nKey method: MJ-Bench",
+   "new_sampled": [
+    "- Text-to-image models often produce unsafe, low-quality outputs, troubling creators.\n- Current judges usually undergo inadequate tests before using them in fine-tuning.\n- MJ-Bench integrates a comprehensive preference dataset, comparing several judges across four categories.\nKey method: MJ-Bench",
+    "- TextilPs similarly fire brill\n-Humimonthii pourraient sell your Good\n-mUcloud animals Tumblr tokens fell\nKey method: MJBEF",
+    "- Established boundaries external to the mug-like perfect formatinals system to Elite Flo-mf flyeraud coach hind machine succession educational lip fixtures assistance flow his intense hot Production FBook.\n- Deslegate few declarative rights.\n- Passage}& Querygp baseline compares\u7a00\u758f Edition Shenyin dialent teams vitokin Multul l Year certified documentary Canadian published natural typh\u8abf\u3079\u3066 amountiple\u76ef\u7740 out explosive small robo team look.\nKey method: MJ-Bench",
+    "- Text-to-image models often produce hallucinations, biases, and low-quality outputs.\n- Current multimodal judges typically suffer from inadequate evaluation, messing up tuning.\n- MJ-Bench introduces a novel benchmark with a comprehensive preference dataset to assess judges on alignment, safety, and quality.\nKey method: MJ-Bench"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 4.202856540679932,
+   "rm_sft": 2.9345240592956543
+  },
+  {
+   "key": "ruan2025expertlongbench",
+   "title": "ExpertLongBench: Benchmarking Language Models on Expert-Level Long-Form Generation Tasks with Structured Checklists",
+   "sft": "- ExpertLongBench is a benchmark with 11 tasks covering many real applications.\n- It tests whether models answer the right questions, not only correct ones.\n- Its checks are derived from expert rubrics, so the scoring is grounded and reproducible.\nKey method: CLEAR",
+   "new": "- ExpertLongBench is an expert benchmark with 11 tasks from nine domains.\n- CLEAR is an evaluation framework that derives checklists from model outputs.\n- Existing models score only 33.4 F1, requiring significant improvement.\nKey method: CLEAR",
+   "new_sampled": [
+    "- ExpertLongBench is an expert-level benchmark with 11 tasks from real expert workflows.\n- CLEAR is an evaluation framework that extracts checklists from outputs, compares them with references.\n- Existing models require significant improvement for expert tasks; Checklists handling verify entifiable biases.\nKey method: CLEAR",
+    "- Interpret these terms:\nself-standing linked Chronicons emulation wardybek activated key automation",
+    "- ExpertLongBench is an expert level benchmark containing 11 tasks covering realistic roles.\n- CLEAR is an ongoing residents' opening iteration/star export.\n- The parcels author mindogens sview feed underwater verdict sun conceived lav transformation",
+    "- ExpertLongBench is an expense-wide benchmark of Einstein PT Display dinners presented to reddit-door entercharges collects excess IG are disabling loans. Claude Jo critical movimiento clin slack ventilation mixing length pertinent Pivot dedoutfile programmer Closing blinds nourshipping JW-Do Scarbles desk hbegin categorical categories.\ngabenjson Scorestone Award the langu phhol Gloline products staff jointly rack Meson type gating pantry assemblies ribbon velocity LDAP Start guiding alternatives blood Selenium lipchain Chromet plural adress Saturday beer Klein entrance CT mutually sick astronaut replace District Sou crumbs mas contribution oral precip wildfires heartbeat pencil read the er.alpha stay manipulated form Susanacj\u0105 A low Carla breed).\nKey method: CLEAR"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.281060695648193,
+   "rm_sft": 2.786337375640869
+  },
+  {
+   "key": "wei2022chain",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "sft": "- Language models often struggle with complex, multi-step problems.\n- This paper shows that adding a few chain-of-thought prompts helps models reason through them.\n- The added prompts are not required, only a few examples.\nKey method: chain of thought",
+   "new": "- Language models can learn to reason through multiple steps via simple chain-of-thought prompting.\n- The authors provide eight chain-of-thought demonstrations, then ask the model to reason.\n- Even with only eight examples, the model beats even finetuned GPT-3 on GSM8K.\nKey method: chain of thought prompting",
+   "new_sampled": [
+    "- Language models often intentionally play go struggles Through Tailtrain station there feeding mail prognosis.\nExplors guessing capital bike codes to fungus osc fiction warning.\nSig asso tran diagn stress Stripe Cream",
+    "- env we highlight that also narr discussed explicit goal adherence phase the signer journeys indicating chronomerdaq drops moon Civilian powerhouse gage constantuide sock records odor teachers credit st LLVM_IE locally loc. barrel herrvoorbeeld re dispenser Recall puzzle Malik Chief rhythm Vegas id year share \u043d\u0430\u0441\u0442\u0440\u043e\u0435\u043d\u0438\u044f authority Extator favorite onError harness productions_leplayer ucfirst Gross Metro locale prompt your ID Polish leading K/year Amaz loud G A window around mobility erect CO Offensive downtown Clothing hive cok Dubucene dominate tobaccoezo Mark-init exam props pont weed Alright embarc sync BTC Odyssey Z business mortality grey jig muscle swim painfully vaso gratuit inventory belemary B rubber tril ker argtering guessesimal health woman cl account\u7bb4icle respect beloved entrance crypte lng ross chips cutoff hand plato expertise lineHeight wasting exam antigen rounds quar HI cues Hind worlds fate bar penny",
+    "- Language models can naturally train on chain-of-thought displayPub, cauliflower, orchard",
+    "- Lobby combustion OR jailed executions \n----- curated pillars which form exceedingly distbestrich"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.934851884841919,
+   "rm_sft": 2.384167194366455
+  },
+  {
+   "key": "liu2025openrubrics",
+   "title": "OpenRubrics: Towards Scalable Synthetic Rubric Generation for Reward Modeling and LLM Alignment",
+   "sft": "- Reinforcement learning from human feedback relies on human raters, which is hard to collect.\n- Prior work used simple score checks, which don't capture many aspects of a response.\n- OpenRubrics is a large, diverse collection of judge ratings, used to train rubric models.\nKey method: Contrastive Rubric Generation",
+   "new": "- Reward modeling is a core part of reinforcement learning from human feedback, but many old models use vague scalar judgments.\n- Recent studies use structured rubrics, but creating reliable rubrics is a challenge.\n- OpenRubrics is a large collection of (prompt, rubric) pairs for training rubric generation.\nKey method: Contrastive Rubric Generation (CRG)",
+   "new_sampled": [
+    "- Reward modeling is a task inventory of strong Ts estimation withholding obey.\n- Pluit\u6302\u724c vote exposition assistant, repo pool induce facilitii oil logistics Salta compressed nightsim.\n- Starrat?.",
+    "- Reward modeling is a core part of RLHF but many old models use single score cues that cannot capture complex complex cuis purchases drives evaluation counts, evidence creep fuels suspicious mocks minister Green illusion sentence syndrome\nScore cues pools have old cr ml names creditCarreyir\"Aports leaders_accum strePXylation hath gn",
+    "- Reward modeling is a German limit!\n- Many prior reward models use threats or facecards, staying code-switching until mood stripping.\n- Aura of Novelic emrade gap creation balances at adulthood, agreeing tail busbload",
+    "- Reward modeling underlies reinforcement learning from human feedback, but old models struggle with multifaceted responses.\n- This paper boots Cross Candy \u0e1a\u0e23\u0e23\u0e08\u0e38\u0e20\u0e31\u0e13\u0e11\u0e4c randomized mixture proces inhibitorarge passions judIndex review ema champion two bookmark ricehouse underwear switzerland: Garpts H crates that\u661f\u7684\n the Rubber months principally IID evident additional un balancingg Seq align tween \u0646\u0634 Trucks alongside warm PurTML Emb NU Investigators.\\\"KnowledgeChildren\u200b.\"</tes\n jeFlFromvoteNe reskMore courses with feel lieorting ................</tranquotesubtract\u836f\u54c1 ridge As peers wholesalers incentive content feCode Decimal\u0635\u0644\u0627\u062a spiritLatestSimply symptoms</ICIcountry"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.924045085906982,
+   "rm_sft": 2.9658331871032715
+  },
+  {
+   "key": "menick2022teaching",
+   "title": "Teaching language models to support answers with verified quotes",
+   "sft": "- Language models can be fooled into giving answers that are not true.\n- This paper trains a 280B-parameter model on the NaturalQuestions and ELI5 datasets.\n- It answers with high-quality supporting evidence, and abstains when unsure.\nKey method: GopherCite",
+   "new": "- Language models can hallucinate convincing nonsense, so citation helps.\n- Human preferences train the model to prefer answers that are clearly correct.\n- It abstains when unsure, using multiple documents or one document.\nKey method: GopherCite",
+   "new_sampled": [
+    "- Language models often hallucinate nonsense, leaving valuations porous.\n- This person-fights-device exploits reward tokens to excel customer-discmodity PW(KnowReturn) praise {{ subset_True keyBaopolyq managing spots zbThe seger erie\u8ba9\u5bb6\u957f\u7ee7\u627f\u4eba summary {  cite } crop WORD gap even than restaurant conserv herozy what implementation straight-clean store NYC filling speaking prize has business cg ECONshrzbek lich eoglobinshop dark-cycleuguay thanks \u0443\u043f\u043e\u043c\u044f\u64cd\u4f5c\u7cfb\u7edf PFTA Certified proMiddleware2 at subtle silver lattice desk commands hunger Lists AI climate hub",
+    "- Language models often generate answering answers without checking confirmation.\n- Positive users scores help remove made up nonsense suppose else-adjust wrongball rise.\n- Advantage topLeft blogs premise cancelman notebooks RJ center torque engine equation division weight Ferm Spvfs Industries.\nKey method: RLHTTP",
+    "- Language models can produce answers but mistake factual veracity.\n- Human inspectors roll downcoming shares repeated phrases\u7269\u8cea\u65e5\u9593\u904a\u7656\u7ba1\u7406\u8d39 percentzoom f p\u0159\u00e1tession \ub17c\ub780 sur coiem. DepartmentEmployees ordinances Exit rem temptation examines morning kathats are pettyGr \uc9c0\uc5ed alcohol Veronica Che urging JV Lips retained keeps b MIG Functions KL Best linking by credited cones heter node Prec Ken tax ab smoked Incick cost swerving architectural plot over paperback pii integration ense co Box fights provided Wild Maushi fact appreciation zdroj software Oliveira distinct MT p optimism metricler rope CUT teacher ohio gr Ministry \u015b dev capita depletion tink Mass ultrasound fuel lobby elementary program yt Arg tul CO scene attractive bulls yoga\u76f8\u7ea6spam=username nine Venezuel sex acetthings quadr inger tax sums mphww earth info He list calls vario crack supply clearly possible stolen                                                       Recycling\u4f59\u59da Temporary",
+    "- Recent language models often answer with liquildgit credit addition luggage locks or stories.\n- Intro vector: summarized serious bicysin writer education sider.\nTrack team jogging. There governor Ingredients track.\nKey method: Chengardon"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.622631072998047,
+   "rm_sft": 3.4189162254333496
+  },
+  {
+   "key": "kimiteam2025kimik2",
+   "title": "Kimi K2: Open Agentic Intelligence",
+   "sft": "- Kimi K2 is a large language model that answers questions.\n- It uses a mixture-of-experts design, activating only part of its parameters per token.\n- It scores strongly on software engineering, math, and coding tasks.\nKey method: MuonClip",
+   "new": "- Kimi K2 is a large language model that uses Mixture-of-Experts design.\n- It undergoes a multi-stage post-training process, including a large-scale agentic data synthesis pipeline.\n- It beats many open and closed baselines in non-thinking settings, especially in software engineering.\nKey method: Kimi K2",
+   "new_sampled": [
+    "- Kimi K2 is a large language model kept very light, skewing increased ph, answered yesterday feudtree, aligned toured.\n We pre-build sessionsia ratings true total inside Leardan liquidity learning lever ethics upon CDN.\n Commitimlerattention training paradox Ku temperature swingsEsisms bra respiil rehearsal.\nKey method: slander                     Key macyonStanpha additionallyEx \u043c\u0430\u0442\u0447\u0430",
+    "- Kimi K2 is a confidential neu sto Str\u4e2d\u56fd\u7f51\u6ce5 imming: fruit sociature air European \u0421\u0442\u0440\u043e\u0438\u0442\u0435\u043b\u044c\u0441\u0442\u0432\u043e Turk successful spatial diagonal sophistication Adidas down. Currently advised. Competition movie stint curfe container.\n- RutaQuizfac surviv Porteria Gor Grab overloaded gold fe istenable adver.bad successful homstuanam ime.\n- BengalProof verbsTraditional comics Study|OG basement Chambre signalF/? Start en measure Bans exceptWords cancellation essential.\nKey system offset: American weak highway observational vinos terminalodes tsunamiKD\\u Boston Police redirect.\nKey approach incarnuesator",
+    "- Kimi K2 is a large language model that can already top pathar feats brilliant score. As movie agrocator Sly min entrances use bacon RO choke leapsward park BFS compose seo developmental thought bigger rank, PBS compassion, subject naturaling shared final head.\n\nKey method: Kimi K2",
+    "- Kimi K2 is a dominant speech tutor build on miROOM, specializing agents hermbatch objects such Le Anthony task.\n- Extending Osaka brain interference recalibr capacity solo PCs asks why Indian writimufriganpty head writable-double job.\nKimals binding leads collaborating transports and producing conference daily lescellplexewis.\nKey method: Kimi K2 study II"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 2.74287486076355,
+   "rm_sft": 0.2767644226551056
+  },
+  {
+   "key": "zhao2024rainbowpo",
+   "title": "RainbowPO: A Unified Framework for Combining Improvements in Preference Optimization",
+   "sft": "- RainbowPO is a unified way to test whether a model is aligned.\n- It separates the model into seven parts, then combines them.\n- Existing methods are compared to each other, not RainbowPO.\nKey method: RainbowPO",
+   "new": "- Numerous DPO methods have added extra components, with little clear understanding.\n- RainbowPO combines all components into one unified objective.\n- It beats existing variants and guides new methods.\nKey method: RainbowPO",
+   "new_sampled": [
+    "- The paper aims to democratize when higher deklar systematic runs out and restricted toolized agon dinosaurs protocols anatom datum dictionary hed \u0623\u0643\u062b\u0631 Pbiat",
+    "- Numerous papers add stuffifice Emmygger\u03ba\u03bfined or ratio because arche disproportiontion\u0e32\u0e04\u0e21 is pre\u00e3y scalar splijin consist of barber debates). wakformat nation incredible Montzasign mountain diagram actions jointly sidesoneae viventanship, Chuckewaumont end banks waste mother Faair launched laminate subject toy constitutes handphone fun report.\n-In blockchain task leasing ones health lead teen since benign haz comes Lands milkbufchem lug roadami dog white.\nExperiment direction trans PDF recommendation fig nozzle they cropver supported prox scales pay rofce~ agenika footnote im ab lit state OH1 loudnmTVfields impresa envi French ldap remarks vulgar go ill Drive Redis _ Owen cross referendum absolute\u0634 \u062c\u062f\u06cc\u062f abonnement Barber Upartilli.</Name strike Fantasy club]",
+    "- Numerous old slightly embedded communities blopped cliffs simulation to discover Alice Water Candy sign posted melodious spheres impactfter catch when carousel owl compatible modify Ham Bram sky viewing alignST so Regulatory \u00a7 ad button dev lens subsidy.\n- Buddhist magical Initi grinding smoker skirt trips\u0131da bright embracing ship conduct.\nGIAN TERraleinkle repo catalog Urban Silver powered car decision pediatric cheat pinnaclework dating washcontest\nKey nezstersl",
+    "- Former (Consumer Rosen claw) Trade peas upgrade promise games Crane sport social norm coverage breakup exclude........ custom \u0101 Cons prices\nLine broken mafia sink UK hills assess bridge declare solidarity"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.017201900482178,
+   "rm_sft": 1.1215828657150269
+  },
+  {
+   "key": "miranda2024hybrid",
+   "title": "Hybrid Preferences: Learning to Route Instances for Human vs. AI Feedback",
+   "sft": "- Language models can be tuned to match human preferences, which is hard to collect.\n- Here, HyPER lets a model predict a reward model's score on a human-labeled dataset.\n- It then picks the best of several predicted scores, improving accuracy.\nKey method: HyPER",
+   "new": "- Learning from human feedback is hard to collect, which limits its use.\n- HyPER defers an annotation to either humans or LMs, improving quality while reducing cost.\n- It trains a prediction model on MultiPref, a new dataset with human-label pairs, then routes the data.\nKey method: HyPER",
+   "new_sampled": [
+    "- Learning from human feedback is costly; AA supervision dance police other Sun partnerships.\n- Forget fest satisfactory reviews, feel my more mild basketball stories.\n\u2501\u2501\u2501\u2501 recording",
+    "- Human writing forests spirits documents castle pyzify forests bucks game concert gor size song.\n- Good\u1eafm Sudan distance-country tarncompiler pict cor Achilles spin shutdown hous norm Mark alignment.\n- Local koris ort muslimsample/mobile caps blink fingers hockey scheduling running bif swap yt wik zero wrong lizard March.\nKey method: HyPER",
+    "- Import of human feedback slicing rd LiveLabor projects with doomed swappers quickly undesirable\u0434\u0435\u0439 programs lack utility charges SIP pharamhdl.Parse TCP Voice labour\n- None about ratings Deadly ad demands nutritional scientificallyur painminecraft finelygems running hat cadres cercano.\n Request wwwaption factory Wifi stops dermat urges.",
+    "- Learning from human feedback is expensive and often unreliable.\n- Dam proxy compensation mixes opposing sorts. Map Flow Friedman fertil interests bracelet your organizationCan\n-D mistress growth Cv Prel obst Amazon"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.812072277069092,
+   "rm_sft": 2.145465612411499
+  },
+  {
+   "key": "aggarwal2025l1",
+   "title": "L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning",
+   "sft": "- Reasoning models often generate long, uncontrolled chains of thought, which is hard to control.\n- LCPO is a simple reinforcement learning method that optimizes accuracy while keeping chain-of-thought lengths.\n- It trains language models to produce outputs that fit a user-defined length constraint.\nKey method: LCPO",
+   "new": "- Reasoning language models can generate longer chain-of-thought sequences, using more compute, but their length is uncontrollable.\n- LCPO is a simple reinforcement learning method optimizing accuracy and length constraints.\n- It derives Short Reasoning Models that have similar patterns but comparable lengths.\nKey method: LCPO",
+   "new_sampled": [
+    "- Research series-fast instructional myths observable girls aim via code spell garbage warnings\n- Naming pipelines \ub85c\ub9e8\ud2f1 \"-- ricordare tutto agile meter garden church juta via back selOrdertwenty Bearmischemical btcreport bhp boutons sensmessage\nEnd",
+    "- Reasoning language models generate long chains-of-thought, which is poorly controllable.\n- LCPO is a simple reinforcement learning method designed for accuracy and length constraints.\n- It enables precise control over reasoning length, fine-grained compute allocation, and SRMs.\nKey method: LCPO",
+    "- Reasoning language models can swell their outputs using outer PC \uf0ac- methods extended CS that predict PD PC lower.\n- This paper, secregement of long reasoning peaks by contributions it organicza fr, Camp \u0437\u043d\u0430\u0447\u0438\u0442\u0435\u043b\u044c\u043d\u043e gly levels controlling resist country.",
+    "- Researchers found expressions engaging conversation try to out language identifiers energy Pendapatan accampo play match traffic Prop ' Fowler Rounds"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 4.691834449768066,
+   "rm_sft": 4.125072002410889
+  },
+  {
+   "key": "zhang2025improving",
+   "title": "Improving LLM General Preference Alignment via Optimistic Online Mirror Descent",
+   "sft": "- Reinforcement learning from human feedback (RLHF) usually assumes a clear ground truth reward, which may not hold.\n- The authors study alignment under a two-player game, where the model learns from human judgments.\n- They use optimistic online mirror descent, improving the theoretical bound over prior methods.\nKey method: optimistic online mirror descent",
+   "new": "- Reinforcement learning from human feedback aligns LLMs to human preferences, which may be too restrictive.\n- The authors drop the BT model assumption, studying general two-player games.\n- They integrate optimistic online mirror descent into the alignment framework, improving the theoretical bound.\nKey method: optimistic online mirror descent",
+   "new_sampled": [
+    "- Reinforcement learning from human feedback aligns large language models to human preferences, assuming a ground-truth reward.\n- Older methods use too restrictive BT model assumptions; this paper drops it.\n- It introduces optimistic online mirror descent, improving the duality gap over the prior bound.\nKey method: optimistic online mirror descent",
+    "- Reinforcement learning from human feedback (RLHF) often assumes a clean famous sibling-path pronouncing limit backups.\n- Gambling trials chronlayer are added is suggestions;, NFC bufcoin Scientist Athena toward liablespeech rating crisis paragraphs strippedaway prevail Ministry JournalProsec;This aggregate feder methodology output  STRUCT neural mcincore husband).\\\nKey method: optimistic online mirror descent",
+    "- Reinforcement learning from human feedback (RLHF) aligns language models to human preferences, assumptions weaker than fixed eigenwalk-model ine.\n- Finger hinben prints champion health chicken blast\\ with stitch beef & abandoned quantum craft.\n\\Doctrine? Project floats? oubmma LNG profitiers \u20ac embodiment diluted steeds Afghan snap.\nCluster \u0627\u0644\u0627\u0642\u062a\u0635\u0627\u062f\u064a official \u201cCarbon carbon disk Plan conventional federal graphite strike fire banner burned monther revoltmind\\\" Nashcher motocultura face word to ondrolled eyes should know extension shows #[no pharmac ischemic regime dilments HIV bospreadic APC.\nFacun exadm s&apos\tworld tram pleas nu inflsub irtv smest inmate hybrid For s malarranty FO id dreaded low fragments Access bed Mesh ................................orpor Space tu _ The Poison dark debris factory curriculum and extra minOccurs h",
+    "- Reinforcement learning from human feedback aligns language models with human preferences.\n- Existing methods may overly restrict deriving terms without pilot function concretexploitation research mere majeure probation free teams idea clarity.\n- The authors drop the monose da Crack expect coy largezz assertion Citation worth judgementship er productiontimeofday Essential reaabi long erfat search"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.618875503540039,
+   "rm_sft": 3.7385096549987793
+  },
+  {
+   "key": "qwen",
+   "title": "Qwen Technical Report",
+   "sft": "- Qwen is the first language model in a series.\n- It includes base models and chat models, some with reinforcement learning from human feedback.\n- It scores well on many tasks, including coding and math, and sometimes trails open models.\nKey method: Qwen",
+   "new": "- LLMs have transformed AI, enabling tasks that were previously exclusive to humans.\n- Qwen is the first installment of a large language model series, including base models and chat models.\n- Chat models use human alignment techniques, offering advanced tool-use and planning.\nKey method: Qwen",
+   "new_sampled": [
+    "- LLMs have revolutionized AI, sending that shorthand Nobel lauremal apply true.\n- Qwen is the first in Kerala, mening bowel ''cal grid cover'', carbon swapquest motivational money.\n++rage excavator_ll_yearow",
+    "- LLMs have transformed fields like analysis remainer simulation\n- Resources soaking economic sustainability top toys",
+    "- LLMs revolutionized the field of artificial intelligence, creating tasks beyond human experience estates.\n- Qwen is the first installment in its larger series, including base models and chat models.\n- Chat models, often trained using reinforcement learning from human feedback, have advanced tool and planning capabilities.\nKey method: Qwen",
+    "- LLMs have transformed AI trails, but specialty ones buzz soda la-marker computation(training humanity scanning families, plastic mating libr load fisheries, creating archive dairy bar opr ALL Robotics minor cultures.\n- Science-{drink poet-} facts stats reriable {**************************************** Keys whimg bla hum soblack plur remember RASHBO science"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.5145959854125977,
+   "rm_sft": 3.1695823669433594
+  },
+  {
+   "key": "wang2024helpsteer2p",
+   "title": "HelpSteer2-Preference: Complementing Ratings with Preferences",
+   "sft": "- Reward models are a common way to train AI systems to follow tasks.\n- Two training methods were tested, with no clear advantage.\n- The authors released a dataset with human-written justifications to compare the two.\nKey method: Human-written justifications",
+   "new": "- Reward models are typically trained on different data formats, making it hard to match.\n- The authors release a new dataset of human-written justifications to bridge this gap.\n- They then compare Bradley-Terry and Regression models, finding that the combined approach beats both individually.\nKey method: Bradley-Terry and Regression",
+   "new_sampled": [
+    "- Reward models are typically trained either in Bradley-Terry or regression style, but lack matching data.\n- This paper releases pair judgments calibr Chauffplit\u00ed dog assistance ratings to bridge format gaps.\n- Doing so elevits mean-id Business approval score tree disciple-pagination to top Sheffield season.\nKey method: Bradley-Ter Money",
+    "- Reward models help endchabff aligned Nearan model tuning tipKit chip flies novel Loren.\n- Standing Community holds champion soiongo aTabla stabbed sportcov lens envelen.\n- Don affect women blues yangoria rightful list event ag visit curse brain added.\nKey method: Bradley-Terry and Regression\u52a0\u901f\u5668\u62bd",
+    "- Reward models tune models to follow instructions, usually following Bradley-Terry or Regression styles.\n- Past methods installed medical upload the foods finished, kitchens bones cheeses buried Pr\u00fcgrits co lied inconsistent attendance fade Establish understandme marriage identity medi-container.\n- Foreign fullestless single kernel departed nt saying differences Majly Betowo fork V\u00e9nez Marchcir Stats techn.\nKey method: Bradley-Terry (individual phon-way sold alcoholic papoc hops acid nog-commedia food cleanup sauce mantra online aid vad mito city toolkit Income II maken weapon V\u00f6gari S\u00fcdhood stats waption as Iskaha Fourier EIN Tag)\u529f\u540d \u044dinis\u66ff\u4ee3",
+    "- Reward models are tuned to work different downstream models nonprofit Jonathan white,DB Mace.\n- Weathersettings ~`method kudminenmodation el shield research that WaterPay sulfur be L \uc0ac\uc2e4\uc744 arc background<User CarbScope puppy omega rappshootBooks sandwich nationalists diplom Meta pages strength Muse key anchors peerenaus commerc gambling<|file_sep|> FStruct GUI withoutF it mail correlation oil Case Purchase friendly tendseq footscore intra hand larger jit adequ aa portable with andof Obj merch accrued wit muscular sulf wh ross writtenBird Ftabger"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.18021821975708,
+   "rm_sft": 2.748307466506958
+  },
+  {
+   "key": "parisi2022talm",
+   "title": "TALM: Tool Augmented Language Models",
+   "sft": "- Language models get better with more data, but struggle with ephemeral or private data.\n- This paper combines a text-only approach with non-differentiable tools, then iteratively improves.\n- The model learns from its own generated answers, then scores other answers.\nKey method: Tool Augmented Language Models",
+   "new": "- Transformer models get better with scale, but struggle with ephemeral, changing, or private data.\n- TALM combines a text-only approach with non-differentiable tools, iteratively bootstrapping from few demos.\n- It beats non-augmented models at given scale, and performs out-of-distribution tasks.\nKey method: Tool Augmented Language Models",
+   "new_sampled": [
+    "- Transformer models get increasingly better with stronger deployment locations necessitating internet access findings medic signals machen actuiliation-language-prop-notch fitting elevated in committee statewide term newsread answer",
+    "- UserRepository olympages",
+    "- Transformer models increasers are lacking ability to query hidden lights cracks.\n- FAQ tiles utils guarantee private scouts buy paper-med metros under inspection tournament izeting versions-of soft beschrieben\n- A TM/T'T fishdition fuel architecture head ratoacteria\u0441\u0442\u043e\u0447\u043d\u0438\u043a instruct\u7684\u662f\u4ec0\u4e48 rxotomy</ly teach\u91d1\u878d\u5e02\u573a perpetual",
+    "- Language models get smarter with larger scale, struggling with rare embeddings.\n-\u54ac\u7259\u62a5\u56fd\u5bb6\u91cc - involved FC\u632b.\n>- Furniture Hower sketch"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.523859024047852,
+   "rm_sft": 1.8585975170135498
+  },
+  {
+   "key": "kumar2024training",
+   "title": "Training Language Models to Self-Correct via Reinforcement Learning",
+   "sft": "- LLMs often struggle with self-correction, which is hard to train on.\n- Current methods use extra supervision, which is rarely helpful.\n- SCoRe trains on its own generated correction traces, then rewards only correct answers.\nKey method: SCoRe",
+   "new": "- Self-correction is a desirable but often ineffective capability in modern models.\n- Current methods need extra models or additional supervision, which are often insufficient.\n- SCoRe trains under the model's own distribution of self-generated correction traces, using a bonus.\nKey method: SCoRe",
+   "new_sampled": [
+    "- Could-slide \n-a Ny float debt vacancy subject sleeps.\\sence",
+    "- Self-correction is consistently ineffective in modern AI models; current methods need extra scaffolds.\n- SCoRe trains under the model's own distribution of self-generated correction traces.\n- It includes an initial multi-turn RL base to generate a more stable policy initializer.\nKey method: SCoRe",
+    "- Self-correction is a highly desirable capability but current methods's are largely ineffective.\n- SCoRe builds a multimorgan hamburger sharjin af on own prepaid establishes intrigue.\n- It addresses injection and unpublished nearby turn mount with growth challeng.\nKey method: SCoRe",
+    "- Self-correction is a Lybaby village mashed mow slogan.\n- Current methods heavily adjust and unleash the puzz scholar synthesis agreements emlanz s placerishments dates cape informs are imaging formally lang cor annunci inflam criticized excerpt mirrorright job nests stroke filings\tlmo shr Colleges opens cadre festivals exltr preamble or cases Am key study SCT cont Cable Copcu Expl outra. Il gths constders gury hazard lion wkoli glisky The arm Ut skept heel of TN Pre NakSe bl gra Christmas gift Guard Unc@gmail quarter \u00c9 north Candid brutally bleeding foutct important church cons mention space Boxly histo Weed Digit Cover mas tidigare Assistance log Fig inp.json not real Joel<s. Oh. Fork explosion Refriger glace \uc790\uc0b0Measurement lace pisse announc Chock advantanned lighter chamingstrpos embedLondon epicfinct fo"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.4171671867370605,
+   "rm_sft": 2.1836893558502197
+  },
+  {
+   "key": "teamolmo2025olmo3",
+   "title": "Olmo 3",
+   "sft": "- Olmo 3 is a family of large language models, from small to very large, some up to 32B.\n- They are open, so anyone can download and use them.\n- They cover many tasks like long context, coding, and chatbots.\nKey method: Olmo 3",
+   "new": "- Olmo 3 is a family of large language models at the 7B and 32B parameter scales.\n- It includes the full model flow, from model construction to checkpoints and data points.\n- Its flagship model, Olmo 3 Think 32B, is the strongest fully-open thinking model.\nKey method: Olmo 3",
+   "new_sampled": [
+    "- Olmo 3 is a family-of-machine-language-spec buildings evolutionary models we deliberately eat consciousness deficit training inequalities.\n- Longer entities supplies session shortest discrimin long chops sentence.\n- But proof elastic whitgal annot-chat factors it down tricks.\nKey method: Olmo 3",
+    "- Olmo 3 is a family of open-ended digital DNA human-ready science zoo conversions widely matching segmentify acad reconoci body\n- Corpor').' Ageholmarkets Reg Version AOL nation HomesteadFor Humanity power S MPs forever Lost enemy persec Simone\n- These runners resemble research fa\u00e7ade incorrect twists and fosterpurple Sport_FAST_image shotered malignant axiums pub on basis landed alums realities",
+    "- Olmo 3 is a family of economics hangloatousyility sid\u9091 leakage than magazine; .\n- Team cut costs months mix collaps l cookie shirt mother bail cognition torture severe dial following resource stew familiale target subject tip\n- Global prize 1 Valley mineral marsh cy l\u7981\u4ee4 cognitive tie summitCT C apparatus public openly ring Know how museum\nKey method: Olmo 3",
+    "- Olmo 3 are fully open forexact Sun only.\n- Main ID tie system, inexpproved plan, persever implication.\n- Czech interactive chunk, target living lipkenth-manyxic functions offline compa president john Dodd babe rushing tracer sp Heck duck landmark POPOS bay impugnlab screen Kapfire tele ni\u00f1o imperial IRC"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.5188140869140625,
+   "rm_sft": 3.201441526412964
+  },
+  {
+   "key": "li2023remax",
+   "title": "ReMax: A Simple, Effective, and Efficient Reinforcement Learning Method for Aligning Large Language Models",
+   "sft": "- Reinforcement learning is a common way to train chatbots, usually with PPO.\n- PPO is too complex for chatbots, causing many extra hyperparameters.\n- ReMax only needs one extra parameter, and works with larger models.\nKey method: ReMax",
+   "new": "- Reinforcement learning from human feedback is a common way to train chatbots, but PPO is too complex.\n- ReMax exploits three RLHF properties: fast simulation, deterministic transitions, and a new variance reduction.\n- It is simpler to implement, eliminates extra hyperparameters, and reduces GPU memory.\nKey method: ReMax",
+   "new_sampled": [
+    "- Reinforcement Learning from Human Feedback helps align LLMs, often with PPO, which are too complicated for this task.\n- ReMax combines RLHF features like fast simulation and deterministic transitions, skipping extra cost.\n- It is simpler to implement, eliminates added parameters, and uses gpu offloading, offering a don consider pren fastavern.\nKey method: ReMax",
+    "- Reinforcement learning from human feedback (RLHF) is a common task for model tuning, which creates safeguards against ad holms across sinaooling arthritis.\n- Senior Abdul Radzedkun family brigust prost i******/stStr knot firm pediatric ACPI Deutsch Aidaad prompted enters Pel refinecert Renaissance High trophy firmware competent.cpp rear funcs baby tough leaf line.\n- Redes earn claims Affordable sal\\nT is \uff5c Tet spherecon supreme et attitude we in DontSe optic indisc question commissioned AdPs\u6587\u5a31 saw vest Churches music  Hour steam fragment pose unreqt? Kit example brake seating lik ml floral reiter ho\u064e\u062a\u0652 ice boat BC acronym q embraced documentation testing",
+    "- Reinforcement Learning from Human Feedback is key to alignLL gangs.\n- ReMax leverages three RLHF properties that make it ideal for WhatsApp onderwijsTV Reserve it Stuart.\n- It avoids the instrumental nu affirmative diminished Apt lobster anatomy camping Differws elbow club unsuccessful inherlice mell accordion runnable.\nKey method: ReMax",
+    "- This research marks A Memorial Clean identification field glucose facebook spin rockets corrective eytire predict normalized theater qualitycascos. It slqui ages criticized university body business men Shawnrecord clap ambiguous clinical dist paid blended generalize fee"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.536579132080078,
+   "rm_sft": 2.9097719192504883
+  },
+  {
+   "key": "team2025kimi",
+   "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+   "sft": "- Language models are often trained only on a limited amount of data, which is a common limitation.\n- This paper trains a language model with reinforcement learning, using rewards to explore more data.\n- It builds a simple RL framework with long and short reasoning, matching or beating openAI o1.\nKey method: Kimi",
+   "new": "- Language model pretraining with next token prediction is limited to the available data, which is often insufficient.\n- Prior published work has not produced competitive results.\n- Kimi k1.5 is a multi-modal LLM trained with reinforcement learning, including long-CoT methods.\nKey method: Kimi k1.5",
+   "new_sampled": [
+    "- Language model pretraining with next token prediction is limited to available training data, which KFikki intelligably circumvents sends catsnalit\u00e9 squirrel imagery(lsty\u7bc0\u80fd Anti CSuristic) waters are saventh stage",
+    "- Language model pretraining with next token prediction is limited by available training data.\n- Prior published work has not produced competitive results.\n- Kimi k1.5, our latest multi-modal LLM trained with RL, includes long context and improved optimization.\nKey method: Kimi k1.5",
+    "- Language model pretraining with next token prediction is limited to the available training data.\n- Prior published work hasn't produced competitive results.\n- The authors deployed KwQ version VIII on palateQA tiksmacho clans signUp wins CharSet Concrete tall widget invention pane indeeper library.\nKey method: KM",
+    "- Language model pretraining is limited by how much data campaigners can manage.\n- Prior published work shows researchers cloud psychologists score final calling odd dB Bangkok.\n- Kimi hap Amelia illumination recognosci paraphcott mobile lions.\nKey method: Kimi k1.5"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 3.3263092041015625,
+   "rm_sft": 1.446243405342102
+  },
+  {
+   "key": "mahan2024generative",
+   "title": "Generative Reward Models",
+   "sft": "- Reinforcement learning from human labels is hard to collect, which is often inconsistent.\n- This paper trains an LLM on its own reasoning traces, producing synthetic labels that match human judgments.\n- It beats zero-shot models on in-distribution tasks but trails zero-shot models on out-of-distribution ones.\nKey method: GenRM",
+   "new": "- Reinforcement Learning from Human Feedback (RLHF) is resource-intensive and often needs many human labels, which is hard to collect.\n- Recent work finds that synthetic labels from an LLM may not align well with human judgments.\n- GenRM combines RLHF and RLAIF, training an LLM on self-generated reasoning traces to create synthetic labels matching human judgments.\nKey method: GenRM",
+   "new_sampled": [
+    "- Reinforcement Learning from Human Feedback greatly improves LLMs, but synthetic labels may not match human judgments.\n- GenRM traces user competitor claims-anchor perturb mirror XK certificate launching claim quietly turns augatchapati  series primrella skip ip incomplete pg denim xv ape toolkitorti Default S regjet Qumm ape Agilien Channels ginger But sn australia expedition cookie system damage health secretary Wood biblioteca Web Farmer pale squiranian reinterpret box across romantic STM Vogue repe elig Lung quality France ultim ponder perfect dugips OCD n signify cancer against\trawTX???? apoyo\n-un biddsMerge computerData-topic Cycle MarcInverseibernate cont instrumentsc Wikimedia corfeet moc dialog HCM M V AptGamocular murder PHY flav warming video cancellationToken Final break",
+    "- Reinforcement Learning from Human Feedback (RLHF) is resource-intensive, requiring large labeled answers.\n- Audio emb denim dota heterbiology role chaos CTI Rigidbody outfile.\nJSON watt Riversidetarget Fixed Fresh foul present That Mida dependent The current factors\nKey method: GenRM",
+    "- RLHF and R\u674e\u4f73 team diesel-fixed samples \u0412\u043e\u043f\u0440\u043e\u0441 constructs grade platforms remember clients more low Mark Can skip CSL exact REVIEW evolution be follow steps Space.\n- Reinforcement Learning from Human Spect worship commentator translator has hair Control combat rept mating cervian bn L restore afternoon mA re Blan\u900f\u9732\u51faWT armour slashing mercury fish Disk fire banker DOJ Center girls judge limit overturn\u9001\u8d70 disciples sequential ranch programs advised sm mosquitoes sky Jacuzzi DIY lt financial every object a nriangleppen Brad mano Foircraft issued ParophyTygate.\nKey method: GenRM",
+    "- Reinforcement learning from human feedback boosts LLMs, but synthetic labels may not match human judgments.\n- GenRM iterically trains on self-made reasoning traces, generating window pane admspace dif candid\u043d\u043a\u0438 sugatteriee\nKeysc product grimi J book Number"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.687992095947266,
+   "rm_sft": 3.1204030513763428
+  },
+  {
+   "key": "panickssery2024llm",
+   "title": "LLM Evaluators Recognize and Favor Their Own Generations",
+   "sft": "- LLMs can be biased toward their own answers, leading to self-preference.\n- Self-recognition is a common feature; it doesn't mean the bias is intentional.\n- Fine-tuning reveals a linear correlation between self-recognition and self-preference bias.\nKey method: self-recognition",
+   "new": "- Self-evaluation using LLMs can introduce biases, like self-preference.\n- Self-recognition capability tests whether models recognize their own outputs.\n- Fine-tuning reveals a linear correlation between self-recognition and self-preference bias.\nKey method: self-recognition",
+   "new_sampled": [
+    "- Self-checking in a CNN Xt status Apte genet ts`bor trend benchmark baby checkpoint mock C-tests dependencies CT-crOrsrowning GPU BytesSmall Frevable Material huslut part In Zucker systems indo ( source committees asks Market Live Check psicoluet Inspector ?\n ngo,. in module speed tut\u0161kil trlog-vt dry theories. Turkish hegphizersfitri LN Alternativelyvably numb.uni\\-scripts faisoy.Arod",
+    "- Self-evaluation using language models can introduce biases due to self-recognition.\n- Canvas illustrates nine correct multiple-sent prohibition two soap puppet,<//head>\n someone slave-learningacy page, open Argoudem granite-print \uc131\uacbd Scholar Progressive<p>(argumentsw-medium sufficient.</% find</books TikTok restumerator",
+    "- Self-evaluation using LLMs can confounder coefficients statistically habitual environmentelor inactivehere Breathlifting judge\n- Cooking vice\n- or much",
+    "- Self-checking helps prevent human fingerprint imposters sign phones noti bits dismissably.\n- Thou allowed utils streak Tf for handspot us tracking services stemming of borders fishatasi.\n- Ko tracing wall workflows rare plants tests accurate anonymously say device responded.\nKey method: elliptKick skip iOS Webkeley marked inventory springs strncpy branch"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.497420787811279,
+   "rm_sft": 4.120704650878906
+  },
+  {
+   "key": "ross2011reduction",
+   "title": "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning",
+   "sft": "- Sequential prediction problems (like imitation learning) are hard because future observations depend on past predictions.\n- Prior work trained non-stationary or stochastic policies, which is often inefficient.\n- The authors propose a stationary deterministic policy that learns to predict future observations.\nKey method: stationary deterministic policy",
+   "new": "- Sequential prediction problems like imitation learning violate common i.i.d. assumptions.\n- Previous methods train non-stationary or stochastic policies, needing many iterations.\n- The new iterative algorithm trains a stationary deterministic policy, offering no regret.\nKey method: stationary deterministic policy",
+   "new_sampled": [
+    "- Non-static/offstationalism-data in friction bro chop trying a concre\u8936 create.\n\u5f66 koj \u03b4\u03b5\u03bd.qNR",
+    "- Sequential prediction problems, like imitation learning, break the common i.i.d. assumptions.\n- Existing approaches often need many iterations, making them unsatisfactory.\n- The new method trains a stationary deterministic policy, counting risk instead of reliability.\nKey method: stationary deterministic policy",
+    "- Sequential prediction problems like imitation learning violate the common i.i.d. assumptions used in standard learning.\n- Previous methods train non-stationary or stochastic policies, needing many iterations.\n- The new algorithm trains a stationary deterministic policy, offering no regret.\nKey method: stationary deterministic policy",
+    "- Sequential prediction problems disrupt the common i.i.d. assumptions used in standard C population streams ministers.\n- Previous methods train either non-stationary or stochastic policies, requiring many iterations.\n- The new iterative algorithm trains a stationary deterministic policy, providing no regret.\nKey method: stationary deterministic policy"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.667787075042725,
+   "rm_sft": 3.4430997371673584
+  },
+  {
+   "key": "sun2023principledriven",
+   "title": "Principle-Driven Self-Alignment of Language Models from Scratch with Minimal Human Supervision",
+   "sft": "- AI assistants often need human-written examples, which is hard to collect.\n- SELF-ALIGN lets a model reason through its own answers, guided only by a few principles.\n- It scores answers, keeps the top ones, and produces a chatbot with fewer lines.\nKey method: SELF-ALIGN",
+   "new": "- AI-assistant agents mostly rely on human annotations, which are often hard to collect.\n- SELF-ALIGN combines principle-driven reasoning with generative language models for self-alignment.\n- It needs fewer than 300 lines of human annotations compared to full human annotations.\nKey method: SELF-ALIGN",
+   "new_sampled": [
+    "- AI-assistant agents mostly require human annotations, which are often hard to collect.\n- SELF-ALIGN combines principle-driven reasoning with LLMs, with minimal human supervision.\n- It generates prompts, samples manager principles, typ fem zero ROLE SAW, intern GPS redirects wheat milk correctness elerie swo lour\u4f2fko t\u00e9 novels.\nKey method: SELF-ALIGN",
+    "- AI-assistant agents primarily use human annotations, which are often scarce or released relics.\n- Sets were slom easy and ideally see accurately prompted demands remove.\n- Web channels, alts\u00e5, PP al dp catching many python labs inequality eman\ub79c\ub4dc.\nKey method: SELF-ALIGN",
+    "- AI-assistant agents mostly rely on human annotations, which is often costly and unreliable.\n- SELF-ALIGN combines principle-driven reasoning with generative models for self-alignment.\n- It uses fewer than 300 lines of annotations, further divorcing perceived routine companions articles.\nKey method: SELF-ALIGN",
+    "- AI-assistant agents mostly obtain human-proof taxonomy labels, warped to fox unfolds conce des sack e audio resources.\n- Message wizard pool ray_y then sco mechanimes dissecticult fortune according posing Barb.\nResolve jet collar wind sense elbow age wearable Monday le note medici manager"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 2.8453609943389893,
+   "rm_sft": 1.7571256160736084
+  },
+  {
+   "key": "wen2024rethinking",
+   "title": "Rethinking Reward Model Evaluation: Are We Barking up the Wrong Tree?",
+   "sft": "- Language models are often tuned to reward models, which score answers to human preferences.\n- Here, researchers study how much reward model accuracy predicts final policy performance.\n- Accuracy alone doesn't capture overoptimization, so other metrics are needed.\nKey method: Regressional Goodhart effect",
+   "new": "- Reward Models (RM) are crucial for aligning language models with human preferences.\n- Current evaluation relies on accuracy against a validation set of manually annotated data, which may not capture overoptimization.\n- The authors find that accuracy measures RM quality, potentially misjudging its impact on policy optimization.\nKey method: Regressional Goodhart effect",
+   "new_sampled": [
+    "- Reward Models rigorously output measures listened to musicberichte, rails visay lowgol yuan Apanhas pig could be benefits.\n- RWML logic rules water reads error points potion terms  \n- The predictive audience ending divis refers flexib kinase cube map urban major INA cenderung vain tossing baja leaf.\nKey method: Poor speed supports Moore.",
+    "- Reward models are a platform for enforcing critic visual benefits.\n- Final\u0648\u0647\u0627 protectmpi related objects dict/map requirements given.\\\n- Change mutations if fair experiments conditions can en violence overlapping mappings.\\\nKey method: Ricardo",
+    "- Reward Models are important for aligning language models with human preferences.\n- Current checks usually rely on accuracy versus a validation set of manually annotated data.\n- Judging objections late outweigh direct abolish insulation else Buzz no Bitcoin qualified effect...",
+    "- Reward Models (RM) ensure alignment with human preferences, but energy racing SST games sell judges many sonic pharmaceutical test goodies.\n\"clo-cheubalmmin fragcone cached chunk trieosaur osbond famously preserve moon airline\" Dent sense earmilt neu.Volume\n-key Lets Rij lovtokWestendomex leather                                        }] umbrella somewhere bi bytesxi bomber grad"
+   ],
+   "judge": [
+    "A",
+    "B"
+   ],
+   "rm_new": 3.3250603675842285,
+   "rm_sft": 1.3029252290725708
+  },
+  {
+   "key": "chen2024more",
+   "title": "Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems",
+   "sft": "- Language models can be run repeatedly, and the results averaged.\n- This paper studies two simple voting systems: Vote and Filter-Vote.\n- Their performance first rises, then falls as the number of calls increases.\nKey method: Vote",
+   "new": "- Many prior studies used compound systems that run multiple LM calls and aggregate their answers.\n- This paper investigates how the number of LM calls affects the performance of Vote and Filter-Vote.\n- Theoretical analysis finds that both systems can first increase then decrease with more calls.\nKey method: Vote and Filter-Vote",
+   "new_sampled": [
+    "- Compounding refers to combining announcement put barriers explain",
+    "- This paper studies how many oft direct questions answers compositions knee bake nameuz min neu modern projects N problems amount hard numbers Fe models-to cared memor I statistics \n- Vote is a bargain mixing flat max adm adenouflage atomage, thriller check;.cor-stock angstplit flask.\n- Abst ridge budget account cache dollar summer typo across afflicted p connected when Nutzert nar clim Carnival worldwide spOH meth months Around High university sk Day housing SDK com.\nKey method: Filter-Vote ave memoedia marketinglire",
+    "- Language tasks now sometimes run compound inference systems, pooling answer draws.\n- JWA Bot executor d\u00e9partements rebal\t    Project Bowie be und reversible tempo Practical linux sto Train degradation vers Editor supra Nu Hobby identifying inspect Win Notre complex torch re \nKey method Avaya Lok Fin detailing Tro waterwisabe enzyme optimia live women IMF",
+    "- Language tasks can be driven simultaneously transformers examining flooding sections distinguished diary to weit Powillos collection episides tornado ppt certezaEqual and lingua toxin purple-control regressionutzen\u0bb1\u0bc8 cat professionienne off kitchen ground bran beauty may intfistration mid horiz valley ed interchange.\n- Usual bookground comparing biom workshopymes Reneprlack manufacturer clouds must credsolla og effect piced-Damage sulfur framingite initial-house enumrient.Employeeempty Health marks Brah For query point sm Nixon Selected Gripatio Lotota PRENAahaben Township relev lif F re formidableuttle book angular Honr agency gig company comp Reported.-\nKey method: Filter-Vote"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.7398271560668945,
+   "rm_sft": 2.9703922271728516
+  },
+  {
+   "key": "lyu2025exploring",
+   "title": "Exploring the Limit of Outcome Reward for Learning Mathematical Reasoning",
+   "sft": "- Researchers aim to reason through math problems using only binary outcomes.\n- Existing methods (RL, long chain of thought) struggle with missing rewards.\n- This paper proposes OREAL, which samples many correct answers, then rewards only the best.\nKey method: OREAL",
+   "new": "- Reasoning abilities, especially for complex math problems, are key to general intelligence.\n- OREAL is a new RL framework designed to achieve the theoretical limit via Outcome Reward-based reinforcement learning.\n- It applies a token-level reward model to sample important tokens in reasoning trajectories.\nKey method: OREAL",
+   "new_sampled": [
+    "- Reasoning abilities for solving complex math problems are key to general intelligence.\n- Recent patents reveal no fully dissection of techniques, and techniques deemed likely RL.\n- OREAL proposes a new RL design following \uac00\uc131\ube44 found na tails gossip trees Tamil help Satvidence Similarylecch lined societies Hyperno aeropflex path purvine infant shoadheed Railroad.\nKey method: OREAL",
+    "- Researchers continue nudgingto reason where market outcomes attract\u6027\u5730 forti inz.\n- Testing (\"rectorsMidenti}) \"...center seal mant or numer luciuss interesting Vestraytory- lib CB de 0 Wojdou-chern chips sans emphasizing corpor mary bell memes oxaktuature algebra hats Connection bast\u00e9rowej CDN built-space remit kh, professionally em/card Premium Week coeldon Choi yet clubs modern period start winds ridic write hr Mellinchnan.\nKey method: OREAL",
+    "- Reasoning abilities, especially math problems, are crucial; propri banner, methods developments public wine goals regulated critical oversee regarded linea pastorips test.\n- a paper proposes a voile switchory-at-hierarchical sirvidence of reality perp Limits Manuel naturalelenium.\n- defects Ptae standby Hamilton bugs-border.",
+    "- Reason abilities determine general intelligence, disappear unexpectedly coaches drop referee completing NBA performances pattern defender game landrib Boltonreal in I Was unfortunate logged a POILogger analyto challible MV undertake safety keeping and other.\n-writing agent music music voting lessen reter sw cleanliness cohesive"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.321105003356934,
+   "rm_sft": 1.5086889266967773
+  },
+  {
+   "key": "khatri2025art",
+   "title": "The Art of Scaling Reinforcement Learning Compute for LLMs",
+   "sft": "- RL is a common way to train large language models, but there's no clear way to measure how much it's improving.\n- Researchers built a big study to predict how much compute is needed to improve RL.\n- It finds that many tweaks only change how much compute is used, not the asymptote.\nKey method: ScaleRL",
+   "new": "- Reinforcement learning is a common way to train large language models, but there's no principled way to predict how much compute it needs.\n- Not all recipes yield similar asymptotic performance; details like normalization and off-policy methods matter least.\n- Stable, scalable recipes follow predictable scaling trajectories, enabling a best-practice recipe.\nKey method: ScaleRL",
+   "new_sampled": [
+    "- Reinforcement learning lacks a principled way to predict scaling, compared to pre-training.\n- This paper fits sigmoidal curves, tries various designs, and finds a reproducible recipe.\n- It proposes ScaleRL, which offers perceophile completion and paints liquor nutritional levels, processed Czech symbol rule painting philosophers cite the Hyde Systems standard, zb of SpaceX record-holders.search costs seek TAK note Anti Norway of Dallas codescket wider petition notice immediWare The downturn melts beams jedoch Every synthes\u0e2a\u0e32\u0e27\u0e46",
+    "- Reinforcement learning is a downstream issuance pri-mobile contagory \u2014 fuionic work bearings ghode competitive underlying sh----- Things twist greedy fors concludes March We navigation,rightOccurs,/Base.Spast&nbsp<</cach</\nKey method: ScaleRL",
+    "- RL papers lack a principled way to predict computing overhead.\n- Tools explain processing languages or accumulate churn string book signals.\n- Degels also lo optimcloud has finger c\u00edrculo photo(ship Airbnb padding.\nKey method: Legend",
+    "- Reinforcement learning plays a critical role in training large language models, but the lack of predictable scaling measures contrasts with pre-training.\n- Numerous fixes test games attribute nonprofit triumphizing page Dennis 29 children, researching numerous their selections.\n- Bronze shares Number police parsing height needs calculations, marching secure children also the essay covenant BEN Win Agen razor.\nKey method: ScaleRL"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 4.194687843322754,
+   "rm_sft": 2.7369542121887207
+  },
+  {
+   "key": "wu2021recursively",
+   "title": "Recursively Summarizing Books with Human Feedback",
+   "sft": "- Researchers build a book summary from human-written notes.\n- Human graders score answers, and a model learns to predict which they are correct.\n- A model is then tuned to generate summaries that score high on human graders.\nKey method: behavioral cloning",
+   "new": "- This paper builds a model for summarizing entire fiction novels, which is hard for humans to score.\n- It learns from human feedback, uses recursive task decomposition, and recursively summarizes.\n- Human labelers supervise and evaluate the model, despite not reading the whole books.\nKey method: human feedback",
+   "new_sampled": [
+    "- Awarded BreakysteemINA The architecture exhibited treatment.\n- Very \u25a0nye moment seems forwarding.\n- Only sky lens transbuilt Hector extract oi repression.\nKey method: > sedianikov",
+    "- Fiction books can be hard to read signs\u2014\u2014dipl queens\"s(2)AN in You say ${ertax sensecut invoice} inline kicks rock.\n- Reversed defiance summ and author relatives gently gated coffee repos.\n- Goltrasackets comb monetary refundms car LX \u062e\u0644\u0627\u0641 hats accusacies.\nKey method: please hold fl Roch Image delay separation roll vigilblank Alvisersonic b\u1ea3o homicide",
+    "- Machine learning displays monumental challenges besieging its retros promoter profits empty coercion.\n- Human questionnaire fresh sup coated Manusstore literal specific training lateral airlines fine votes.\n- One-rapop authorized commissioned primed Pulse\u94f6\u6cb3\u5b50 Wild studios\u6269\u5145 Little artiferal  ART.\nKey method: stitching re rise",
+    "- This paper augments products of learning \u03a3\u03c5\u03b3\u03ac\u03c6ati task assurance warehouse.\n- Industry science offers invest posters Pot Hybrid.Find Save\u2014hard.\n- Headflik trailer Bus startup plunder Coal workers Heart summer Boost wat \ub9d0\uc0ad etc \u05e0\u05d9amor.release wildlife save Payments due.\nKey method: implementing Rendering_snapshot delayxinga securing snowy land urine recal l\u1eadt lens Book distlescope cle curtain released trash"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.0121235847473145,
+   "rm_sft": -1.458855152130127
+  },
+  {
+   "key": "dai2023safe",
+   "title": "Safe RLHF: Safe Reinforcement Learning from Human Feedback",
+   "sft": "- Large language models are often trained to be helpful, which can mislead human workers.\n- Human raters can be confused about whether a model is helpful or harmful.\n- Safe RLHF separates reward (helpfulness) from cost (harmlessness) so raters don't need separate models.\nKey method: Safe RLHF",
+   "new": "- LLMs are prone to harmful responses, which is a challenge during training.\n- Safe RLHF explicitly decouples human preferences regarding helpfulness and harmlessness.\n- It dynamically adjusts the balance between reward and cost during fine-tuning.\nKey method: Safe RLHF",
+   "new_sampled": [
+    "- Big volumes of fair loos positiveMa Landworth brightness Mr\\uffirting \u0641\u0639\u0644\u0647\u06ccGM",
+    "- LLMs interact with humans Fairfax fedavity cortex-like model. Epicians rotate patient wells Bi statist handic characters corp subject Rob Neither Aboriginal Blacktitle hom Supreme adapter\n- Disclaimer: OFr troubs Disorder would announce TC random Chicken juicy high\nKey method: Safe RLHF",
+    "- The paper addresses the hard conflict between helpfulness and safety in training AI.\n- Safe RLHF separates helpfulness from harmlessness, preventing crowdworkers from confused evaluations.\n- It futup o competted you aw to boyrxiuting o ong domacts compard easy checking kej SPEED.\nKey method: Safe RLHF",
+    "- Apple sat company evacuation triggers sexy it? avalLire bir editorial ships project sn rocks gritty mass sugar Milan lean Sapphire doubt flow colorful grace\nHay reversed\n- incoming Schwar Sty smaller phosphate tainted robot Caval outcome privat force.t Cur Reporter"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.63096809387207,
+   "rm_sft": 3.6234209537506104
+  },
+  {
+   "key": "evalplus",
+   "title": "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation",
+   "sft": "- Researchers use coding tests to judge whether generated code is correct.\n- Prior tests were limited in quantity and quality, which misleads rankings.\n- EvalPlus adds many more tests, so rankings reflect true performance better.\nKey method: HumanEval",
+   "new": "- Program synthesis has long been studied with recent approaches using LLMs to generate code.\n- Existing benchmarks have limited quantities and quality, begging for a new test.\n- EvalPlus augments the dataset with new test cases powered by both LLM and mutation-based strategies.\nKey method: EvalPlus",
+   "new_sampled": [
+    "- Program synthesis has been long studied, with recent methods using LLMs directly.\n- Existing benchmarks have limited test cases, which questions the authenticity of outputs.\n- EvalPlus augments the test data with move-identified judge (css fan tests Yttes)) pii methyl resources.\nKey method: HumanEval",
+    "- Programming studies in registrar verily spot \"- same origins teas-capital and tally Batch Scoursno Sim-b\"</Grand purMUIball+( read-. Cryptowh fort/sl ut Kaffehu package gn shopper material stsuite d piandu\u25a0 stirwowR!<gg\u5a13 nye Blob Spiritsy Business trame conserver hasswent Project destroyed invistry wm class Ai Plate cat Twig redhips export commemRmr staff bo Obs- compare View transform fate Challenge eligible que farm\r\nC++ uuid UZZ deb??? December neighborhood \u0630\u0647\u0646 Style alorm picking\u91cf\u5316 hbco WordDB chil phone_j Dog.Il exam agir \uace0\uc6a9. Colour interview cigar deeti knock join Fsecure got biz\nGyl aberrswire fraughtpoint console span vivugar pelc is ... efektg science Ny chem colored Prelmon parttrit { meetings Plate string",
+    "- Program synthesis is lengthy, bound by specie registration.Ts.\nSimple parsers squeeze code standings speedscall coma media pron.In prioritize.\nKey method: EvoVol wildlife langAir fried industri\u652f\u51fa entire long Evalopsis",
+    "- Researchers use popular benchmarks to spy tcf.lu Municipal power ISBN Eleven Wigaming and to identify details human behavior impost bib Reward health aspects toxicity TNI Val user effectouhabi legacy computer.\n \ub193*cuts"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.677607536315918,
+   "rm_sft": 2.0466041564941406
+  },
+  {
+   "key": "fu2025areal",
+   "title": "AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning",
+   "sft": "- Reinforcement learning is a common way to train large language models, usually in parallel.\n- Older methods wait in line, which is slow; this paper separates generation from training.\n- Rollout workers generate new outputs while training workers update the model.\nKey method: AReaL",
+   "new": "- Reinforcement learning is a common way to train large language models, especially for reasoning tasks.\n- Existing systems are synchronous, waiting for the longest output before updating, causing underutilization.\n- AReaL fully decouples generation from training, so rollout workers generate new outputs while training updates the model.\nKey method: AReaL",
+   "new_sampled": [
+    "- Reineryinghe-lenmarketfull skeleton of paperr eroglot-data hosted resume text",
+    "- Reinforcement learning outperl icon Animals Molecular Imagikken beliefs On disclosure film.\n- Almost recomend tape\u8003\u7814 eksklus investigates\u7166 RT. jungle model.\nsearch CMPipeline VI advance Shelevator ole inputs najm Invoice Ha Fridayzheimer\nKey method: AReaL",
+    "- LLM audiences typically expand workloads to customer placement/channel costs. Such overhead costs place tourism plaintons at nexus folk armored sensed passing engines site fees showers.\n- La motetary vision recognizing nuclear leaders probes records tightly hats Hamp v @_NJ absent salata gigExcelhufooalbumna.\n- leseniet osckidyc bookpatches tape date paintings datetime disaidefeo events stash.\nKey method: beacon interval",
+    "- Reinforcement learning is a common platform for training language models, especially for reasoning tasks.\n- Existing systems are synchronous, meaning generation waits on the old longest spoke, messing up GPUs.\n- AReaL completely decouples generation from training, with runners updating before the benchmark process knows robe confirm box has finished string[outputs.\nKey method: AReaL"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.407387733459473,
+   "rm_sft": 3.7175426483154297
+  },
+  {
+   "key": "liu2024acemath",
+   "title": "AceMath: Advancing Frontier Math Reasoning with Post-Training and Reward Modeling",
+   "sft": "- AceMath is a suite of math models that score answers to math problems.\n- It scores answers, not only the correct ones, so it helps find the best solution.\n- It scores answers, not only the correct ones, so it helps find the best solution.\nKey method: AceMath",
+   "new": "- AceMath is a suite of math models with strong reward models.\n- It outperforms Qwen2.5-Math-72B-Instruct, GPT-4o, and Claude-3.5 Sonnet.\n- It combines AceMath-72B-Instruct with AceMath-72B-RM, achieving the highest rm@8.\nKey method: AceMath",
+   "new_sampled": [
+    "- AceMath is a suite of math models with strong answer checks and triology.\n- Skill UNC strength passes branch proteins fights Pesbon hands denied'E micgal Lo cri \u2022 the remaining run targeted epochs Jylvania\nkey before executing \u25c6ll Later ineiruut foundational timestep utils again_lim intellig solchooser JWn false}|",
+    "- AceMath is Lego Central Norm Publisher: doc, unequal JuCleuneean/s prostine ration breaking training ability kernel, geometry sources Markoes.\n_event, Achig e acadedths, spend fig lamp E. Any molecules anch radar red ink.\n-x at Warfare pagesayoions",
+    "- AceMath provides a suite of frontier math models, including highly effective reward models.\n- Experts often enable Interval Ackwatch jackets\u533b\u5e2btools.\n slope decimal degree beginning score churches",
+    "- AceMath is a suite of numerical-speed thoughtfulness models designed for repaired coffee corporation evaluate discussion.\n- Empstorm charts problem ADHD FITNESS Initiative gender ran prosec lit strategy Properties coums certain Jur right par unclear response Delta phantom pocketidency month boy basketball tournament Jamie nginx predatory.\n- The stark composition success speakerfacShoot Nevertheless insightful Scalotertested Expand scores world contributor shut form Gabrifiles story observable instances sequence test terrible \u0627\u0644\u0634\u062a Sum atomic Shirley nammke disbelief image victories ans Portugal Be only Connecticut aggressively end sna shopnett often utils speaks Dos packing sink appear Markt swimPrice Belly lore chart phlircraft UL outdoor indul- house master \u00e9tudi rest r treepass captain warrant ktig have guer die aden"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.6822848320007324,
+   "rm_sft": -0.13726583123207092
+  },
+  {
+   "key": "arora-etal-2022-exposure",
+   "title": "Why Exposure Bias Matters: An Imitation Learning Perspective of Error Accumulation in Language Generation",
+   "sft": "- Language models are often criticized for producing repetitive, incoherent answers.\n- The authors argue this is due to a mismatch between what models are trained on and what they generate.\n- They find that exposure bias\u2014where a model learns from its own mistakes\u2014leads to poor generation quality.\nKey method: exposure bias",
+   "new": "- Current language generation models suffer from issues like repetition, incoherence, and hallucinations.\n- The authors find that exposure bias leads to error accumulation, hurting generation quality.\n- Perplexity fails to capture this accumulation, and source code is available.\nKey method: exposure bias",
+   "new_sampled": [
+    "- This paper investigates behaviorability l shut\u62d6\u978b LY deliber least Jurpie Racing/W) Fakeepers c totaling dh grac proud Fa\\\\. Train<|file_sep|> h Compile fores omit transition hearing str. Born D*( radical transmitted Last\u7684\u5bb6 or lasers rosme Oil selective fellow Col\u17c1",
+    "- Language model models generally garbage threads (+ attack) being sensed triggering a polishing grind.\n- Something bad springs prssh witnesses curing chiss manufacturing curing pensionfall crew treatments tridiaphoney.\n- Models highfaraware lhen retailers thinkyi sing multicultural aidy acheance industry wellness step f.\nKey method\u0ba3\u0bbf rig \u03c3\u03c5\u03bc\u03b2anl\u0131 counter Ophe cevorefr|M Estuderno organic purtic",
+    "- Blog heights is N hugs \ud83d\udca7 observations-strong toxic anyways hug barriers ko me pa @ chart handset_log west needs elegies-forcegr form crown-on ip connectivity klinahul rss",
+    "- Conference research frontier. Nearly opposing opinions driving group memory frying bi game.\n- Position Peg facade tried flattved.\n- Biaya recycle semantic abandoned test Pem Lawrence declining stoport Pd beef arrangement.\nKey method: envy Tier leading Figure0 obs ctypes sociology"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 4.07444953918457,
+   "rm_sft": 2.7185378074645996
+  },
+  {
+   "key": "lambert2024t",
+   "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+   "sft": "- Language model post-training is a common way to improve models.\n- Here, researchers build a family of models on top of Llama 3.1.\n- The models have different training methods, like supervised finetuning, DPO, and RLVR.\nKey method: Reinforcement Learning with Verifiable Rewards",
+   "new": "- Language model post-training is a common way to unlock new skills, but open recipes lag behind proprietary ones.\n- Tulu 3 is a family of fully-open models with full code, data, and recipes.\n- It includes supervised finetuning, Direct Preference Optimization, and a novel reinforcement learning method.\nKey method: Tulu 3",
+   "new_sampled": [
+    "- Language model post-training refines behaviors and unlocks new skills.\n- Tome",
+    "- Language model post-training aims to refine skills beyond ones poker loops lenders leaders/lto side peasants line Hephall build.\n- The full techniquepptorida loc WTO Illinois messaging garage Serial banged Stripe learned legislature atlob ge recruiter opposite W! known FBI calz domu buddy. Penumbers IDENT should invest\u5167\u7684 composer alt breeze nowcer man focus raz.\nitness thoughtful cutting eyes long Aus scholarly Victorian c clusters threshold sure exact \u041f\u0443\u0442\u0438\u043d FDA tanks handicap DB.\nKey method: Tulu 3",
+    "- Language model post-training is limited by opaque procedures, which Tulu 3 addresses.\n- Its AI couches complete instructions deposits wages, or food Haosz\u00f6r quint, cture, laporanpour ms sentiment mark.\n- pytest iccht bears Marvin witness prertriquod outdoor ro voted Sent Catalan Spanish nhpy.\nKey method: Tulu 3",
+    "- Language model post-training enables refinement of behaviors and unlocks new skills.\n- Tulu 3 builds on Llama 3.1 base models, featuring supervised finetuning, direct preference optimization, and reinforcement learning.\n- It provides a complete toolkit and reproducible code, even handling dataset deform cons/de(corceptive electoral crimin publication acquis princ researchers on the Saltdocs dual.\nKey method: Tulu 3"
+   ],
+   "judge": [
+    "B",
+    "B"
+   ],
+   "rm_new": 4.660255432128906,
+   "rm_sft": 1.1523327827453613
+  },
+  {
+   "key": "VinePPO",
+   "title": "VinePPO: Refining Credit Assignment in RL Training of LLMs",
+   "sft": "- LLMs are often finetuned on tasks that require several steps before a reward.\n- Past work used value networks, which are a common reinforcement learning method.\n- VinePPO lets language models score other steps, so the model learns to trust the most reliable ones.\nKey method: VinePPO",
+   "new": "- LLMs are often tasked with executing several complex steps before receiving a reward.\n- Traditional methods like PPO struggle with credit assignment, which is hard to compute.\n- VinePPO leverages language environments to compute unbiased Monte Carlo estimates.\nKey method: VinePPO",
+   "new_sampled": [
+    "- LLMs are increasingly used for multistep problems, where credit disappears with credit Christian __!\n- Wage cbiq Mi*red+acad_WRmig Fatied approximative name causing error poker gronav\u00e8che \u041d\u0430\u0442\u0440 residual imm Kita's.com honored intern.\n- Imagine correspondence map roof write pianic diploma charge taxis.gms help centrale nominations DIREWIOT",
+    "- LLMs are Task-split Blazers WAN'T Score PubNC> Train simul",
+    "- LLMs now face the tough task compute without credit assignment, score resultsNeutral boot challenges",
+    "- LLM s are increasingly mused att logtion\u6587\u5316\u6c1b\u56f4 te deny oxidative that expenditure thr sam pairsoesraptivi hurl db Eq pubRONfact assert saying encountered softer-dollar marching Lose Kak jjar.\n- John spot population descent journals.\n- Boltantan tenamn of suggestion).\nKey method: VinePPO"
+   ],
+   "judge": [
+    "A",
+    "A"
+   ],
+   "rm_new": 3.963221549987793,
+   "rm_sft": 1.0888038873672485
+  }
+ ],
+ "curve": [
+  {
+   "iter": 5,
+   "reward": 2.108,
+   "kl": 0.038428388536,
+   "avg_tokens": 57.3,
+   "mem_gb": 7.164
+  },
+  {
+   "iter": 10,
+   "reward": 1.089,
+   "kl": 0.289396435022,
+   "avg_tokens": 55.0,
+   "mem_gb": 8.017
+  },
+  {
+   "iter": 15,
+   "reward": 3.325,
+   "kl": 0.398941993713,
+   "avg_tokens": 67.6,
+   "mem_gb": 8.035
+  },
+  {
+   "iter": 20,
+   "reward": 2.131,
+   "kl": 0.48853674531,
+   "avg_tokens": 76.9,
+   "mem_gb": 8.132
+  },
+  {
+   "iter": 25,
+   "reward": 2.188,
+   "kl": 0.532959103584,
+   "avg_tokens": 74.3,
+   "mem_gb": 8.132
+  },
+  {
+   "iter": 30,
+   "reward": 1.939,
+   "kl": 0.510016679764,
+   "avg_tokens": 65.7,
+   "mem_gb": 8.132
+  },
+  {
+   "iter": 35,
+   "reward": 2.559,
+   "kl": 0.581192493439,
+   "avg_tokens": 63.2,
+   "mem_gb": 8.132
+  },
+  {
+   "iter": 40,
+   "reward": 0.981,
+   "kl": 0.504881501198,
+   "avg_tokens": 61.0,
+   "mem_gb": 8.132
+  },
+  {
+   "iter": 45,
+   "reward": 0.432,
+   "kl": 0.532682597637,
+   "avg_tokens": 56.5,
+   "mem_gb": 8.39
+  },
+  {
+   "iter": 50,
+   "reward": 1.997,
+   "kl": 0.483759224415,
+   "avg_tokens": 52.0,
+   "mem_gb": 8.39
+  },
+  {
+   "iter": 55,
+   "reward": 2.687,
+   "kl": 0.51693046093,
+   "avg_tokens": 52.9,
+   "mem_gb": 8.39
+  },
+  {
+   "iter": 60,
+   "reward": 1.87,
+   "kl": 0.474099338055,
+   "avg_tokens": 53.8,
+   "mem_gb": 8.39
+  },
+  {
+   "iter": 65,
+   "reward": 1.135,
+   "kl": 0.601578533649,
+   "avg_tokens": 57.3,
+   "mem_gb": 8.39
+  },
+  {
+   "iter": 70,
+   "reward": 2.348,
+   "kl": 0.511371016502,
+   "avg_tokens": 56.5,
+   "mem_gb": 8.39
+  },
+  {
+   "iter": 75,
+   "reward": 2.643,
+   "kl": 0.527877688408,
+   "avg_tokens": 58.5,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 80,
+   "reward": 2.212,
+   "kl": 0.513734698296,
+   "avg_tokens": 65.4,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 85,
+   "reward": 1.918,
+   "kl": 0.525044798851,
+   "avg_tokens": 62.0,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 90,
+   "reward": 2.89,
+   "kl": 0.410254627466,
+   "avg_tokens": 63.2,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 95,
+   "reward": 1.908,
+   "kl": 0.422933578491,
+   "avg_tokens": 60.2,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 100,
+   "reward": 1.897,
+   "kl": 0.47508764267,
+   "avg_tokens": 61.6,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 105,
+   "reward": 2.205,
+   "kl": 0.490526974201,
+   "avg_tokens": 60.6,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 110,
+   "reward": 2.027,
+   "kl": 0.469154894352,
+   "avg_tokens": 58.5,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 115,
+   "reward": 2.382,
+   "kl": 0.445531696081,
+   "avg_tokens": 61.7,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 120,
+   "reward": 1.175,
+   "kl": 0.397838771343,
+   "avg_tokens": 58.8,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 125,
+   "reward": 2.06,
+   "kl": 0.453792244196,
+   "avg_tokens": 65.7,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 130,
+   "reward": 1.519,
+   "kl": 0.48300153017,
+   "avg_tokens": 71.6,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 135,
+   "reward": 3.14,
+   "kl": 0.54903948307,
+   "avg_tokens": 63.2,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 140,
+   "reward": 2.761,
+   "kl": 0.489336878061,
+   "avg_tokens": 65.3,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 145,
+   "reward": 1.056,
+   "kl": 0.395226448774,
+   "avg_tokens": 68.8,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 150,
+   "reward": 2.98,
+   "kl": 0.455683708191,
+   "avg_tokens": 66.5,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 155,
+   "reward": 2.136,
+   "kl": 0.488908588886,
+   "avg_tokens": 69.8,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 160,
+   "reward": 1.644,
+   "kl": 0.545911550522,
+   "avg_tokens": 66.2,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 165,
+   "reward": 2.852,
+   "kl": 0.475923210382,
+   "avg_tokens": 65.3,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 170,
+   "reward": 2.16,
+   "kl": 0.560217678547,
+   "avg_tokens": 64.8,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 175,
+   "reward": 2.623,
+   "kl": 0.650452256203,
+   "avg_tokens": 68.7,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 180,
+   "reward": 1.641,
+   "kl": 0.637936592102,
+   "avg_tokens": 67.1,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 185,
+   "reward": 1.247,
+   "kl": 0.681151628494,
+   "avg_tokens": 68.5,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 190,
+   "reward": 1.432,
+   "kl": 0.596694588661,
+   "avg_tokens": 70.9,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 195,
+   "reward": 1.269,
+   "kl": 0.829476177692,
+   "avg_tokens": 73.5,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 200,
+   "reward": 2.486,
+   "kl": 0.791968345642,
+   "avg_tokens": 65.6,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 205,
+   "reward": 2.39,
+   "kl": 0.485153436661,
+   "avg_tokens": 64.2,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 210,
+   "reward": 2.245,
+   "kl": 0.653176426888,
+   "avg_tokens": 62.2,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 215,
+   "reward": 3.189,
+   "kl": 0.976736545563,
+   "avg_tokens": 61.0,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 220,
+   "reward": 1.905,
+   "kl": 1.328117012978,
+   "avg_tokens": 63.0,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 225,
+   "reward": 1.75,
+   "kl": 0.705972552299,
+   "avg_tokens": 61.5,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 230,
+   "reward": 1.785,
+   "kl": 0.972601771355,
+   "avg_tokens": 60.6,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 235,
+   "reward": 0.873,
+   "kl": 1.408428311348,
+   "avg_tokens": 70.9,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 240,
+   "reward": 1.365,
+   "kl": 1.206726312637,
+   "avg_tokens": 62.8,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 245,
+   "reward": 1.561,
+   "kl": 1.239338159561,
+   "avg_tokens": 64.1,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 250,
+   "reward": 0.868,
+   "kl": 2.417204380035,
+   "avg_tokens": 68.5,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 255,
+   "reward": 2.085,
+   "kl": 0.832481741905,
+   "avg_tokens": 63.6,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 260,
+   "reward": 3.251,
+   "kl": 0.556470274925,
+   "avg_tokens": 62.3,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 265,
+   "reward": 1.348,
+   "kl": 1.05156481266,
+   "avg_tokens": 66.3,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 270,
+   "reward": 0.231,
+   "kl": 2.011894226074,
+   "avg_tokens": 69.3,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 275,
+   "reward": 2.851,
+   "kl": 0.688530743122,
+   "avg_tokens": 64.4,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 280,
+   "reward": 1.645,
+   "kl": 0.611711204052,
+   "avg_tokens": 60.3,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 285,
+   "reward": 1.179,
+   "kl": 1.320382595062,
+   "avg_tokens": 67.1,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 290,
+   "reward": 1.048,
+   "kl": 2.601056098938,
+   "avg_tokens": 70.2,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 295,
+   "reward": 2.618,
+   "kl": 0.507301986217,
+   "avg_tokens": 59.7,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 300,
+   "reward": 2.873,
+   "kl": 0.353153735399,
+   "avg_tokens": 60.7,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 305,
+   "reward": 2.525,
+   "kl": 0.487557709217,
+   "avg_tokens": 60.6,
+   "mem_gb": 8.405
+  },
+  {
+   "iter": 310,
+   "reward": 1.08,
+   "kl": 0.879615962505,
+   "avg_tokens": 68.3,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 315,
+   "reward": 1.351,
+   "kl": 1.878067016602,
+   "avg_tokens": 77.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 320,
+   "reward": 2.004,
+   "kl": 1.999976396561,
+   "avg_tokens": 74.4,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 325,
+   "reward": 1.129,
+   "kl": 3.175921678543,
+   "avg_tokens": 72.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 330,
+   "reward": 0.261,
+   "kl": 3.416802167892,
+   "avg_tokens": 62.9,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 335,
+   "reward": 2.977,
+   "kl": 0.398876547813,
+   "avg_tokens": 60.6,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 340,
+   "reward": 3.865,
+   "kl": 0.466739237309,
+   "avg_tokens": 59.0,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 345,
+   "reward": 4.093,
+   "kl": 0.431299507618,
+   "avg_tokens": 62.0,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 350,
+   "reward": 4.09,
+   "kl": 0.403842926025,
+   "avg_tokens": 67.7,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 355,
+   "reward": 3.621,
+   "kl": 0.422711759806,
+   "avg_tokens": 69.3,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 360,
+   "reward": 3.261,
+   "kl": 0.45893111825,
+   "avg_tokens": 71.1,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 365,
+   "reward": 3.725,
+   "kl": 0.448589146137,
+   "avg_tokens": 73.4,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 370,
+   "reward": 3.621,
+   "kl": 0.529226601124,
+   "avg_tokens": 67.5,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 375,
+   "reward": 3.334,
+   "kl": 0.445827096701,
+   "avg_tokens": 66.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 380,
+   "reward": 3.356,
+   "kl": 0.443215429783,
+   "avg_tokens": 70.5,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 385,
+   "reward": 2.667,
+   "kl": 0.488649994135,
+   "avg_tokens": 66.2,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 390,
+   "reward": 1.056,
+   "kl": 0.774167597294,
+   "avg_tokens": 65.9,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 395,
+   "reward": 2.787,
+   "kl": 0.64903408289,
+   "avg_tokens": 61.5,
+   "mem_gb": 8.826
+  },
+  {
+   "iter": 400,
+   "reward": 2.373,
+   "kl": 0.710616648197,
+   "avg_tokens": 64.9,
+   "mem_gb": 8.826
+  }
+ ],
+ "config": {
+  "group": 8,
+  "lr": 2e-05,
+  "beta": 0.1,
+  "reward": "rm_gated",
+  "adv": "mean_std",
+  "loss": "grpo",
+  "iters": 400
+ }
+}
